@@ -96,6 +96,103 @@ One extra point: Claude Sonnet at low effort with an empty playbook scored 5 / 1
   invisible. The honest reading is "no evidence of improvement so far".
 - A stronger model did not obviously help either: Sonnet's single point overlaps Haiku's.
 
+## Model × effort experiment
+
+Question: before paying for a long run, which Claude model and effort level should play?
+Whole games are an expensive unit of observation (about 45 model calls each, results ±80 Elo
+after 24 games), so the experiment was staged.
+
+### Design
+
+1. **Screening on single decisions.** 60 positions were sampled from Claude's earlier games
+   (its turn, at least a fifth of the legal moves are blunders). Every legal move in each
+   position is graded by a depth-3 search with captures resolved; the response is **regret**,
+   the material lost relative to the best move (forced wins/losses clipped to ±15). A blunder
+   is a regret of 3 or more.
+2. **Full 3 × 3 factorial**, Haiku / Sonnet / Opus × low / medium / high effort, as a randomized
+   complete block design: every cell answers the same positions, so each comparison is paired
+   within position. Run order was randomized.
+3. **Replication by cost.** Cheap cells got more replicates per position (3 for Haiku low and
+   medium, 2 for Haiku high and Sonnet low and medium, 1 for the rest), roughly ∝ 1/√cost.
+4. **One planned interim look** after 30 positions, with the option to extend to 60.
+5. **Free anchors.** The built-in agents answered the same positions, which ties regret to
+   ladder strength: random 5.2, `ab:2:0.5` 3.1, `ab:2:0.25` 2.0, `ab:2` 0.95, `ab:3` 0.55.
+6. **Confirmation in real games** only for the setting the screen picked out.
+
+A first version of the grader (no capture resolution) over-credited moves that ended on an
+unanswered capture; it was caught in a $0.98 calibration run and fixed before the factorial.
+
+### Screening result (30 positions, 480 graded decisions, $6.76)
+
+![Cost vs move quality](runs/bench_v2/cost_vs_quality.png)
+
+| Cell | Mean regret | Blunders | $ per move | Seconds |
+|---|---|---|---|---|
+| Haiku low | 4.57 | 49% | 0.0010 | 11 |
+| Haiku medium | 3.29 | 27% | 0.0017 | 18 |
+| Haiku high | 3.26 | 23% | 0.0050 | 49 |
+| Sonnet low | 4.03 | 33% | 0.0114 | 9 |
+| Sonnet medium | 3.82 | 35% | 0.0152 | 12 |
+| Sonnet high | 3.07 | 27% | 0.0260 | 22 |
+| Opus low | 3.16 | 27% | 0.0244 | 10 |
+| Opus medium | 3.06 | 27% | 0.0441 | 21 |
+| Opus high | 3.13 | 23% | 0.0599 | 29 |
+
+Paired contrasts (regret points, negative is better, ± s.e. over positions):
+
+| Effect | Estimate | t |
+|---|---|---|
+| Effort high − low, all models | −0.77 ± 0.22 | −3.5 |
+| Effort medium − low, all models | −0.53 ± 0.24 | −2.2 |
+| Effort high − low within Haiku | −1.31 ± 0.45 | −2.9 |
+| Effort high − low within Sonnet | −0.96 ± 0.49 | −2.0 |
+| Effort high − low within Opus | −0.03 ± 0.53 | 0.0 |
+| Opus − Haiku, all efforts | −0.59 ± 0.30 | −2.0 |
+| Opus − Sonnet, all efforts | −0.52 ± 0.20 | −2.7 |
+| Sonnet − Haiku, all efforts | −0.07 ± 0.23 | −0.3 |
+| Interaction: effort gain, Opus vs Haiku | +1.29 ± 0.67 | +1.9 |
+| Haiku medium − Haiku low | −1.28 ± 0.51 | −2.5 |
+| Haiku high − Haiku medium | −0.03 ± 0.36 | −0.1 |
+| Opus high − Haiku medium | −0.16 ± 0.39 | −0.4 |
+
+- **Effort helps the smaller models and not Opus.** Haiku and Sonnet improve by about a point
+  of regret from low to high; Opus is already at that level at low effort.
+- **The model effect exists only at low effort.** Opus low beats Haiku low by 1.41 ± 0.59, but
+  at medium or high effort the three models are indistinguishable.
+- **Everything plateaus near 3.1 points of regret and about 25% blunders**, the level of the
+  depth-2 searcher that plays half its moves at random, and far from full `ab:2` (0.95, 5%).
+  No setting tested closes the tactical gap.
+- **Haiku at medium effort is the value pick**: within noise of Opus at high effort at about
+  1/35 of the cost per move.
+- The screen was stopped at the interim look. The decision-relevant effect (Haiku low →
+  medium) was resolved, and the remaining differences among the plateau cells are a few tenths
+  of a point against cost ratios of 3–35×; doubling the sample would not change the choice.
+
+### Confirmation in games ($4.99)
+
+| Test | Result |
+|---|---|
+| Haiku medium vs Haiku low, head-to-head, 12 games | +9 −1 =2 (10 / 12), about +250 ± 105 Elo |
+| Haiku medium on the ladder, 24 games, same rungs as before | 14.5 / 24, Elo 606 ± 78 |
+| Haiku low on the ladder (from above) | 11.5 / 24, Elo 516 ± 78 |
+
+The head-to-head result agrees clearly with the screen. The ladder difference points the same
+way (+90) but is inside its error.
+
+### Caveats specific to this experiment
+
+- Twelve contrasts were examined without correction; those with |t| near 2 are suggestive only.
+- The grader uses the ladder agents' hand-written material evaluation. It measures tactical
+  soundness as that evaluation sees it, not positional judgement.
+- Only low, medium and high effort were tested (not the two levels above high), one prompt
+  format, empty playbook, Beginner mode.
+- The playbook generations earlier in this file were all played at low effort, the weakest
+  setting found here, so the "no measurable gain from the playbook" result should be re-tested
+  at medium effort before it is taken as a property of the method.
+
+Cost of this experiment: $0.98 calibration + $6.76 screen + $2.50 ladder + $2.49 head-to-head
+= **$12.73**. Total model spend in the project so far: **$26.92**.
+
 ## Cost
 
 | Item | Calls | Cost |

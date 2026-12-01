@@ -88,6 +88,17 @@ python -m gungi_lab.llm.selfplay learn --run runs/llm_x --model sonnet --effort 
 python -m gungi_lab.llm.selfplay rate  --run runs/llm_x --gen 0 --games 4 --rungs ab:2:0.5,ab:2
 ```
 
+To compare model settings cheaply there is a single-decision benchmark graded by the engine, and
+a direct match command:
+
+```bash
+python -m gungi_lab.llm.bench build --name bench_v2 --n 60
+python -m gungi_lab.llm.bench anchors --name bench_v2
+python -m gungi_lab.llm.bench run --out runs/bench_x --name bench_v2 --cells haiku:low,haiku:medium --positions 0-29
+python -m gungi_lab.llm.bench doe --out runs/bench_x --name bench_v2
+python -m gungi_lab.llm.selfplay h2h --run runs/h2h_x --a haiku:medium --b haiku:low --games 12
+```
+
 Model calls go through the `claude` CLI and are logged with their cost in `<run>/ledger.jsonl`.
 `--model mock` runs the whole loop for free with random moves.
 
