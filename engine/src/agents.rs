@@ -66,9 +66,28 @@ pub fn evaluate(pos: &Position, me: Color) -> f32 {
     score[me.idx()] - score[me.opp().idx()]
 }
 
+/// Plain piece count by value: every piece counts in full wherever it is (board, covered or in
+/// hand). Used as a second opinion that gives no credit for pins, height or development.
+pub fn evaluate_material(pos: &Position, me: Color) -> f32 {
+    let mut score = [0.0f32; 2];
+    for t in pos.board.iter() {
+        for &p in t.pieces() {
+            score[p.color().idx()] += VALUES[p.role().idx()];
+        }
+    }
+    for c in 0..2 {
+        for r in 0..N_ROLES {
+            score[c] += VALUES[r] * pos.hands[c][r] as f32;
+        }
+    }
+    score[me.idx()] - score[me.opp().idx()]
+}
+
 struct Search {
     nodes: u64,
     buf: Vec<Vec<Move>>,
+    /// Evaluate leaves with `evaluate_material` instead of `evaluate`.
+    material_only: bool,
     /// Resolve captures at the leaves (quiescence) instead of evaluating statically. Used by the
     /// analysis oracle; the ladder agents keep the plain search they were calibrated with.
     quiesce: bool,
@@ -94,6 +113,15 @@ fn order_key(pos: &Position, mv: Move) -> i32 {
 }
 
 impl Search {
+    #[inline]
+    fn eval(&self, pos: &Position, me: Color) -> f32 {
+        if self.material_only {
+            evaluate_material(pos, me)
+        } else {
+            evaluate(pos, me)
+        }
+    }
+
     /// Negamax over pseudo-legal moves; losing the marshal is the terminal condition, so mates
     /// ("no safe move") are found one ply later as forced marshal captures.
     fn negamax(&mut self, pos: &Position, depth: u32, mut alpha: f32, beta: f32, ply: u32) -> f32 {
@@ -112,7 +140,7 @@ impl Search {
             if self.quiesce && pos.phase == Phase::Play {
                 return self.quiescence(pos, alpha, beta, ply, QUIESCE_PLIES);
             }
-            return evaluate(pos, me);
+            return self.eval(pos, me);
         }
         let mut moves = std::mem::take(&mut self.buf[ply as usize]);
         moves.clear();
@@ -153,7 +181,7 @@ impl Search {
         if is_marshal_attacked(pos, me.opp()) {
             return WIN - ply as f32 - 1.0;
         }
-        let stand = evaluate(pos, me);
+        let stand = self.eval(pos, me);
         if left == 0 || stand >= beta {
             return stand;
         }
@@ -223,11 +251,11 @@ fn draft_move(game: &mut Game, rng: &mut Rng) -> Move {
 /// Exact alpha-beta score (material points, from the mover's point of view) of every legal move
 /// at the given search depth, optionally resolving captures at the leaves. Wins/losses are
 /// reported as about +-10000.
-pub fn score_moves(game: &mut Game, depth: u32, quiesce: bool) -> Vec<(Move, f32)> {
+pub fn score_moves(game: &mut Game, depth: u32, quiesce: bool, material_only: bool) -> Vec<(Move, f32)> {
     let legal = game.legal_moves().to_vec();
     let pos = game.pos.clone();
     let me = pos.turn;
-    let mut search = Search { nodes: 0, buf: vec![Vec::new(); depth as usize + 2], quiesce };
+    let mut search = Search { nodes: 0, buf: vec![Vec::new(); depth as usize + 2], material_only, quiesce };
     legal
         .into_iter()
         .map(|mv| {
@@ -258,7 +286,8 @@ pub fn choose_move(game: &mut Game, spec: &AgentSpec, rng: &mut Rng) -> (Move, u
             }
             let pos = game.pos.clone();
             let me = pos.turn;
-            let mut search = Search { nodes: 0, buf: vec![Vec::new(); depth as usize + 2], quiesce: false };
+            let mut search =
+                Search { nodes: 0, buf: vec![Vec::new(); depth as usize + 2], material_only: false, quiesce: false };
             let mut moves = legal;
             moves.sort_by_key(|&m| order_key(&pos, m));
             let mut best = f32::NEG_INFINITY;

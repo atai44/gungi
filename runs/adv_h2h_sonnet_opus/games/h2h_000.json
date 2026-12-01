@@ -1,0 +1,578 @@
+{
+ "label": "sonnet:medium (W) vs opus:medium (B) #0",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 7000,
+ "white": "sonnet:medium",
+ "black": "opus:medium",
+ "winner": "black",
+ "reason": "mate",
+ "plies": 56,
+ "play_plies": 34,
+ "final_fen": "3fmf3/3l1j3/2np1s3/4p4/n8/9/M1(Ny)(NRs)aSJP1/1(nr)R(jt)(Gg)FY2/3L5 w SNYFCAKTry2pck advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "plan": "Place the Marshal on e1, a safe central back-rank square, so other pieces can be built around it.",
+   "fault": false,
+   "cost": 0.016318,
+   "seconds": 10.932166814804077,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "plan": "Place the Marshal centrally on the back rank, where it is safe and can be surrounded by defenders.",
+   "fault": false,
+   "cost": 0.0121028,
+   "seconds": 9.638391494750977,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*e2",
+   "plan": "Place the General in front of the Marshal to build a strong, protected core.",
+   "fault": false,
+   "cost": 0.0049003,
+   "seconds": 7.4081871509552,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*e8",
+   "plan": "Place General in front of Marshal to shield the e-file and contest the enemy General's file.",
+   "fault": false,
+   "cost": 0.010997,
+   "seconds": 7.355452060699463,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*d2",
+   "plan": "Build a compact defense around the Marshal, starting with a Major General next to the front General.",
+   "fault": false,
+   "cost": 0.0050713,
+   "seconds": 12.126819610595703,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*f8",
+   "plan": "Build a compact defensive shell around the Marshal with a Major General guarding adjacent squares.",
+   "fault": false,
+   "cost": 0.010936000000000001,
+   "seconds": 6.398322343826294,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*d1",
+   "plan": "Build a compact defense around the Marshal while adding a long-range diagonal piece for later attacks.",
+   "fault": false,
+   "cost": 0.0053015,
+   "seconds": 5.653061628341675,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*d8",
+   "plan": "Place the Lieutenant General beside the Marshal to guard f-side diagonals and support the General.",
+   "fault": false,
+   "cost": 0.021889400000000003,
+   "seconds": 7.85776948928833,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*e3",
+   "plan": "Keep building the draft with a soldier in front of the Marshal and General to start a solid formation.",
+   "fault": false,
+   "cost": 0.010914700000000001,
+   "seconds": 11.87950086593628,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*e7",
+   "plan": "Place a Soldier at e3 to shield the General/Marshal file and anchor my front line.",
+   "fault": false,
+   "cost": 0.021117399999999998,
+   "seconds": 8.728543281555176,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*d3",
+   "plan": "Build a solid forward line around the Marshal by placing a Lancer on d3.",
+   "fault": false,
+   "cost": 0.0110987,
+   "seconds": 8.564893960952759,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*f7",
+   "plan": "Strengthen the front line beside the e3 Soldier, shielding the Marshal and the d-file.",
+   "fault": false,
+   "cost": 0.0232214,
+   "seconds": 9.117645740509033,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*f3",
+   "plan": "Add a Samurai beside the front pieces to strengthen the formation while the draft continues.",
+   "fault": false,
+   "cost": 0.0116047,
+   "seconds": 10.068430185317993,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*d7",
+   "plan": "Extend the soldier front line on f3 to shield my Lieutenant General and the Marshal's flank.",
+   "fault": false,
+   "cost": 0.0225814,
+   "seconds": 13.673338413238525,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*c3",
+   "plan": "Add a Lancer on c3 to widen the front line and build a solid structure before the draft ends.",
+   "fault": false,
+   "cost": 0.0114467,
+   "seconds": 12.129386901855469,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*c7",
+   "plan": "Strengthen the right flank against the enemy Lancers on f7/g7 by placing my own Lancer on g3.",
+   "fault": false,
+   "cost": 0.0246454,
+   "seconds": 12.577064990997314,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*f2",
+   "plan": "Place a Fortress on f2 to strengthen the Marshal's side while keeping most pieces in hand for later drops.",
+   "fault": false,
+   "cost": 0.011850699999999999,
+   "seconds": 7.406365633010864,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*d9",
+   "plan": "Shore up the Marshal's flank with a Fortress beside it, keeping flexible pieces in hand for later drops.",
+   "fault": false,
+   "cost": 0.023761400000000002,
+   "seconds": 9.601890802383423,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*g3",
+   "plan": "Keep developing the front line with a Soldier on g3, widening the pawn wall while the rest of my hand stays available for drops.",
+   "fault": false,
+   "cost": 0.0125067,
+   "seconds": 17.64041519165039,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*f9",
+   "plan": "Place a Fortress beside the Marshal to make the back rank solid before the battle starts.",
+   "fault": false,
+   "cost": 0.0234894,
+   "seconds": 9.992673397064209,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*c2",
+   "plan": "Develop a Rider behind the left-side Lancers to strengthen the formation.",
+   "fault": false,
+   "cost": 0.011946700000000001,
+   "seconds": 11.574395179748535,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "End the draft now, keeping a large flexible hand for drops while my Marshal is already well protected by G, L, J, and Fortresses.",
+   "fault": false,
+   "cost": 0.0280894,
+   "seconds": 16.35571789741516,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "e3e4",
+   "plan": "Advance the central soldier to gain space while keeping the back structure solid.",
+   "fault": false,
+   "cost": 0.0113627,
+   "seconds": 6.3524792194366455,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e7e6",
+   "plan": "Advance the centre pawn to gain space and extend my drop zone, keeping it protected by the Samurai and General.",
+   "fault": false,
+   "cost": 0.028773399999999998,
+   "seconds": 8.32932424545288,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "A*e3",
+   "plan": "Drop an Archer on e3 to support the e4 pawn and cover the central advance squares.",
+   "fault": false,
+   "cost": 0.0133127,
+   "seconds": 7.467966079711914,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "A*e6",
+   "plan": "Stack an Archer on e4 to reach tier 2, threatening the archer on e7, the soldier on c7 and the lancer on g7.",
+   "fault": false,
+   "cost": 0.0399454,
+   "seconds": 13.56907320022583,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4e5",
+   "plan": "Advance the soldier to e5 to threaten the enemy archer on e6, which cannot hit an adjacent square.",
+   "fault": false,
+   "cost": 0.018080699999999998,
+   "seconds": 11.100401639938354,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e6g3x",
+   "plan": "Win the undefended enemy Soldier on c7 with my archer for free material.",
+   "fault": false,
+   "cost": 0.047633400000000006,
+   "seconds": 16.970602989196777,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e5e6=",
+   "plan": "Stack my pawn onto their e6 pawn, pinning it. Tier-1 pieces can't capture a 2-high tower, so it can't be recaptured cheaply.",
+   "fault": false,
+   "cost": 0.0202407,
+   "seconds": 12.355247020721436,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8d7=",
+   "plan": "Move the General out of the Soldier's reach by stacking on f3, gaining tier 2 to threaten capturing the e4 tower next turn.",
+   "fault": false,
+   "cost": 0.052397400000000004,
+   "seconds": 21.771114110946655,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "P*h3",
+   "plan": "Develop a reserve Soldier safely on the flank, keeping the centre guarded.",
+   "fault": false,
+   "cost": 0.0222427,
+   "seconds": 15.244673013687134,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d7e6x",
+   "plan": "Capture the enemy soldier on e4, freeing my pawn and posting a tier-2 General that eyes the archer on e7.",
+   "fault": false,
+   "cost": 0.0421614,
+   "seconds": 14.469517946243286,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "J*g2",
+   "plan": "Drop a Major General on g2 to threaten the intruding enemy Archer on g3 while adding a defender near my Marshal.",
+   "fault": false,
+   "cost": 0.026322699999999997,
+   "seconds": 19.404046773910522,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e6e3=",
+   "plan": "Stack the General onto the enemy archer at e7, making it untouchable at tier 2 while forking g, f, j, s, n.",
+   "fault": false,
+   "cost": 0.0579534,
+   "seconds": 24.15795636177063,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g2g3x",
+   "plan": "Capture the enemy archer on g3 with the Major General to win material.",
+   "fault": false,
+   "cost": 0.0182327,
+   "seconds": 10.36131763458252,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "T*e3^1",
+   "plan": "Betray the enemy archer under my General, winning material and making the e7 tower a full, untouchable 3-high outpost.",
+   "fault": false,
+   "cost": 0.0736014,
+   "seconds": 32.86912393569946,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "Y*g2",
+   "plan": "Add a protected Spy near my Marshal's side to strengthen the defence while the enemy tower on e3 can't yet be captured.",
+   "fault": false,
+   "cost": 0.0232587,
+   "seconds": 15.731146574020386,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e3d2=^1",
+   "plan": "Betray the enemy Major General at f8 to gain material and give check with an uncapturable Tactician tower.",
+   "fault": false,
+   "cost": 0.0561254,
+   "seconds": 22.622313261032104,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e1d1=",
+   "plan": "Stack the Marshal on my Lieutenant General at d1 to escape the attack and become immune to capture by tier-1 pieces.",
+   "fault": false,
+   "cost": 0.016752700000000002,
+   "seconds": 11.573938369750977,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "S*d2",
+   "plan": "Drop a Samurai on f8 to make an uncapturable tier-3 tower that attacks the Marshal and covers its nearby escape squares.",
+   "fault": false,
+   "cost": 0.0806974,
+   "seconds": 34.93741703033447,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d1c2=",
+   "plan": "Step the Marshal out of check onto c2 by stacking on my Rider, away from the Archer and Samurai lines.",
+   "fault": false,
+   "cost": 0.0169567,
+   "seconds": 11.567254781723022,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e3e2=",
+   "plan": "Stack G on enemy General at e8, pinning it safely at tier 2 while threatening f9 lieutenant, d8 fortress, d7 samurai and f7 lancer.",
+   "fault": false,
+   "cost": 0.0695214,
+   "seconds": 29.57239603996277,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "R*d3",
+   "plan": "Drop a Rider onto d3 so it threatens to capture the enemy archer on e3 sideways, creating counterplay.",
+   "fault": false,
+   "cost": 0.0318047,
+   "seconds": 26.905252695083618,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d2d3=",
+   "plan": "Stack the tier-3 Samurai onto f7, pinning their Rider and Lancer while attacking the Marshal on g8 diagonally.",
+   "fault": false,
+   "cost": 0.0674014,
+   "seconds": 30.0843825340271,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c2c3=",
+   "plan": "Step the Marshal onto the lancer at c3 to escape the attack while staying at tier 2, which makes it harder to capture.",
+   "fault": false,
+   "cost": 0.0160807,
+   "seconds": 10.30255675315857,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "Y*d2",
+   "plan": "Drop a Spy on f8 to protect the tower from the Marshal and check the enemy Marshal on g7 at tier 3.",
+   "fault": false,
+   "cost": 0.0626454,
+   "seconds": 26.363551378250122,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c3b2",
+   "plan": "Step the Marshal out of check to b2, off the enemy Spy's diagonals and next to my Rider.",
+   "fault": false,
+   "cost": 0.0170847,
+   "seconds": 11.500885963439941,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d2c3=",
+   "plan": "Stack Spy onto g7 Lancer, pinning it and checking the h8 Marshal from an uncapturable tier-2 tower.",
+   "fault": false,
+   "cost": 0.0654294,
+   "seconds": 24.911176204681396,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b2b1",
+   "plan": "Move the Marshal off the Spy's diagonal to b1, out of reach of every nearby enemy top piece.",
+   "fault": false,
+   "cost": 0.015482699999999999,
+   "seconds": 9.209634780883789,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "N*b3",
+   "plan": "Drop Lancer to check the h9 Marshal while covering i8/g8, leaving only a blocking drop on h8.",
+   "fault": false,
+   "cost": 0.0711854,
+   "seconds": 29.918381929397583,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "P*b2",
+   "plan": "Block the attack on my Marshal with the cheapest piece, a Soldier dropped on b2.",
+   "fault": false,
+   "cost": 0.0131767,
+   "seconds": 7.363580703735352,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b3b2x",
+   "plan": "Capture h8 soldier with check, forcing the enemy Marshal toward i8 while the rider on g8 is pinned by my Samurai.",
+   "fault": false,
+   "cost": 0.0636934,
+   "seconds": 25.44701647758484,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b1a2",
+   "plan": "Escape the attack on the Marshal with the only legal move.",
+   "fault": false,
+   "cost": 0.009098700000000001,
+   "seconds": 3.567655563354492,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "R*b2",
+   "plan": "Stack a Rider on h8 to check the Marshal at i8, then mate with P*i8 or R*i5.",
+   "fault": false,
+   "cost": 0.0829454,
+   "seconds": 37.166703939437866,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a2a3",
+   "plan": "Step the Marshal out of the Rider's sideways attack to a3, which no enemy piece currently attacks and which keeps more room to move.",
+   "fault": false,
+   "cost": 0.0176867,
+   "seconds": 11.071489334106445,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "N*a5",
+   "plan": "Drop the Lancer at i5 to check the Marshal on i7 while the Rider covers every escape square, which is checkmate.",
+   "fault": false,
+   "cost": 0.052057400000000004,
+   "seconds": 18.728757619857788,
+   "retries": 0,
+   "phase": "play"
+  }
+ ],
+ "seconds": 840.0,
+ "faults": 0,
+ "cost": 1.6571
+}

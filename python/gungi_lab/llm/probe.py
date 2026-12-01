@@ -11,6 +11,7 @@ Three probes on the benchmark positions (`bench.py`), each graded by the engine:
 
     python -m gungi_lab.llm.probe run --out runs/probe_v1 --variant quiz --cells haiku:medium,opus:medium
     python -m gungi_lab.llm.probe report --out runs/probe_v1 --baseline runs/bench_v2
+    python -m gungi_lab.llm.probe mistakes runs/bench_v2 runs/probe_v1     # classify the errors
 """
 from __future__ import annotations
 
@@ -190,6 +191,83 @@ def report(args) -> None:
         json.dump(out, f, indent=1)
 
 
+VALUES = dict(zip("MGLJSNRYFPCAKT", [0, 9, 8, 5, 4, 4, 4, 4, 3, 1.5, 5, 4, 4, 3]))
+
+
+def material_balance(game) -> float:
+    """Plain piece count by value for the side to move (board, covered pieces and hands all in full)."""
+    upper = game.turn == "white"
+    total = 0.0
+    for tower in game.towers().values():
+        for ch in tower:
+            total += VALUES[ch.upper()] * (1 if ch.isupper() == upper else -1)
+    enemy = "black" if game.turn == "white" else "white"
+    for color, sign in ((game.turn, 1), (enemy, -1)):
+        for letter, n in game.hand(color).items():
+            total += sign * VALUES[letter] * n
+    return total
+
+
+def mistakes(args) -> None:
+    """Re-grades recorded answers by material only and classifies every 3-point mistake.
+
+    - missed win: a line winning material existed and the answer did not take it. "one-move" if a
+      single capture wins it, "deeper" if it needs the reply and a follow-up.
+    - dropped material: the answer loses material against the best reply.
+    """
+    with open(os.path.join(DATA, args.name + ".json")) as f:
+        positions = json.load(f)["positions"]
+    clip = 15.0
+    info = {}
+    rows = [dict(r, variant=r.get("variant", "base")) for run in args.runs for r in load_results(run)]
+    rows = [r for r in rows if r.get("move")]
+    for i in sorted({r["position"] for r in rows}):
+        game = ge.Game.from_fen(positions[i]["fen"], 0)
+        cur = material_balance(game)
+        gains = {}
+        for depth in (1, 2, 3):
+            gains[depth] = {m: (max(-clip, min(clip, s - cur)) if abs(s) < 1000 else math.copysign(clip, s))
+                            for m, s in game.analyze(depth, True, True)}
+        info[i] = {"gains": gains, "threats": bool(enemy_captures(game)), "en_prise": en_prise_moves(game)}
+    wins = sum(1 for x in info.values() if max(x["gains"][3].values()) >= 3)
+    print(f"{len(info)} positions; a material win of 3+ points exists in {wins}")
+    keys = ["ok", "missed win", "  one-move", "  deeper", "dropped material", "  moved piece hung",
+            "  existing threat ignored", "  other", "regret"]
+    out = {}
+    groups = sorted({(r["cell"], r["variant"]) for r in rows})
+    print(f"{'cell':<14} {'variant':<8} {'n':>4} " + " ".join(f"{k.strip():>12}"[:12].rjust(12) for k in keys))
+    for cell, variant in groups:
+        k = dict.fromkeys(keys, 0.0)
+        rs = [r for r in rows if r["cell"] == cell and r["variant"] == variant]
+        per_pos: dict[int, list[float]] = {}
+        for r in rs:
+            x = info[r["position"]]
+            g3 = x["gains"][3]
+            best, chosen = max(g3.values()), g3[r["move"]]
+            per_pos.setdefault(r["position"], []).append(best - chosen)
+            if best - chosen < 3:
+                k["ok"] += 1
+            elif chosen <= -1.5:
+                k["dropped material"] += 1
+                if r["move"] in x["en_prise"]:
+                    k["  moved piece hung"] += 1
+                elif x["threats"]:
+                    k["  existing threat ignored"] += 1
+                else:
+                    k["  other"] += 1
+            else:
+                k["missed win"] += 1
+                k["  one-move" if max(x["gains"][1].values()) >= best - 1 else "  deeper"] += 1
+        n = len(rs)
+        share = {key: v / n for key, v in k.items()}
+        share["regret"] = sum(sum(v) / len(v) for v in per_pos.values()) / len(per_pos)
+        out[f"{cell}|{variant}"] = dict(share, n=n)
+        print(f"{cell:<14} {variant:<8} {n:>4} " + " ".join(
+            (f"{share[key]:>12.2f}" if key == "regret" else f"{100 * share[key]:>11.0f}%") for key in keys))
+    with open(os.path.join(args.runs[0], "mistakes.json"), "w") as f:
+        json.dump(out, f, indent=1)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -206,8 +284,11 @@ def main() -> None:
     p = sub.add_parser("report")
     p.add_argument("--out", required=True)
     p.add_argument("--baseline", default="", help="a bench run directory with unaided results for the same positions")
+    m = sub.add_parser("mistakes")
+    m.add_argument("runs", nargs="+", help="bench/probe run directories with recorded answers")
+    m.add_argument("--name", default="bench_v2")
     args = ap.parse_args()
-    {"run": run, "report": report}[args.cmd](args)
+    {"run": run, "report": report, "mistakes": mistakes}[args.cmd](args)
 
 
 if __name__ == "__main__":

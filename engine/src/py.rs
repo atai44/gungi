@@ -186,16 +186,24 @@ impl PyGame {
     }
 
     /// Alpha-beta score of every legal move at `depth` (>= 1), with captures resolved at the
-    /// leaves unless `quiesce` is false, as (move, score) pairs from the
+    /// leaves unless `quiesce` is false, as (move, score) pairs from the mover's point of view.
+    /// `material_only` grades with a plain piece count (no credit for pins, height or development).
+    /// Scores are from the
     /// mover's point of view; forced wins/losses are about +-10000.
-    #[pyo3(signature = (depth, quiesce=true))]
-    fn analyze(&mut self, py: Python<'_>, depth: u32, quiesce: bool) -> PyResult<Vec<(String, f32)>> {
+    #[pyo3(signature = (depth, quiesce=true, material_only=false))]
+    fn analyze(
+        &mut self,
+        py: Python<'_>,
+        depth: u32,
+        quiesce: bool,
+        material_only: bool,
+    ) -> PyResult<Vec<(String, f32)>> {
         if self.g.is_over() || depth == 0 {
             return Err(err("game is over or depth is 0"));
         }
         let pos = self.g.pos.clone();
         let g = &mut self.g;
-        let scored = py.detach(|| crate::agents::score_moves(g, depth, quiesce));
+        let scored = py.detach(|| crate::agents::score_moves(g, depth, quiesce, material_only));
         Ok(scored.into_iter().map(|(m, v)| (move_to_string(&pos, m), v)).collect())
     }
 

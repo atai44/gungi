@@ -1,0 +1,428 @@
+{
+ "label": "opus:medium (W) vs sonnet:medium (B) #1",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 7001,
+ "white": "opus:medium",
+ "black": "sonnet:medium",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 41,
+ "play_plies": 27,
+ "final_fen": "2m1f4/2(rJ)1n4/2np2a2/5l3/9/5J3/3Y1P3/2R1G4/3FMS3 b S3NRYF2P2AKjsnr2yf2pcakt advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "plan": "Place the Marshal centrally on the back rank so it can be surrounded by defenders.",
+   "fault": false,
+   "cost": 0.010741,
+   "seconds": 15.232396125793457,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "plan": "Place the Marshal on the back rank at e1, mirroring the enemy's e9 and keeping it safe behind later pieces.",
+   "fault": false,
+   "cost": 0.0048936000000000006,
+   "seconds": 7.777405023574829,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*e2",
+   "plan": "Place the General directly in front of my Marshal to guard it and control the central file.",
+   "fault": false,
+   "cost": 0.0107962,
+   "seconds": 7.3340513706207275,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*f8",
+   "plan": "Build a compact defensive structure around the Marshal, starting with a Major General next to it.",
+   "fault": false,
+   "cost": 0.010718700000000001,
+   "seconds": 8.66297960281372,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*d2",
+   "plan": "Put the Lieutenant General beside the Marshal to guard the diagonals and build a solid front.",
+   "fault": false,
+   "cost": 0.020425400000000003,
+   "seconds": 11.277178525924683,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*g8",
+   "plan": "Keep developing the draft by placing the General on the second rank, where it guards the Marshal and controls open lines.",
+   "fault": false,
+   "cost": 0.0112867,
+   "seconds": 8.797579526901245,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*f2",
+   "plan": "Place a Major General on f2 to guard the Marshal's open side and support the General.",
+   "fault": false,
+   "cost": 0.0227774,
+   "seconds": 8.17034387588501,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*d8",
+   "plan": "Place the Lieutenant General at f2 to add long diagonal coverage and protect the Marshal's side.",
+   "fault": false,
+   "cost": 0.0111687,
+   "seconds": 10.065255403518677,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*f1",
+   "plan": "Strengthen the Marshal's flank with a Samurai beside it while keeping strong pieces free to develop.",
+   "fault": false,
+   "cost": 0.022977400000000002,
+   "seconds": 8.410800457000732,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*e8",
+   "plan": "Add a Lancer in front of the Marshal to strengthen the center and build a compact defensive formation.",
+   "fault": false,
+   "cost": 0.0129167,
+   "seconds": 12.522276163101196,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*d1",
+   "plan": "Add a Fortress beside the Marshal to make the back-rank shell around e1 solid before building attackers.",
+   "fault": false,
+   "cost": 0.0220614,
+   "seconds": 8.7099289894104,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*e7",
+   "plan": "Add a Samurai on e3 to support the central pieces and keep my formation compact.",
+   "fault": false,
+   "cost": 0.0112987,
+   "seconds": 9.221746683120728,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*c2",
+   "plan": "Add a Rider on c2 to develop the queenside and support the Lieutenant General while the draft continues.",
+   "fault": false,
+   "cost": 0.0218934,
+   "seconds": 14.040005922317505,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "End the draft now with a solid core around the Marshal, and keep the remaining pieces in hand to drop flexibly later.",
+   "fault": false,
+   "cost": 0.0106767,
+   "seconds": 12.003028392791748,
+   "retries": 0,
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "f2f3",
+   "plan": "Develop the Major General forward to build a central front while keeping the Marshal's shelter intact.",
+   "fault": false,
+   "cost": 0.0372734,
+   "seconds": 17.173888444900513,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*f7",
+   "plan": "Develop a Soldier to d3 for a solid front line while the enemy is still far away.",
+   "fault": false,
+   "cost": 0.0122687,
+   "seconds": 12.230241537094116,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f3f4",
+   "plan": "Advance the Major General to gain space for forward drops while keeping the position solid.",
+   "fault": false,
+   "cost": 0.035337400000000005,
+   "seconds": 23.075986623764038,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "A*g7",
+   "plan": "Develop an Archer to c3, where it eyes b5, c5 and d5 and supports the centre, while keeping the Marshal safe.",
+   "fault": false,
+   "cost": 0.0138227,
+   "seconds": 13.720957040786743,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d2e3",
+   "plan": "Centralize the Lieutenant to support the forward Major General and open diagonals while keeping the e-file free for the General.",
+   "fault": false,
+   "cost": 0.045009400000000005,
+   "seconds": 18.108598947525024,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*d7",
+   "plan": "Develop a Soldier to f3 to widen the front line and keep the Marshal well covered.",
+   "fault": false,
+   "cost": 0.0123687,
+   "seconds": 8.112883567810059,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "P*f3",
+   "plan": "Drop a Soldier on f3 to defend the Major General on f4 and keep a solid structure before advancing.",
+   "fault": false,
+   "cost": 0.0348934,
+   "seconds": 11.264930963516235,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "R*c8",
+   "plan": "Develop a Rider from hand on the kingside to add flexible, safe support behind my pawn line.",
+   "fault": false,
+   "cost": 0.0126727,
+   "seconds": 7.9832282066345215,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "Y*d3",
+   "plan": "Drop a Spy on d3 to cover f5 and e4, preparing a supported advance against the archer-guarded squares.",
+   "fault": false,
+   "cost": 0.0394814,
+   "seconds": 14.807146072387695,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "N*c7",
+   "plan": "Develop a Lancer from hand to g3 to strengthen the right side while keeping the Marshal safe.",
+   "fault": false,
+   "cost": 0.0132147,
+   "seconds": 7.897490739822388,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "C*f4",
+   "plan": "Build a tier-2 cannon on f4 that threatens to capture f7 or f8 next move.",
+   "fault": false,
+   "cost": 0.0411454,
+   "seconds": 14.738338947296143,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f7f6",
+   "plan": "Move the d3 pawn up out of the cannon's range, keeping my structure solid and ready to recapture on d2.",
+   "fault": false,
+   "cost": 0.018986700000000002,
+   "seconds": 10.81198239326477,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f4f8=",
+   "plan": "Stack the Cannon on the f8 Major General, where no tier-1 piece can capture it, pinning it and threatening the g8 General.",
+   "fault": false,
+   "cost": 0.0480814,
+   "seconds": 17.714919328689575,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g8g7=",
+   "plan": "Stack the General on the Archer at c3 to become tier 2, dodge the Cannon's attack, and threaten to capture it on d2.",
+   "fault": false,
+   "cost": 0.0252007,
+   "seconds": 15.838035345077515,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "T*f8^1",
+   "plan": "Betray the enemy Major General under my Cannon, secure the f8 tower at height 3, and attack the enemy Marshal on e9 with the Tactician.",
+   "fault": false,
+   "cost": 0.05215739999999999,
+   "seconds": 19.69114065170288,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e9d9",
+   "plan": "Step the Marshal off the Tactician's diagonal to a square nothing can capture.",
+   "fault": false,
+   "cost": 0.0169527,
+   "seconds": 13.618075847625732,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e3d4",
+   "plan": "Move Lieutenant to d4, threatening f6 pawn diagonally while opening the e-file for General to capture the samurai on e7.",
+   "fault": false,
+   "cost": 0.0816934,
+   "seconds": 35.28934597969055,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "F*e9",
+   "plan": "Add a defender next to the Marshal and deny e1 to the enemy Tactician tower, keeping my structure solid.",
+   "fault": false,
+   "cost": 0.0239667,
+   "seconds": 15.946666479110718,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f8f6=^1",
+   "plan": "Betray the enemy soldier on f6 to gain material, and let the f8 Cannon threaten e8.",
+   "fault": false,
+   "cost": 0.06214940000000001,
+   "seconds": 24.089167594909668,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g7f6x",
+   "plan": "Capture the d4 tower to remove the Tactician threat and win two pieces, with the Samurai covering d4 for a recapture.",
+   "fault": false,
+   "cost": 0.0206007,
+   "seconds": 12.83331036567688,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f8f6x",
+   "plan": "Capture the enemy General on f6 with the Cannon, keeping the Lieutenant General ready to recapture on f6.",
+   "fault": false,
+   "cost": 0.052909399999999995,
+   "seconds": 22.254675149917603,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e7f6x",
+   "plan": "Capture the enemy Cannon on d4 with the Samurai, accepting a possible trade.",
+   "fault": false,
+   "cost": 0.0185687,
+   "seconds": 12.2671058177948,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d4f6x",
+   "plan": "Win the undefended enemy Samurai on f6 with the Lieutenant General, which then threatens the archer on g7 and the Lieutenant General on d8.",
+   "fault": false,
+   "cost": 0.0579494,
+   "seconds": 23.307053804397583,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8f6x",
+   "plan": "Capture the enemy Lieutenant on d4 to remove the piece attacking my Archer and Lieutenant, and win material.",
+   "fault": false,
+   "cost": 0.0166467,
+   "seconds": 9.600944757461548,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f8e8=",
+   "plan": "Stack onto e8 knight to give an uncapturable tier-2 check, pin the lancer, and drive the enemy Marshal into the corner.",
+   "fault": false,
+   "cost": 0.07261340000000001,
+   "seconds": 31.653566122055054,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9c9",
+   "plan": "Move the Marshal out of attack, since it is the only legal move.",
+   "fault": false,
+   "cost": 0.0090867,
+   "seconds": 5.5076003074646,
+   "retries": 0,
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e8c8=",
+   "plan": "Stack the Major General on c8 at tier 2, checking the Marshal while covering all its escape squares, with nothing able to capture it.",
+   "fault": false,
+   "cost": 0.0582734,
+   "seconds": 23.67176365852356,
+   "retries": 0,
+   "phase": "play"
+  }
+ ],
+ "seconds": 586.2,
+ "faults": 0,
+ "cost": 1.138
+}
