@@ -142,18 +142,23 @@ def describe_hand(hand: dict[str, int]) -> str:
     return ", ".join(f"{letter} {NAMES[letter]} x{n}" for letter, n in hand.items())
 
 
-def group_moves(moves: list[str], towers: dict[str, str]) -> str:
-    """Legal moves grouped by origin square / dropped piece, to keep the list compact."""
+def group_moves(moves: list[str], towers: dict[str, str], tags: set[str] | None = None) -> str:
+    """Legal moves grouped by origin square / dropped piece, to keep the list compact.
+
+    Moves in `tags` are shown with a trailing `!` (used by the diagnostic prompts).
+    """
     board: dict[str, list[str]] = {}
     drops: dict[str, list[str]] = {}
     other: list[str] = []
+    tags = tags or set()
     for mv in moves:
+        mark = "!" if mv in tags else ""
         if mv == "done":
             other.append(mv)
         elif "*" in mv:
-            drops.setdefault(mv[0], []).append(mv[2:])
+            drops.setdefault(mv[0], []).append(mv[2:] + mark)
         else:
-            board.setdefault(mv[:2], []).append(mv)
+            board.setdefault(mv[:2], []).append(mv + mark)
     lines = []
     for sq in sorted(board, key=lambda s: (-int(s[1]), s[0])):
         top = towers[sq][-1]
@@ -172,7 +177,8 @@ def group_moves(moves: list[str], towers: dict[str, str]) -> str:
     return "\n".join(lines)
 
 
-def state_text(game, history_view: list[tuple[str, str]], max_history: int = 12) -> str:
+def state_text(game, history_view: list[tuple[str, str]], max_history: int = 12, extra: list[str] | None = None,
+               tags: set[str] | None = None, include_moves: bool = True) -> str:
     """Describes the current position for the side to move.
 
     `history_view`: (who, move) pairs with who in {"you", "enemy"}, already in the mover's view.
@@ -192,11 +198,21 @@ def state_text(game, history_view: list[tuple[str, str]], max_history: int = 12)
         return " ".join(parts) if parts else "(none)"
 
     lines = []
+    fields = game.fen().split(" ")
+    first = "white" if fields[5] == "w" else "black"
+    order = "FIRST" if color == first else "SECOND"
     if game.phase == "draft":
-        lines.append("PHASE: draft (placing pieces).")
+        lines.append(f"PHASE: draft (placing pieces in your first three ranks). You are the {order} player.")
+        if enemy[0] in fields[4][1:]:
+            lines.append("The enemy has declared done; you keep placing until you say `done`.")
+        elif order == "SECOND":
+            lines.append("If you say `done` the draft ends immediately for both sides.")
+        else:
+            lines.append("If you say `done` the enemy may keep placing; if the enemy says `done` first, the draft "
+                         "ends at once and you place nothing more.")
     else:
         limit = f" of at most {game.max_plies}" if game.max_plies else ""
-        lines.append(f"PHASE: play, move {game.play_ply + 1}{limit}.")
+        lines.append(f"PHASE: play, move {game.play_ply + 1}{limit}. You are the {order} player.")
     lines.append("")
     lines.append("BOARD (you UPPERCASE moving up; enemy lowercase moving down; towers written bottom-to-top,")
     lines.append("the LAST letter is the top piece and the only one that can move):")
@@ -214,9 +230,13 @@ def state_text(game, history_view: list[tuple[str, str]], max_history: int = 12)
     if history_view:
         recent = history_view[-max_history:]
         lines.append("Recent moves (oldest first): " + ", ".join(f"{who} {mv}" for who, mv in recent))
-    lines.append("")
-    lines.append(f"LEGAL MOVES ({len(moves)}):")
-    lines.append(group_moves(moves, towers))
+    if extra:
+        lines.append("")
+        lines += extra
+    if include_moves:
+        lines.append("")
+        lines.append(f"LEGAL MOVES ({len(moves)}):")
+        lines.append(group_moves(moves, towers, tags))
     return "\n".join(lines)
 
 

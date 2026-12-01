@@ -63,7 +63,7 @@ class Ledger:
 
 
 class ClaudeCLI:
-    def __init__(self, model: str, effort: str | None = None, timeout: int = 600, retries: int = 3):
+    def __init__(self, model: str, effort: str | None = None, timeout: int = 900, retries: int = 8):
         self.model = model
         self.effort = effort
         self.timeout = timeout
@@ -100,7 +100,7 @@ class ClaudeCLI:
                 )
             except Exception as exc:  # noqa: BLE001 - retry on any failure of the external call
                 last = f"{type(exc).__name__}: {exc}"
-                time.sleep(5 * (attempt + 1))
+                time.sleep(min(120, 10 * 2 ** attempt))
         raise RuntimeError(f"claude call failed after {self.retries} attempts: {last}")
 
 

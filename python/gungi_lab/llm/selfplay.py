@@ -67,12 +67,23 @@ class LLMPlayer:
                 "cost": cost, "seconds": seconds, "retries": 2, "raw": text[-300:]}
 
 
-def play_game(white, black, mode: str, max_plies: int, seed: int, label: str = "", verbose: bool = False) -> dict:
-    """Plays one game. Each side is an `LLMPlayer` or a built-in agent spec string."""
+def play_game(white, black, mode: str, max_plies: int, seed: int, label: str = "", verbose: bool = False,
+              partial_path: str | None = None) -> dict:
+    """Plays one game. Each side is an `LLMPlayer` or a built-in agent spec string.
+
+    With `partial_path`, the move log is saved after every move and an interrupted game resumes
+    from it (long games against slow models would otherwise be lost on a crash).
+    """
     rng = random.Random(seed)
     game = ge.Game(mode, max_plies)
     history: list[tuple[str, str]] = []
     log = []
+    if partial_path and os.path.exists(partial_path):
+        with open(partial_path) as f:
+            log = json.load(f)
+        for e in log:
+            game.play(e["move"])
+            history.append((e["color"], e["move"]))
     t0 = time.time()
     while not game.is_over():
         color = game.turn
@@ -83,16 +94,24 @@ def play_game(white, black, mode: str, max_plies: int, seed: int, label: str = "
         else:
             entry = {"color": color, **side.choose(game, history, rng)}
             mv = entry["move"]
+        entry["phase"] = game.phase
         game.play(mv)
         history.append((color, mv))
         log.append(entry)
+        if partial_path:
+            with open(partial_path + ".tmp", "w") as f:
+                json.dump(log, f)
+            os.replace(partial_path + ".tmp", partial_path)
         if verbose:
             print(f"[{label}] {len(log):3d} {color[0]} {mv:8s} {entry.get('plan', '')[:90]}", flush=True)
     winner, reason = game.outcome()
+    if partial_path and os.path.exists(partial_path):
+        os.remove(partial_path)
     return {
         "label": label, "mode": mode, "max_plies": max_plies, "seed": seed,
         "white": white if isinstance(white, str) else "llm", "black": black if isinstance(black, str) else "llm",
-        "winner": winner, "reason": reason, "plies": game.ply, "final_fen": game.fen(), "moves": log,
+        "winner": winner, "reason": reason, "plies": game.ply, "play_plies": game.play_ply,
+        "final_fen": game.fen(), "moves": log,
         "seconds": round(time.time() - t0, 1),
         "faults": sum(1 for e in log if e.get("fault")),
         "cost": round(sum(e.get("cost", 0.0) for e in log), 4),
@@ -290,14 +309,20 @@ def h2h(args) -> None:
     def one(i: int) -> dict:
         a_white = i % 2 == 0
         white, black = (args.a, args.b) if a_white else (args.b, args.a)
-        rec = play_game(players[white], players[black], args.mode, args.max_plies, seed=7000 + i,
-                        label=f"{white} (W) vs {black} (B) #{i}", verbose=args.verbose)
+        try:
+            rec = play_game(players[white], players[black], args.mode, args.max_plies, seed=7000 + i,
+                            label=f"{white} (W) vs {black} (B) #{i}", verbose=args.verbose,
+                            partial_path=os.path.join(args.run, "games", f"h2h_{i:03d}.partial.json"))
+        except Exception as exc:  # noqa: BLE001 - keep the other games going; this one resumes on rerun
+            print(f"game {i} interrupted: {type(exc).__name__}: {str(exc)[:200]}", flush=True)
+            return {}
         rec["white"], rec["black"] = white, black
         score_a = 0.5 if rec["winner"] is None else float((rec["winner"] == "white") == a_white)
         with open(os.path.join(args.run, "games", f"h2h_{i:03d}.json"), "w") as f:
             json.dump(rec, f, indent=1)
         row = {"game": i, "a": args.a, "b": args.b, "a_white": a_white, "score_a": score_a,
-               "reason": rec["reason"], "plies": rec["plies"], "cost": rec["cost"], "faults": rec["faults"]}
+               "reason": rec["reason"], "plies": rec["plies"], "play_plies": rec["play_plies"],
+               "cost": rec["cost"], "faults": rec["faults"]}
         with open(res_path, "a") as f:
             f.write(json.dumps(row) + "\n")
         print(json.dumps(row), flush=True)
@@ -306,6 +331,9 @@ def h2h(args) -> None:
     todo = [i for i in range(args.games) if i not in done]
     with ThreadPoolExecutor(max_workers=args.concurrency) as ex:
         list(ex.map(one, todo))
+    if not os.path.exists(res_path):
+        print("no finished games yet")
+        return
     with open(res_path) as f:
         rows = [json.loads(line) for line in f if line.strip()]
     n = len(rows)
