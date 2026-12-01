@@ -69,7 +69,12 @@ pub fn evaluate(pos: &Position, me: Color) -> f32 {
 struct Search {
     nodes: u64,
     buf: Vec<Vec<Move>>,
+    /// Resolve captures at the leaves (quiescence) instead of evaluating statically. Used by the
+    /// analysis oracle; the ladder agents keep the plain search they were calibrated with.
+    quiesce: bool,
 }
+
+const QUIESCE_PLIES: u32 = 6;
 
 fn order_key(pos: &Position, mv: Move) -> i32 {
     match mv {
@@ -104,6 +109,9 @@ impl Search {
             }
         }
         if depth == 0 {
+            if self.quiesce && pos.phase == Phase::Play {
+                return self.quiescence(pos, alpha, beta, ply, QUIESCE_PLIES);
+            }
             return evaluate(pos, me);
         }
         let mut moves = std::mem::take(&mut self.buf[ply as usize]);
@@ -130,6 +138,47 @@ impl Search {
             }
         }
         self.buf[ply as usize] = moves;
+        best
+    }
+}
+
+impl Search {
+    /// Capture-only search with stand-pat, so a line is not judged in the middle of an exchange.
+    fn quiescence(&mut self, pos: &Position, mut alpha: f32, beta: f32, ply: u32, left: u32) -> f32 {
+        self.nodes += 1;
+        let me = pos.turn;
+        if pos.find_marshal(me).is_none() {
+            return -(WIN - ply as f32);
+        }
+        if is_marshal_attacked(pos, me.opp()) {
+            return WIN - ply as f32 - 1.0;
+        }
+        let stand = evaluate(pos, me);
+        if left == 0 || stand >= beta {
+            return stand;
+        }
+        if stand > alpha {
+            alpha = stand;
+        }
+        let mut moves = Vec::with_capacity(64);
+        pseudo_legal_moves(pos, &mut moves);
+        moves.retain(|m| matches!(m, Move::Board { action: Action::Capture, .. }));
+        moves.sort_by_key(|&m| order_key(pos, m));
+        let mut best = stand;
+        for &mv in moves.iter() {
+            let mut next = pos.clone();
+            apply(&mut next, mv);
+            let v = -self.quiescence(&next, -beta, -alpha, ply + 1, left - 1);
+            if v > best {
+                best = v;
+            }
+            if best > alpha {
+                alpha = best;
+            }
+            if alpha >= beta {
+                break;
+            }
+        }
         best
     }
 }
@@ -171,6 +220,29 @@ fn draft_move(game: &mut Game, rng: &mut Rng) -> Move {
     legal[rng.below(legal.len())]
 }
 
+/// Exact alpha-beta score (material points, from the mover's point of view) of every legal move
+/// at the given search depth, optionally resolving captures at the leaves. Wins/losses are
+/// reported as about +-10000.
+pub fn score_moves(game: &mut Game, depth: u32, quiesce: bool) -> Vec<(Move, f32)> {
+    let legal = game.legal_moves().to_vec();
+    let pos = game.pos.clone();
+    let me = pos.turn;
+    let mut search = Search { nodes: 0, buf: vec![Vec::new(); depth as usize + 2], quiesce };
+    legal
+        .into_iter()
+        .map(|mv| {
+            let mut next = pos.clone();
+            apply(&mut next, mv);
+            let v = if next.turn == me {
+                search.negamax(&next, depth - 1, f32::NEG_INFINITY, f32::INFINITY, 1)
+            } else {
+                -search.negamax(&next, depth - 1, f32::NEG_INFINITY, f32::INFINITY, 1)
+            };
+            (mv, v)
+        })
+        .collect()
+}
+
 /// Chooses a move for the side to move. Returns (move, nodes searched).
 pub fn choose_move(game: &mut Game, spec: &AgentSpec, rng: &mut Rng) -> (Move, u64) {
     let legal = game.legal_moves().to_vec();
@@ -186,7 +258,7 @@ pub fn choose_move(game: &mut Game, spec: &AgentSpec, rng: &mut Rng) -> (Move, u
             }
             let pos = game.pos.clone();
             let me = pos.turn;
-            let mut search = Search { nodes: 0, buf: vec![Vec::new(); depth as usize + 2] };
+            let mut search = Search { nodes: 0, buf: vec![Vec::new(); depth as usize + 2], quiesce: false };
             let mut moves = legal;
             moves.sort_by_key(|&m| order_key(&pos, m));
             let mut best = f32::NEG_INFINITY;

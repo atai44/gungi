@@ -185,6 +185,20 @@ impl PyGame {
         Ok(move_to_string(&pos, mv))
     }
 
+    /// Alpha-beta score of every legal move at `depth` (>= 1), with captures resolved at the
+    /// leaves unless `quiesce` is false, as (move, score) pairs from the
+    /// mover's point of view; forced wins/losses are about +-10000.
+    #[pyo3(signature = (depth, quiesce=true))]
+    fn analyze(&mut self, py: Python<'_>, depth: u32, quiesce: bool) -> PyResult<Vec<(String, f32)>> {
+        if self.g.is_over() || depth == 0 {
+            return Err(err("game is over or depth is 0"));
+        }
+        let pos = self.g.pos.clone();
+        let g = &mut self.g;
+        let scored = py.detach(|| crate::agents::score_moves(g, depth, quiesce));
+        Ok(scored.into_iter().map(|(m, v)| (move_to_string(&pos, m), v)).collect())
+    }
+
     /// Network input for the current position: float32 array of N_PLANES * 81.
     fn encode<'py>(&self, py: Python<'py>) -> Bound<'py, PyArray1<f32>> {
         let mut buf = vec![0f32; STATE_SIZE];
