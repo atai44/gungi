@@ -360,19 +360,26 @@ def doe_chart(out: dict, path: str) -> None:
             continue
         ax.plot([s["cost"] for _, s in pts], [s["regret"] for _, s in pts], color=colors[model], lw=2, zorder=2,
                 label=f"Claude {model.capitalize()}")
+        # Labels go above for Haiku and Sonnet and below for Opus, whose points sit beside Sonnet's.
+        offset = {"haiku": (0, 9), "sonnet": (0, 9), "opus": (0, -15)}[model]
         for c, s in pts:
             effort = c.split(":")[1]
-            ax.errorbar(s["cost"], s["regret"], yerr=s["se"], color=colors[model], marker=markers[effort], ms=7,
-                        mec="white", mew=1.2, capsize=3, elinewidth=1, zorder=3)
-            ax.annotate(effort, (s["cost"], s["regret"]), xytext=(7, 6), textcoords="offset points", fontsize=8,
-                        color=text)
+            ax.plot([s["cost"]], [s["regret"]], color=colors[model], marker=markers[effort], ms=8, mec="white",
+                    mew=1.4, zorder=3, ls="none")
+            ax.annotate(effort, (s["cost"], s["regret"]), xytext=offset, textcoords="offset points", fontsize=8,
+                        color=text, ha="center")
     ax.set_xscale("log")
     ax.set_xlim(x_lo, x_hi)
     ax.set_xlabel("Cost per move decision, USD (log scale)", color=muted, fontsize=9)
     ax.set_ylabel("Mean regret vs depth-3 search, material points (lower is better)", color=muted, fontsize=9)
-    ax.set_title("Move quality vs cost by model and effort (grey lines: built-in agents on the same positions)",
-                 loc="left", fontsize=10.5, color=text)
-    ax.set_ylim(0, None)
+    ax.set_title("Move quality vs cost by model and effort", loc="left", fontsize=11, color=text, pad=22)
+    ax.text(0, 1.03, "Same positions for every setting; the s.e. of a difference between two settings is about 0.5 "
+            "points. Grey lines: built-in agents.", transform=ax.transAxes, fontsize=8, color=muted)
+    ax.set_ylim(0, 5.8)
+    ticks = [t for t in (0.001, 0.003, 0.01, 0.03, 0.1) if x_lo <= t <= x_hi]
+    ax.set_xticks(ticks)
+    ax.set_xticklabels([f"${t:g}" for t in ticks])
+    ax.minorticks_off()
     for side in ("top", "right"):
         ax.spines[side].set_visible(False)
     for side in ("left", "bottom"):

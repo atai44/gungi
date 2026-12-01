@@ -270,6 +270,57 @@ def rate(args) -> None:
     print(f"generation {args.gen}: Elo {rating:.0f} +- {se:.0f}   {detail}", flush=True)
 
 
+def h2h(args) -> None:
+    """Direct match between two model settings ("model:effort"), colours alternating."""
+    import math
+
+    os.makedirs(os.path.join(args.run, "games"), exist_ok=True)
+    ledger = Ledger(os.path.join(args.run, "ledger.jsonl"))
+    players = {}
+    for spec in (args.a, args.b):
+        model, effort = spec.split(":")
+        client = make_client(model, None if effort == "default" else effort)
+        players[spec] = LLMPlayer(client, ledger, args.mode, "")
+    res_path = os.path.join(args.run, "h2h.jsonl")
+    done = set()
+    if os.path.exists(res_path):
+        with open(res_path) as f:
+            done = {json.loads(line)["game"] for line in f if line.strip()}
+
+    def one(i: int) -> dict:
+        a_white = i % 2 == 0
+        white, black = (args.a, args.b) if a_white else (args.b, args.a)
+        rec = play_game(players[white], players[black], args.mode, args.max_plies, seed=7000 + i,
+                        label=f"{white} (W) vs {black} (B) #{i}", verbose=args.verbose)
+        rec["white"], rec["black"] = white, black
+        score_a = 0.5 if rec["winner"] is None else float((rec["winner"] == "white") == a_white)
+        with open(os.path.join(args.run, "games", f"h2h_{i:03d}.json"), "w") as f:
+            json.dump(rec, f, indent=1)
+        row = {"game": i, "a": args.a, "b": args.b, "a_white": a_white, "score_a": score_a,
+               "reason": rec["reason"], "plies": rec["plies"], "cost": rec["cost"], "faults": rec["faults"]}
+        with open(res_path, "a") as f:
+            f.write(json.dumps(row) + "\n")
+        print(json.dumps(row), flush=True)
+        return row
+
+    todo = [i for i in range(args.games) if i not in done]
+    with ThreadPoolExecutor(max_workers=args.concurrency) as ex:
+        list(ex.map(one, todo))
+    with open(res_path) as f:
+        rows = [json.loads(line) for line in f if line.strip()]
+    n = len(rows)
+    score = sum(r["score_a"] for r in rows)
+    wins = sum(1 for r in rows if r["score_a"] == 1.0)
+    losses = sum(1 for r in rows if r["score_a"] == 0.0)
+    # Elo difference with one virtual draw as a prior, and a standard error from the score variance.
+    p = (score + 0.5) / (n + 1)
+    diff = -400 * math.log10(1 / p - 1)
+    var = sum((r["score_a"] - score / n) ** 2 for r in rows) / max(n - 1, 1) / n
+    se = 400 / math.log(10) * math.sqrt(var) / max(p * (1 - p), 1e-6)
+    print(f"{args.a} vs {args.b}: +{wins} -{losses} ={n - wins - losses}  score {score}/{n}  "
+          f"Elo diff {diff:+.0f} +- {se:.0f}  cost ${ledger.cost:.2f}", flush=True)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -297,11 +348,17 @@ def main() -> None:
     ra.add_argument("--concurrency", type=int, default=4)
     ra.add_argument("--seed", type=int, default=0)
     ra.add_argument("--verbose", action="store_true")
+    hh = sub.add_parser("h2h")
+    hh.add_argument("--run", required=True)
+    hh.add_argument("--a", required=True, help="model:effort")
+    hh.add_argument("--b", required=True, help="model:effort")
+    hh.add_argument("--games", type=int, default=12)
+    hh.add_argument("--mode", default="beginner")
+    hh.add_argument("--max-plies", type=int, default=200)
+    hh.add_argument("--concurrency", type=int, default=6)
+    hh.add_argument("--verbose", action="store_true")
     args = ap.parse_args()
-    if args.cmd == "learn":
-        learn(args)
-    else:
-        rate(args)
+    {"learn": learn, "rate": rate, "h2h": h2h}[args.cmd](args)
 
 
 if __name__ == "__main__":
