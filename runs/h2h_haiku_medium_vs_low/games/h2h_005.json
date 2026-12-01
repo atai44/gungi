@@ -1,0 +1,197 @@
+{
+ "label": "haiku:low (W) vs haiku:medium (B) #5",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 7005,
+ "white": "haiku:low",
+ "black": "haiku:medium",
+ "winner": "black",
+ "reason": "mate",
+ "plies": 20,
+ "final_fen": "3lm4/1raj3y1/p2(sf)2(fa)1p/4s4/9/9/P2(SF)P3P/1YAJN(Lg)1R1/3GM4 w J2NRYPj2nryp beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "c3d3=",
+   "plan": "Stack the Fortress onto my own Samurai at d3 to gain tier-2 reach while keeping my formation compact and the Marshal safe.",
+   "fault": false,
+   "cost": 0.00080659,
+   "seconds": 7.269167423248291,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "c7d7=",
+   "plan": "Build a tier-2 tower on f3 with the Fortress for extra reach while keeping the Marshal safely back.",
+   "fault": false,
+   "cost": 0.0008997900000000001,
+   "seconds": 8.444385051727295,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "J*d2",
+   "plan": "Drop a Major General on d2 to reinforce the area around my Marshal while keeping my pieces out of enemy reach.",
+   "fault": false,
+   "cost": 0.0009288899999999999,
+   "seconds": 8.940987825393677,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "J*d8",
+   "plan": "Drop a Major General on f2 to reinforce the Marshal's defensive cluster without exposing anything.",
+   "fault": false,
+   "cost": 0.0008713900000000001,
+   "seconds": 7.616734743118286,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "e3e4",
+   "plan": "Advance the soldier on e3 to e4 to gain central space while keeping the Marshal fully covered.",
+   "fault": false,
+   "cost": 0.0008284900000000001,
+   "seconds": 6.757248878479004,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e7e6",
+   "plan": "Advance the e3 Soldier to e4 to gain space and contest the enemy Soldier on e6, which is safe from immediate attack.",
+   "fault": false,
+   "cost": 0.0012511900000000001,
+   "seconds": 10.038816928863525,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "g2g4",
+   "plan": "Advance the Archer from g2 to g4 to extend attacking reach while the Marshal stays shielded.",
+   "fault": false,
+   "cost": 0.00104919,
+   "seconds": 8.473071813583374,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e8e6=",
+   "plan": "Stack the Lancer onto the e4 soldier to build a tier-2 tower that controls e5 and supports the centre without weakening the Marshal.",
+   "fault": false,
+   "cost": 0.00211599,
+   "seconds": 18.84230065345764,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "e4e3",
+   "plan": "Retreat the threatened Soldier from e4 to e3, avoiding the Lancer's capture while keeping the center solid.",
+   "fault": false,
+   "cost": 0.0012622900000000001,
+   "seconds": 10.38669466972351,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e6g4x",
+   "plan": "Capture the enemy Archer on c6 with the tier-2 Lancer, removing the piece that threatens to attack my back ranks, accepting an even trade if recaptured.",
+   "fault": false,
+   "cost": 0.00215989,
+   "seconds": 20.660484313964844,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "g3g4x",
+   "plan": "Capture the advanced enemy Lancer on g4 with the Fortress, which is not immediately recapturable, and keep the Samurai on f3 as support.",
+   "fault": false,
+   "cost": 0.00111749,
+   "seconds": 9.54866647720337,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g8g6",
+   "plan": "Advance the Archer from c2 to c4 to threaten a two-square forward shot capturing the enemy Fortress on c6.",
+   "fault": false,
+   "cost": 0.0017679899999999997,
+   "seconds": 14.856126070022583,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "f3g4=",
+   "plan": "Stack Samurai onto Fortress at g4 so the tower is height 2, out of reach of the tier-1 enemy archer on g6.",
+   "fault": false,
+   "cost": 0.00110669,
+   "seconds": 9.347323656082153,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g6g7=",
+   "plan": "Save the threatened Archer by stacking it onto my Fortress on c3, keeping the e4 Soldier defended by the Samurai on d3.",
+   "fault": false,
+   "cost": 0.00177529,
+   "seconds": 15.47604250907898,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "g4e6x",
+   "plan": "Capture the enemy soldier on e6 with the Samurai, gaining material and counterattacking f7 while the archer threatens my g4 tower.",
+   "fault": false,
+   "cost": 0.0018177899999999997,
+   "seconds": 16.89832615852356,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f7e6x",
+   "plan": "Capture the advanced enemy Samurai on e4 with my d3 Samurai, removing a threat to d3 and winning material safely.",
+   "fault": false,
+   "cost": 0.00147319,
+   "seconds": 12.728280782699585,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "g4f4",
+   "plan": "Dodge the archer's g-file shot by moving the Fortress sideways to f4, keeping it safe and central.",
+   "fault": false,
+   "cost": 0.00122629,
+   "seconds": 10.367475271224976,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f9f4x",
+   "plan": "Capture the undefended enemy Fortress on d6 with the General, winning material safely while keeping the Marshal covered.",
+   "fault": false,
+   "cost": 0.00152089,
+   "seconds": 13.680580615997314,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "f1f2",
+   "plan": "Offer the Lieutenant on f2 where the Marshal can recapture, inviting a trade of my Lieutenant for the enemy General.",
+   "fault": false,
+   "cost": 0.00221289,
+   "seconds": 22.0958993434906,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f4f2=",
+   "plan": "Stack General onto d8 so it can't be captured, pinning the Lieutenant and attacking the enemy Marshal with no escape.",
+   "fault": false,
+   "cost": 0.00272039,
+   "seconds": 24.984079837799072,
+   "retries": 0
+  }
+ ],
+ "seconds": 257.4,
+ "faults": 0,
+ "cost": 0.0289
+}

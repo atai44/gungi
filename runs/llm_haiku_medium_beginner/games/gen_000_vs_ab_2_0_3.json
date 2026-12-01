@@ -1,0 +1,126 @@
+{
+ "label": "gen0 vs ab:2 #3",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 20317,
+ "white": "ab:2",
+ "black": "llm",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 17,
+ "final_fen": "3lmg3/1rajnj1y1/p1fs1sf1p/4(np)1(aA)2/9/9/PJFSPSFNP/RYAJN2RY/1P1GML2N b nryp beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "J*b3"
+  },
+  {
+   "color": "black",
+   "move": "J*d8",
+   "plan": "Drop a Major General on f2 to cover the squares around my Marshal and keep the structure solid.",
+   "fault": false,
+   "cost": 0.0007279900000000001,
+   "seconds": 9.145856142044067,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "J*d2"
+  },
+  {
+   "color": "black",
+   "move": "e7e6",
+   "plan": "Advance the central soldier to e4 safely while the enemy is still far away, keeping the formation compact around the Marshal.",
+   "fault": false,
+   "cost": 0.00107399,
+   "seconds": 9.104229927062988,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "Y*i2"
+  },
+  {
+   "color": "black",
+   "move": "N*e7",
+   "plan": "Reinforce the centre with a Lancer drop on e3, adding a defender near the Marshal without exposing anything.",
+   "fault": false,
+   "cost": 0.00104189,
+   "seconds": 8.643953800201416,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "R*a2"
+  },
+  {
+   "color": "black",
+   "move": "J*f8",
+   "plan": "Drop the Major General on d2 to reinforce the Marshal's side and keep the back rank solid.",
+   "fault": false,
+   "cost": 0.00103529,
+   "seconds": 8.380963563919067,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "N*h3"
+  },
+  {
+   "color": "black",
+   "move": "e6e5",
+   "plan": "Advance the e4 Soldier to e5 to gain central space while staying out of enemy reach.",
+   "fault": false,
+   "cost": 0.00102089,
+   "seconds": 8.620240688323975,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "N*i1"
+  },
+  {
+   "color": "black",
+   "move": "e7e6",
+   "plan": "Advance the Lancer to e4, which is safe from enemy reach and supports the e5 soldier.",
+   "fault": false,
+   "cost": 0.0015937899999999999,
+   "seconds": 13.897715091705322,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "P*b1"
+  },
+  {
+   "color": "black",
+   "move": "e5e6=",
+   "plan": "Consolidate the centre by stacking the e5 Soldier onto the e4 Lancer, adding reach without exposing anything to the enemy front line.",
+   "fault": false,
+   "cost": 0.00111539,
+   "seconds": 9.166743278503418,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "g2g4"
+  },
+  {
+   "color": "black",
+   "move": "g8g6",
+   "plan": "Advance archer to c4 to contest the enemy archer on c6; any exchange on c4 is recaptured by my Fortress or Samurai.",
+   "fault": false,
+   "cost": 0.00150279,
+   "seconds": 13.262493371963501,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "g4g6="
+  }
+ ],
+ "seconds": 80.3,
+ "faults": 0,
+ "cost": 0.0091,
+ "llm_score": 0.0
+}
