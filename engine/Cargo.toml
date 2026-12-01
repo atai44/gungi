@@ -1,0 +1,26 @@
+[package]
+name = "gungi_engine"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "gungi_engine"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+rayon = "1.10"
+pyo3 = { version = "0.30", optional = true, features = ["extension-module", "abi3-py310"] }
+numpy = { version = "0.30", optional = true }
+
+[features]
+default = []
+python = ["dep:pyo3", "dep:numpy"]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+debug = false
+
+[profile.test]
+opt-level = 2
