@@ -86,6 +86,39 @@ fn main() {
             let dt = t.elapsed().as_secs_f64();
             println!("perft({depth}) = {n}  ({:.2}s, {:.0} nodes/s)", dt, n as f64 / dt);
         }
+        Some("match") => {
+            // match <mode> <agentA> <agentB> <games> <max_plies> <seed>
+            use gungi_engine::agents::AgentSpec;
+            use gungi_engine::pool::builtin_match;
+            let mode = Mode::from_name(&args[2]).expect("mode");
+            let a = AgentSpec::parse(&args[3]).unwrap();
+            let b = AgentSpec::parse(&args[4]).unwrap();
+            let games: usize = args[5].parse().unwrap();
+            let max_plies: u32 = args[6].parse().unwrap();
+            let seed: u64 = args[7].parse().unwrap();
+            let t = std::time::Instant::now();
+            let recs = builtin_match(a, b, games, mode, max_plies, seed);
+            let (mut wa, mut wb, mut d, mut plies) = (0, 0, 0, 0u64);
+            let mut reasons = std::collections::BTreeMap::new();
+            for r in &recs {
+                plies += r.plies as u64;
+                *reasons.entry(r.reason).or_insert(0) += 1;
+                match r.winner {
+                    None => d += 1,
+                    Some(c) => {
+                        if (c == Color::White) == r.a_is_white {
+                            wa += 1
+                        } else {
+                            wb += 1
+                        }
+                    }
+                }
+            }
+            println!(
+                "{} vs {}: +{} -{} ={}  avg plies {:.0}  {:?}  {:.1}s",
+                args[3], args[4], wa, wb, d, plies as f64 / games as f64, reasons, t.elapsed().as_secs_f64()
+            );
+        }
         _ => eprintln!("usage: gungi_cli trace <mode> <games> <seed> <max_ply> | perft <mode> <depth>"),
     }
 }

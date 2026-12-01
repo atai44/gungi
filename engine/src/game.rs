@@ -72,6 +72,32 @@ pub fn is_insufficient_material(pos: &Position) -> bool {
     }
 }
 
+/// Outcome of a position, given how many times it has occurred (1 = first time) and the number of
+/// play-phase moves made. When the game goes on, the legal moves are returned as well.
+pub fn status_of(pos: &Position, rep_count: u32, play_ply: u32, max_plies: u32) -> (Option<Outcome>, Vec<Move>) {
+    if pos.phase != Phase::Play {
+        return (None, legal_moves(pos));
+    }
+    // The draft does not check marshal safety, so the first player may capture right away.
+    if pos.find_marshal(pos.turn).is_none() {
+        return (Some(Outcome { winner: Some(pos.turn.opp()), reason: Reason::Capture }), Vec::new());
+    }
+    if rep_count >= REPETITION_LIMIT {
+        return (Some(Outcome { winner: None, reason: Reason::Repetition }), Vec::new());
+    }
+    if is_insufficient_material(pos) {
+        return (Some(Outcome { winner: None, reason: Reason::Insufficient }), Vec::new());
+    }
+    let moves = legal_moves(pos);
+    if moves.is_empty() {
+        return (Some(Outcome { winner: Some(pos.turn.opp()), reason: Reason::Mate }), moves);
+    }
+    if max_plies > 0 && play_ply >= max_plies {
+        return (Some(Outcome { winner: None, reason: Reason::PlyLimit }), Vec::new());
+    }
+    (None, moves)
+}
+
 impl Game {
     pub fn new(mode: Mode, max_plies: u32) -> Game {
         Game::from_position(Position::initial(mode), max_plies)
@@ -143,27 +169,19 @@ impl Game {
     }
 
     fn evaluate(&mut self) {
-        let pos = &self.pos;
-        if pos.phase != Phase::Play {
+        if self.pos.phase != Phase::Play {
             return;
         }
-        // The draft does not check marshal safety, so the first player may capture right away.
-        if pos.find_marshal(pos.turn).is_none() {
-            self.outcome = Some(Outcome { winner: Some(pos.turn.opp()), reason: Reason::Capture });
-        } else if self.repetition_count() >= REPETITION_LIMIT {
-            self.outcome = Some(Outcome { winner: None, reason: Reason::Repetition });
-        } else if is_insufficient_material(pos) {
-            self.outcome = Some(Outcome { winner: None, reason: Reason::Insufficient });
-        } else {
-            let moves = legal_moves(pos);
-            if moves.is_empty() {
-                self.outcome = Some(Outcome { winner: Some(pos.turn.opp()), reason: Reason::Mate });
-            } else if self.max_plies > 0 && self.play_ply >= self.max_plies {
-                self.outcome = Some(Outcome { winner: None, reason: Reason::PlyLimit });
-            } else {
-                self.legal = Some(moves);
-            }
+        let (outcome, legal) = status_of(&self.pos, self.repetition_count(), self.play_ply, self.max_plies);
+        self.outcome = outcome;
+        if outcome.is_none() {
+            self.legal = Some(legal);
         }
+    }
+
+    /// Repetition keys of the play-phase positions so far (for search code that tracks history itself).
+    pub fn keys(&self) -> &[u64] {
+        &self.keys
     }
 
     /// Result from `color`'s point of view: +1 win, -1 loss, 0 draw. None while in progress.
