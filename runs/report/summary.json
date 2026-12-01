@@ -1,0 +1,165 @@
+{
+ "mode": "beginner",
+ "max_plies": 200,
+ "ladder": {
+  "random": 0.0,
+  "ab:3": 1406.377751318925,
+  "ab:2:0.25": 582.4867339906608,
+  "ab:1": 134.8307710222312,
+  "ab:2:0.5": 443.3287428977465,
+  "ab:2": 679.2551766385113,
+  "ab:3:0.6": 669.8520893447037,
+  "ab:3:0.3": 985.7259992032369,
+  "ab:2:0.75": 256.75370515085496,
+  "ab:3:0.15": 1148.4739269070826
+ },
+ "az": [
+  {
+   "games": 0,
+   "elo": 56.63579194383288,
+   "se": 57.84277168528194,
+   "iteration": 0,
+   "hours": 0.0,
+   "sims": 128,
+   "detail": {
+    "random": {
+     "score": 6.0,
+     "games": 12,
+     "draws": 12
+    },
+    "ab:1": {
+     "score": 4.0,
+     "games": 12,
+     "draws": 8
+    },
+    "ab:2:0.75": {
+     "score": 4.0,
+     "games": 12,
+     "draws": 8
+    },
+    "ab:2:0.5": {
+     "score": 1.0,
+     "games": 12,
+     "draws": 2
+    }
+   }
+  },
+  {
+   "games": 768,
+   "elo": 133.28356504343284,
+   "se": 55.702736518965146,
+   "iteration": 3,
+   "hours": 0.3573837646510866,
+   "sims": 128,
+   "detail": {
+    "random": {
+     "score": 8.0,
+     "games": 12,
+     "draws": 8
+    },
+    "ab:1": {
+     "score": 6.0,
+     "games": 12,
+     "draws": 12
+    },
+    "ab:2:0.75": {
+     "score": 4.0,
+     "games": 12,
+     "draws": 6
+    },
+    "ab:2:0.5": {
+     "score": 1.5,
+     "games": 12,
+     "draws": 1
+    }
+   }
+  }
+ ],
+ "llm": {
+  "llm_haiku_beginner": {
+   "model": "haiku",
+   "effort": "low",
+   "games_per_gen": 4,
+   "total_cost_usd": 2.94,
+   "calls": 2144,
+   "points": [
+    {
+     "gen": 0,
+     "games": 0,
+     "elo": 457.77250990524965,
+     "se": 111.92463653142883,
+     "detail": {
+      "ab:2:0.75": {
+       "score": 4.0,
+       "games": 4
+      },
+      "ab:2:0.5": {
+       "score": 1.5,
+       "games": 4
+      },
+      "ab:2": {
+       "score": 0.5,
+       "games": 4
+      }
+     },
+     "rating_games": 12
+    },
+    {
+     "gen": 1,
+     "games": 4,
+     "elo": 639.7403664719155,
+     "se": 120.36520514503957,
+     "detail": {
+      "ab:2:0.75": {
+       "score": 4.0,
+       "games": 4
+      },
+      "ab:2:0.5": {
+       "score": 3.0,
+       "games": 4
+      },
+      "ab:2": {
+       "score": 2.0,
+       "games": 4
+      }
+     },
+     "rating_games": 12
+    }
+   ],
+   "learn": [
+    {
+     "gen": 1,
+     "selfplay_games": 4,
+     "results": [
+      [
+       "black",
+       "mate",
+       118
+      ],
+      [
+       null,
+       "ply_limit",
+       200
+      ],
+      [
+       "white",
+       "mate",
+       149
+      ],
+      [
+       null,
+       "ply_limit",
+       200
+      ]
+     ],
+     "faults": 0,
+     "playbook_words": 568,
+     "playbook_updated": true,
+     "seconds": 2498.8,
+     "total_cost": 1.653,
+     "total_calls": 1276
+    }
+   ]
+  }
+ }
+}

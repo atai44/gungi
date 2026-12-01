@@ -1,0 +1,15 @@
+    vs random       6.0/12  (110s)
+    vs ab:1         4.0/12  (113s)
+    vs ab:2:0.75    4.0/12  (105s)
+    vs ab:2:0.5     1.0/12  (94s)
+  eval @ iter 0 (0 games): Elo 57 +- 58 (422s)
+iter    1  games    256  samples   12381  decisive 0.06  plies 194  loss 5.915 (p 5.849 v 0.066)  sp 456s tr 17s
+iter    2  games    512  samples   24746  decisive 0.09  plies 191  loss 4.751 (p 4.660 v 0.091)  sp 438s tr 15s
+iter    3  games    768  samples   34477  decisive 0.09  plies 152  loss 4.581 (p 4.486 v 0.095)  sp 348s tr 13s
+    vs random       8.0/12  (102s)
+    vs ab:1         6.0/12  (119s)
+    vs ab:2:0.75    4.0/12  (106s)
+    vs ab:2:0.5     1.5/12  (94s)
+  eval @ iter 3 (768 games): Elo 133 +- 56 (421s)
+iter    4  games   1024  samples   45100  decisive 0.11  plies 166  loss 4.425 (p 4.324 v 0.100)  sp 520s tr 19s
+iter    5  games   1280  samples   53437  decisive 0.08  plies 131  loss 4.272 (p 4.174 v 0.098)  sp 417s tr 12s

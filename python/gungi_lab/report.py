@@ -71,9 +71,17 @@ def chart(summary: dict, path: str) -> None:
     for run in summary["llm"].values():
         xs_all += [x_of(p["games"]) for p in run["points"]]
     x_max = max(xs_all + [10.0]) * 1.6
+    # Rungs within 30 Elo of each other share one label so the names do not collide.
+    groups: list[tuple[float, list[str]]] = []
     for name, rating in sorted(ladder.items(), key=lambda kv: kv[1]):
         ax.axhline(rating, color=GRID, lw=1, zorder=0)
-        ax.text(x_max * 1.03, rating, name, va="center", ha="left", fontsize=7.5, color=MUTED, clip_on=False)
+        if groups and rating - groups[-1][0] < 30:
+            groups[-1][1].append(name)
+        else:
+            groups.append((rating, [name]))
+    for rating, names in groups:
+        ax.text(x_max * 1.03, rating, " / ".join(names), va="center", ha="left", fontsize=7.5, color=MUTED,
+                clip_on=False)
     if summary["az"]:
         pts = summary["az"]
         xs, ys, es = [x_of(p["games"]) for p in pts], [p["elo"] for p in pts], [p["se"] for p in pts]
@@ -107,7 +115,7 @@ def chart(summary: dict, path: str) -> None:
         ax.spines[side].set_color(GRID)
     ax.tick_params(colors=MUTED, labelsize=8, length=0)
     ax.legend(frameon=False, fontsize=8.5, loc="upper left", labelcolor=TEXT)
-    fig.subplots_adjust(right=0.88)
+    fig.subplots_adjust(right=0.86)
     fig.savefig(path, facecolor="white")
     plt.close(fig)
 

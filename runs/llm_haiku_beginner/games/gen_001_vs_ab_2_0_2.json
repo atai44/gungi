@@ -1,0 +1,135 @@
+{
+ "label": "gen1 vs ab:2 #2",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 1020219,
+ "white": "llm",
+ "black": "ab:2",
+ "winner": "black",
+ "reason": "mate",
+ "plies": 18,
+ "final_fen": "3lm1j2/jran2ay1/pnfsn1frp/4s4/9/4(PN)4/P1FS1S1FP/1YAJ2AR1/3GM(Lg)3 w NRYPyp beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "e3e4",
+   "plan": "Advance the e-file soldier to e4 to start the playbook plan of stacking a Lancer on it for tier-2 reach.",
+   "fault": false,
+   "cost": 0.00048176999999999996,
+   "seconds": 6.296942472457886,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "J*g9"
+  },
+  {
+   "color": "white",
+   "move": "e2e4=",
+   "plan": "Stack the Lancer on e4 to make a tier-2 forward post that enemy tier-1 pieces cannot capture.",
+   "fault": false,
+   "cost": 0.0008561,
+   "seconds": 6.326992988586426,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "J*a8"
+  },
+  {
+   "color": "white",
+   "move": "J*e3",
+   "plan": "Drop a Major General on e3 to back the e4 Lancer tower and keep the Marshal's approach solid before advancing.",
+   "fault": false,
+   "cost": 0.0009086999999999999,
+   "seconds": 7.843210458755493,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "N*b7"
+  },
+  {
+   "color": "white",
+   "move": "J*d2",
+   "plan": "Reinforce the Marshal's side with a Major General on d2, keeping the e4 Lancer tower safe for a later push.",
+   "fault": false,
+   "cost": 0.0009522,
+   "seconds": 8.797986268997192,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "R*h7"
+  },
+  {
+   "color": "white",
+   "move": "e4e7x",
+   "plan": "Free capture of the e7 soldier with the tier-2 Lancer, landing where no enemy piece can recapture.",
+   "fault": false,
+   "cost": 0.0011207,
+   "seconds": 9.551198244094849,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e8e7x"
+  },
+  {
+   "color": "white",
+   "move": "e3e4=",
+   "plan": "Stack the Major General onto the e4 soldier for a tier-2 forward base that tier-1 enemies cannot capture.",
+   "fault": false,
+   "cost": 0.0009847,
+   "seconds": 7.0759992599487305,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "N*d8"
+  },
+  {
+   "color": "white",
+   "move": "e4e6",
+   "plan": "Advance the tier-2 Major General to e6 to threaten the lancer on e7 while staying out of reach of tier-1 enemies.",
+   "fault": false,
+   "cost": 0.0012367,
+   "seconds": 10.885003089904785,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f7e6x"
+  },
+  {
+   "color": "white",
+   "move": "N*e4",
+   "plan": "Drop a Lancer onto e4 to make a safe tier-2 base that threatens the enemy Lancer on e7.",
+   "fault": false,
+   "cost": 0.0010969999999999999,
+   "seconds": 8.55566692352295,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f9f3="
+  },
+  {
+   "color": "white",
+   "move": "g3h3",
+   "plan": "Move the F off g3 to h3 so the enemy General's capture options all lead to my recaptures, and keep the i3 Soldier shielded.",
+   "fault": false,
+   "cost": 0.0029357000000000003,
+   "seconds": 28.166771173477173,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f3f1="
+  }
+ ],
+ "seconds": 93.5,
+ "faults": 0,
+ "cost": 0.0106,
+ "llm_score": 0.0
+}

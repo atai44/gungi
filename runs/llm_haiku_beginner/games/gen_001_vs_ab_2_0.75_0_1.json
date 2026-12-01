@@ -1,0 +1,356 @@
+{
+ "label": "gen1 vs ab:2:0.75 #1",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 1000104,
+ "white": "ab:2:0.75",
+ "black": "llm",
+ "winner": "black",
+ "reason": "mate",
+ "plies": 52,
+ "final_fen": "3l1g3/1ram2a2/p1fs1s(fN)1(py)/9/4p4/6S2/P1n1L3P/5(Fj)1(RA)1/1n3M3 w ryp beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "Y*e3"
+  },
+  {
+   "color": "black",
+   "move": "e7e6",
+   "plan": "Advance the e-file soldier to e4, safe from all enemy reach, as the base for a later Lancer stack.",
+   "fault": false,
+   "cost": 0.0008079999999999999,
+   "seconds": 7.1094701290130615,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "J*b3"
+  },
+  {
+   "color": "black",
+   "move": "e8e6=",
+   "plan": "Stack Lancer onto the e4 soldier for a tier-2 forward base that enemy tier-1 pieces cannot capture.",
+   "fault": false,
+   "cost": 0.000879,
+   "seconds": 7.367430686950684,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "N*c3"
+  },
+  {
+   "color": "black",
+   "move": "J*e7",
+   "plan": "Drop a Major General on e3 to reinforce the center, backing the e4 tower and the Marshal without exposing anything.",
+   "fault": false,
+   "cost": 0.0009142999999999999,
+   "seconds": 7.377115488052368,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "e3c5"
+  },
+  {
+   "color": "black",
+   "move": "J*d6",
+   "plan": "Block the Spy's diagonal with a dropped Major General on f4, which is double-defended and attacks g5.",
+   "fault": false,
+   "cost": 0.0015626,
+   "seconds": 14.492649793624878,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "N*g5"
+  },
+  {
+   "color": "black",
+   "move": "e6e3x",
+   "plan": "Win a soldier with the tier-2 Lancer on e7, where no enemy piece can recapture, while keeping my Marshal safe on e1.",
+   "fault": false,
+   "cost": 0.0017855,
+   "seconds": 15.813014268875122,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "P*b2"
+  },
+  {
+   "color": "black",
+   "move": "d6c5x",
+   "plan": "Capture the threatening enemy Spy on g5 with the Major General, trading it for the Spy and keeping the Marshal safe.",
+   "fault": false,
+   "cost": 0.0017651,
+   "seconds": 16.077722787857056,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "b3c4"
+  },
+  {
+   "color": "black",
+   "move": "c5c4x",
+   "plan": "Trade Major Generals by capturing on g6 to remove the attacker of my g5 piece, keeping material level and my Marshal safe.",
+   "fault": false,
+   "cost": 0.0014245,
+   "seconds": 12.031115055084229,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "i3i2"
+  },
+  {
+   "color": "black",
+   "move": "c4d3x",
+   "plan": "Trade the Major General for the enemy soldier on f7 to open the enemy's right side and cut material evenly.",
+   "fault": false,
+   "cost": 0.0013549,
+   "seconds": 12.47446322441101,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "R*d2"
+  },
+  {
+   "color": "black",
+   "move": "e3e2x",
+   "plan": "Capture the enemy Lancer on e8 to remove the attack on my f7 Major General and win material.",
+   "fault": false,
+   "cost": 0.0025303,
+   "seconds": 22.156044721603394,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "d2e2x"
+  },
+  {
+   "color": "black",
+   "move": "d3e2x",
+   "plan": "Capture the Rider on e8 with the Major General, threatening the enemy Marshal on e9 and forcing a reaction.",
+   "fault": false,
+   "cost": 0.0016665999999999999,
+   "seconds": 14.360783338546753,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "e1e2x"
+  },
+  {
+   "color": "black",
+   "move": "N*e6",
+   "plan": "Drop a Lancer onto the e4 soldier to build a safe tier-2 attacker in the centre.",
+   "fault": false,
+   "cost": 0.0014837000000000001,
+   "seconds": 11.688894033432007,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "J*c4"
+  },
+  {
+   "color": "black",
+   "move": "e6c4x",
+   "plan": "Capture the enemy Major General on g6 with the tier-2 Lancer, winning material safely while my Marshal stays far from danger.",
+   "fault": false,
+   "cost": 0.0013753,
+   "seconds": 10.577988386154175,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "f3g4"
+  },
+  {
+   "color": "black",
+   "move": "N*c6",
+   "plan": "Drop Lancer on g4 so it guards g6; if the Archer captures there, I recapture.",
+   "fault": false,
+   "cost": 0.0022389999999999997,
+   "seconds": 20.177918195724487,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "g2h4"
+  },
+  {
+   "color": "black",
+   "move": "c6c4=",
+   "plan": "Stack the g4 Lancer onto g6 to create a tier-2 tower that tier-1 enemy pieces cannot capture.",
+   "fault": false,
+   "cost": 0.0011992,
+   "seconds": 9.92383074760437,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "e2f3"
+  },
+  {
+   "color": "black",
+   "move": "c4c3x",
+   "plan": "Capture the enemy Fortress-Lancer tower on g7 with my tier-2 Lancer, winning two pieces while keeping the Marshal safe.",
+   "fault": false,
+   "cost": 0.0011858,
+   "seconds": 10.285841703414917,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "c2c4="
+  },
+  {
+   "color": "black",
+   "move": "e7e6=",
+   "plan": "Stack the Major General onto the e4 Soldier for a tier-2 centre base, keeping the Marshal safe and building pressure.",
+   "fault": false,
+   "cost": 0.0011601000000000003,
+   "seconds": 9.118002653121948,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "d1b1"
+  },
+  {
+   "color": "black",
+   "move": "e6c4x",
+   "plan": "Capture the enemy Archer on g6 with the Major General, removing the piece that attacks my Lancer and Fortress.",
+   "fault": false,
+   "cost": 0.0018873999999999996,
+   "seconds": 16.181787729263306,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "h4h3"
+  },
+  {
+   "color": "black",
+   "move": "c4d3",
+   "plan": "Advance the tier-2 Major General to f7 to press the enemy Marshal on d7, where tier-1 enemies cannot touch it.",
+   "fault": false,
+   "cost": 0.0014581000000000002,
+   "seconds": 13.060566186904907,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "f1d3="
+  },
+  {
+   "color": "black",
+   "move": "c4c3=",
+   "plan": "Stack the threatened Lancer from g6 onto g7, making a tier-2 tower the enemy Lieutenant cannot reach.",
+   "fault": false,
+   "cost": 0.0011444,
+   "seconds": 9.272990465164185,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "i2i3"
+  },
+  {
+   "color": "black",
+   "move": "c3b2x",
+   "plan": "Capture the h8 tower with the tier-2 Lancer, removing two enemy pieces and escaping the Lieutenant's sideways attack on g7.",
+   "fault": false,
+   "cost": 0.001534,
+   "seconds": 13.180322408676147,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "d3e3"
+  },
+  {
+   "color": "black",
+   "move": "d3e3=",
+   "plan": "Stack the Major General onto the enemy Lieutenant at e7 to create an uncapturable tier-2 tower beside the enemy Marshal and pin the Lieutenant.",
+   "fault": false,
+   "cost": 0.001448,
+   "seconds": 11.80308723449707,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "f3g2"
+  },
+  {
+   "color": "black",
+   "move": "b2b1x",
+   "plan": "Capture the enemy General on h9 with the Lancer from h8; nothing can recapture there.",
+   "fault": false,
+   "cost": 0.0008857000000000001,
+   "seconds": 5.771056652069092,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "h3h2="
+  },
+  {
+   "color": "black",
+   "move": "e6e5",
+   "plan": "Advance the e-file soldier to e5 to build a central tier-2 base while keeping the Marshal sheltered.",
+   "fault": false,
+   "cost": 0.0013742,
+   "seconds": 11.561240434646606,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "g5g7="
+  },
+  {
+   "color": "black",
+   "move": "e9d8",
+   "plan": "Step the Marshal off the Lancer's diagonal to f2, where no enemy piece reaches it and my f3 and g2 pieces support it.",
+   "fault": false,
+   "cost": 0.0011503,
+   "seconds": 10.388878583908081,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "g2f1"
+  },
+  {
+   "color": "black",
+   "move": "h8i7=",
+   "plan": "Move the hanging Spy from b2 onto my a3 Soldier, saving it and gaining tier-2 diagonal reach.",
+   "fault": false,
+   "cost": 0.0016753999999999998,
+   "seconds": 14.767509937286377,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "g3f2"
+  },
+  {
+   "color": "black",
+   "move": "e3f2=",
+   "plan": "Stack the Major General onto the d8 Fortress: safe from the tier-1 Marshal, pins the Fortress, and threatens to capture the enemy Marshal on d9.",
+   "fault": false,
+   "cost": 0.0022408,
+   "seconds": 21.849918842315674,
+   "retries": 0
+  }
+ ],
+ "seconds": 328.9,
+ "faults": 0,
+ "cost": 0.0381,
+ "llm_score": 1.0
+}

@@ -1,0 +1,105 @@
+{
+ "label": "gen1 vs ab:2:0.75 #0",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 1000003,
+ "white": "llm",
+ "black": "ab:2:0.75",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 13,
+ "final_fen": "1j1lmg1y1/1rar(nN)fay1/p(jp)fs1s2p/9/9/4(PJ)4/P1FS1SF1P/1YAJ2AR1/3GML3 b 2NRYP2n beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "e3e4",
+   "plan": "Advance the e-file soldier to e4 as a safe base, to later stack a Lancer for tier-2 reach.",
+   "fault": false,
+   "cost": 0.00053067,
+   "seconds": 6.593515872955322,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g7f8"
+  },
+  {
+   "color": "white",
+   "move": "e2e4=",
+   "plan": "Stack the Lancer on the e4 soldier to make a tier-2 forward base that tier-1 enemies cannot capture.",
+   "fault": false,
+   "cost": 0.0007859,
+   "seconds": 5.3672194480896,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "J*b9"
+  },
+  {
+   "color": "white",
+   "move": "J*e3",
+   "plan": "Drop a Major General on e3 to back the e4 Lancer tower and strengthen the centre, with no enemy reach on that square.",
+   "fault": false,
+   "cost": 0.0008582000000000002,
+   "seconds": 6.384140729904175,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "J*b7"
+  },
+  {
+   "color": "white",
+   "move": "J*d2",
+   "plan": "Drop the Major General on d2 beside the Marshal to add a defender and cover squares near the king.",
+   "fault": false,
+   "cost": 0.0008886,
+   "seconds": 7.691061973571777,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "Y*h9"
+  },
+  {
+   "color": "white",
+   "move": "e4e7x",
+   "plan": "Capture the e7 soldier with the tier-2 Lancer; the landing square is not attacked by any enemy piece.",
+   "fault": false,
+   "cost": 0.0015012,
+   "seconds": 13.405606269836426,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "P*b7"
+  },
+  {
+   "color": "white",
+   "move": "e3e4=",
+   "plan": "Stack the Major General onto the e4 soldier for a tier-2 forward post that enemy tier-1 pieces cannot capture.",
+   "fault": false,
+   "cost": 0.0013202,
+   "seconds": 12.305187463760376,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "R*d8"
+  },
+  {
+   "color": "white",
+   "move": "e7e8=",
+   "plan": "Stack the e7 Lancer onto the enemy Lancer at e8 to form an uncapturable tier-2 tower that pins it and threatens the Marshal on e9.",
+   "fault": false,
+   "cost": 0.0011833,
+   "seconds": 9.423466920852661,
+   "retries": 0
+  }
+ ],
+ "seconds": 61.2,
+ "faults": 0,
+ "cost": 0.0071,
+ "llm_score": 1.0
+}
