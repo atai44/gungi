@@ -262,7 +262,7 @@ impl PyPool {
     #[new]
     #[pyo3(signature = (mode, player_a, player_b, total_games, parallel, max_plies=300, selfplay=false,
         sims_fast=32, p_full=1.0, temp_plies=0, temperature=1.0, c_puct=1.5, fpu_reduction=0.2,
-        dirichlet_alpha=0.3, dirichlet_eps=0.25, alternate_colors=true, seed=0))]
+        dirichlet_alpha=0.3, dirichlet_eps=0.25, alternate_colors=true, seed=0, adjudicate=false))]
     #[allow(clippy::too_many_arguments)]
     fn new(
         mode: &str,
@@ -282,6 +282,7 @@ impl PyPool {
         dirichlet_eps: f32,
         alternate_colors: bool,
         seed: u64,
+        adjudicate: bool,
     ) -> PyResult<Self> {
         let cfg = PoolConfig {
             mode: parse_mode(mode)?,
@@ -295,7 +296,7 @@ impl PyPool {
             p_full,
             temp_plies,
             temperature,
-            mcts: MctsConfig { c_puct, fpu_reduction, dirichlet_alpha, dirichlet_eps },
+            mcts: MctsConfig { c_puct, fpu_reduction, dirichlet_alpha, dirichlet_eps, adjudicate: adjudicate && selfplay },
             seed,
         };
         Ok(PyPool { pool: RPool::new(cfg) })

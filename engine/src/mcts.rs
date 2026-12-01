@@ -4,7 +4,7 @@
 //! parks there; the caller evaluates the leaf (in a batch with other trees) and calls `expand`.
 
 use crate::encode::{action_index, encode_state, N_ACTIONS};
-use crate::game::{status_of, Game, Outcome};
+use crate::game::{piece_balance_value, status_of, Game, Outcome, Reason};
 use crate::movegen::{apply, Move};
 use crate::rng::Rng;
 use crate::types::*;
@@ -16,11 +16,13 @@ pub struct MctsConfig {
     pub fpu_reduction: f32,
     pub dirichlet_alpha: f32,
     pub dirichlet_eps: f32,
+    /// Score move-limit draws by piece balance instead of 0 (training aid, see `piece_balance_value`).
+    pub adjudicate: bool,
 }
 
 impl Default for MctsConfig {
     fn default() -> Self {
-        MctsConfig { c_puct: 1.5, fpu_reduction: 0.2, dirichlet_alpha: 0.3, dirichlet_eps: 0.25 }
+        MctsConfig { c_puct: 1.5, fpu_reduction: 0.2, dirichlet_alpha: 0.3, dirichlet_eps: 0.25, adjudicate: false }
     }
 }
 
@@ -96,7 +98,13 @@ impl Tree {
 
     fn make_node(&self, pos: Position, play_ply: u32, rep: u32) -> Node {
         let (outcome, legal) = status_of(&pos, rep, play_ply, self.max_plies);
-        let terminal = outcome.map(|o| result_value(o, pos.turn));
+        let terminal = outcome.map(|o| {
+            if self.cfg.adjudicate && o.reason == Reason::PlyLimit {
+                piece_balance_value(&pos, pos.turn)
+            } else {
+                result_value(o, pos.turn)
+            }
+        });
         let key = if pos.phase == Phase::Play { pos.repetition_key() } else { 0 };
         Node { pos, play_ply, rep, key, edges: Vec::new(), n: 0, w: 0.0, expanded: false, terminal, legal }
     }

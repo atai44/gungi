@@ -73,7 +73,7 @@ def selfplay(model, args, games: int, seed: int) -> tuple[list[dict], float]:
         args.mode, f"net:0:{args.sims}", f"net:0:{args.sims}", games, min(games, args.parallel),
         max_plies=args.max_plies, selfplay=True, sims_fast=args.sims_fast, p_full=args.p_full,
         temp_plies=args.temp_plies, temperature=1.0, c_puct=args.c_puct,
-        dirichlet_alpha=args.dirichlet_alpha, dirichlet_eps=0.25, seed=seed,
+        dirichlet_alpha=args.dirichlet_alpha, dirichlet_eps=0.25, seed=seed, adjudicate=args.adjudicate,
     )
     t = time.time()
     records = arena.run_pool(pool, {0: model})
@@ -285,6 +285,8 @@ def main() -> None:
     t.add_argument("--weight-decay", type=float, default=1e-4)
     t.add_argument("--value-weight", type=float, default=1.0)
     t.add_argument("--q-weight", type=float, default=0.0, help="blend search value into the value target")
+    t.add_argument("--adjudicate", action="store_true",
+                   help="score move-limit draws in self-play by piece balance (up to +-0.5) instead of 0")
     t.add_argument("--checkpoint-every", type=int, default=5)
     t.add_argument("--eval-every", type=int, default=0, help="rate against the ladder every k iterations (0 = never)")
     t.add_argument("--eval-games", type=int, default=16, help="games per ladder rung")

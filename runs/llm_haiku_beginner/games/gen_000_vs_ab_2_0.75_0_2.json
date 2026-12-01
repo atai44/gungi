@@ -1,0 +1,248 @@
+{
+ "label": "gen0 vs ab:2:0.75 #2",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 202,
+ "white": "llm",
+ "black": "ab:2:0.75",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 35,
+ "final_fen": "p1ylng2r/n1am1j1y1/pr(Nj)1(pL)sf1p/5a3/4P4/4(JN)2R1/P1F(SG)JS2P/1YA3A2/4M4 b NRYP beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "e3e4",
+   "plan": "Advance the Soldier from e3 to e4 to gain space while no enemy piece can reach it next turn.",
+   "fault": false,
+   "cost": 0.00085919,
+   "seconds": 7.954018592834473,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "Y*c9"
+  },
+  {
+   "color": "white",
+   "move": "N*e3",
+   "plan": "Drop a Lancer on e3 to reinforce the centre behind the advanced Soldier while keeping the Marshal well protected.",
+   "fault": false,
+   "cost": 0.00090749,
+   "seconds": 7.326068878173828,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "N*i7"
+  },
+  {
+   "color": "white",
+   "move": "e4e5",
+   "plan": "Advance the e4 soldier to e5 to gain central space; it is not attackable next turn.",
+   "fault": false,
+   "cost": 0.00120439,
+   "seconds": 10.824207067489624,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e9d8"
+  },
+  {
+   "color": "white",
+   "move": "e3e5=",
+   "plan": "Strengthen the advanced e5 outpost by stacking the Lancer onto the Soldier, extending its reach without exposing the Marshal.",
+   "fault": false,
+   "cost": 0.00093589,
+   "seconds": 7.634272336959839,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "J*b7"
+  },
+  {
+   "color": "white",
+   "move": "e2e3",
+   "plan": "Develop the Lancer from e2 to e3 toward the centre, keeping all pieces protected and the Marshal safe.",
+   "fault": false,
+   "cost": 0.00130679,
+   "seconds": 11.14505934715271,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "J*f8"
+  },
+  {
+   "color": "white",
+   "move": "J*e4",
+   "plan": "Reinforce the centre with a Major General on e4, supporting the e5 tower without exposing pieces to recapture.",
+   "fault": false,
+   "cost": 0.00129289,
+   "seconds": 11.211880683898926,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "R*i9"
+  },
+  {
+   "color": "white",
+   "move": "e5c7x",
+   "plan": "Trade my tier-2 Lancer for the enemy Fortress on c7, removing a key defender and opening the enemy's left side.",
+   "fault": false,
+   "cost": 0.0014819899999999999,
+   "seconds": 12.999457597732544,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "b7c7="
+  },
+  {
+   "color": "white",
+   "move": "d1d3=",
+   "plan": "Stack the General onto d3 to create a stronger tier-2 piece in the center while keeping the Marshal safe on e1.",
+   "fault": false,
+   "cost": 0.00125979,
+   "seconds": 12.541213512420654,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e8e9"
+  },
+  {
+   "color": "white",
+   "move": "e3e4=",
+   "plan": "Stack the Lancer onto my Major General at e4 to raise its tier and central reach, keeping the Marshal and General safe.",
+   "fault": false,
+   "cost": 0.00142909,
+   "seconds": 13.087183237075806,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "b8b7"
+  },
+  {
+   "color": "white",
+   "move": "J*e3",
+   "plan": "Drop the Major General onto e3 to reinforce the centre behind my advanced pieces, avoiding the trade on d7 where the enemy Marshal on d8 would recapture.",
+   "fault": false,
+   "cost": 0.00125529,
+   "seconds": 11.248543977737427,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "N*a8"
+  },
+  {
+   "color": "white",
+   "move": "f1g2=",
+   "plan": "Stack Lieutenant General onto Archer at g2 to raise its tier and reach without exposing anything.",
+   "fault": false,
+   "cost": 0.0013147900000000001,
+   "seconds": 11.5822434425354,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "i7g5"
+  },
+  {
+   "color": "white",
+   "move": "i3i4",
+   "plan": "Advance the i3 Soldier to i4 on the quiet right flank, where no enemy piece currently attacks it, to gain space without risking material.",
+   "fault": false,
+   "cost": 0.0020318899999999997,
+   "seconds": 19.14264488220215,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g5g3x"
+  },
+  {
+   "color": "white",
+   "move": "g2g3x",
+   "plan": "Capture the intruding enemy Lancer on g3 with my Lieutenant General, winning material while the square stays unattacked.",
+   "fault": false,
+   "cost": 0.0010061900000000001,
+   "seconds": 9.297860145568848,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "P*a9"
+  },
+  {
+   "color": "white",
+   "move": "g3e5=",
+   "plan": "Stack the Lieutenant onto e5 to gain tier-2 reach without giving up material, keeping the General and Marshal safe.",
+   "fault": false,
+   "cost": 0.0013220900000000002,
+   "seconds": 11.54566478729248,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "d7d6"
+  },
+  {
+   "color": "white",
+   "move": "e5d6x",
+   "plan": "Capture the enemy Samurai on d6 with the Lieutenant, setting up a General recapture on d6 if the Major General retakes.",
+   "fault": false,
+   "cost": 0.00142069,
+   "seconds": 14.157931804656982,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g8f6"
+  },
+  {
+   "color": "white",
+   "move": "h2h4",
+   "plan": "Develop the Rider to h4, a square no enemy piece currently attacks, while keeping the Marshal and the Lieutenant safe.",
+   "fault": false,
+   "cost": 0.0018134899999999996,
+   "seconds": 16.058192491531372,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "c9a7="
+  },
+  {
+   "color": "white",
+   "move": "i4i3",
+   "plan": "Make a safe waiting move, retreating the i4 soldier to i3 away from enemy reach while avoiding the Lancer trade on e7.",
+   "fault": false,
+   "cost": 0.00125409,
+   "seconds": 10.09695315361023,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "a7c9"
+  },
+  {
+   "color": "white",
+   "move": "d6e7=",
+   "plan": "Stack the Lieutenant on the enemy soldier at e7 so it can't be taken by the tier-1 enemy pieces, and threaten to capture the enemy Marshal on d8.",
+   "fault": false,
+   "cost": 0.0016423899999999996,
+   "seconds": 14.733837127685547,
+   "retries": 0
+  }
+ ],
+ "seconds": 212.6,
+ "faults": 0,
+ "cost": 0.0237,
+ "llm_score": 1.0
+}

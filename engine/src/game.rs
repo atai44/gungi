@@ -72,6 +72,23 @@ pub fn is_insufficient_material(pos: &Position) -> bool {
     }
 }
 
+/// Soft score for games cut by the move limit, from `me`'s point of view: half a win at most,
+/// growing with the difference in pieces still in the game (board + hand). This is an optional
+/// training aid (not a rule): it gives self-play a learning signal when most games are drawn.
+pub fn piece_balance_value(pos: &Position, me: Color) -> f32 {
+    let mut count = [0i32; 2];
+    for t in pos.board.iter() {
+        for &p in t.pieces() {
+            count[p.color().idx()] += 1;
+        }
+    }
+    for c in 0..2 {
+        count[c] += pos.hands[c].iter().map(|&x| x as i32).sum::<i32>();
+    }
+    let diff = (count[me.idx()] - count[me.opp().idx()]) as f32;
+    0.5 * (diff / 4.0).tanh()
+}
+
 /// Outcome of a position, given how many times it has occurred (1 = first time) and the number of
 /// play-phase moves made. When the game goes on, the legal moves are returned as well.
 pub fn status_of(pos: &Position, rep_count: u32, play_ply: u32, max_plies: u32) -> (Option<Outcome>, Vec<Move>) {

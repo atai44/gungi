@@ -113,11 +113,13 @@ impl Slot {
         self.pending = false;
     }
 
-    fn finalize(&mut self) {
+    fn finalize(&mut self, adjudicate: bool) {
         let outcome = self.game.outcome().expect("finalize on unfinished game");
         let mut samples = std::mem::take(&mut self.samples);
+        let soft = adjudicate && outcome.reason == crate::game::Reason::PlyLimit;
         for s in samples.iter_mut() {
             s.z = match outcome.winner {
+                None if soft => crate::game::piece_balance_value(&self.game.pos, s.turn),
                 None => 0.0,
                 Some(w) if w == s.turn => 1.0,
                 Some(_) => -1.0,
@@ -147,7 +149,7 @@ impl Slot {
                 return;
             }
             if self.game.is_over() {
-                self.finalize();
+                self.finalize(cfg.selfplay && cfg.mcts.adjudicate);
                 let index = next_index.fetch_add(1, Ordering::Relaxed);
                 if index < cfg.total_games {
                     self.start(cfg, index);
