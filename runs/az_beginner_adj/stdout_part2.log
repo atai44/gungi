@@ -1,0 +1,26 @@
+resumed from runs/az_beginner_adj/checkpoints/iter_00006.pt: iteration 6, 1536 games, 61346 samples in window
+iter    7  games   1792  samples   69239  decisive 0.08  plies 122  loss 3.975 (p 3.880 v 0.095)  sp 431s tr 12s
+iter    8  games   2048  samples   78721  decisive 0.07  plies 148  loss 3.867 (p 3.772 v 0.096)  sp 604s tr 15s
+iter    9  games   2304  samples   86952  decisive 0.04  plies 128  loss 3.769 (p 3.675 v 0.094)  sp 451s tr 18s
+    vs random       8.0/12  (136s)
+    vs ab:1         6.0/12  (132s)
+    vs ab:2:0.75    4.5/12  (138s)
+    vs ab:2:0.5     3.0/12  (122s)
+  eval @ iter 9 (2304 games): Elo 166 +- 55 (528s)
+iter   10  games   2560  samples   95268  decisive 0.04  plies 129  loss 3.653 (p 3.563 v 0.090)  sp 471s tr 18s
+iter   11  games   2816  samples  103156  decisive 0.01  plies 124  loss 3.556 (p 3.471 v 0.085)  sp 462s tr 12s
+iter   12  games   3072  samples  110567  decisive 0.02  plies 117  loss 3.525 (p 3.440 v 0.085)  sp 317s tr 9s
+    vs random       9.0/12  (101s)
+    vs ab:1         6.0/12  (122s)
+    vs ab:2:0.75    6.5/12  (99s)
+    vs ab:2:0.5     3.0/12  (97s)
+  eval @ iter 12 (3072 games): Elo 215 +- 55 (419s)
+iter   13  games   3328  samples  119687  decisive 0.08  plies 145  loss 3.454 (p 3.371 v 0.083)  sp 321s tr 11s
+iter   14  games   3584  samples  127568  decisive 0.05  plies 123  loss 3.408 (p 3.325 v 0.083)  sp 302s tr 12s
+iter   15  games   3840  samples  135449  decisive 0.02  plies 125  loss 3.351 (p 3.272 v 0.079)  sp 316s tr 9s
+    vs random       8.5/12  (104s)
+    vs ab:1         6.5/12  (109s)
+    vs ab:2:0.75    5.5/12  (99s)
+    vs ab:2:0.5     1.5/12  (95s)
+  eval @ iter 15 (3840 games): Elo 174 +- 55 (408s)
+done

@@ -286,7 +286,7 @@ def main() -> None:
     t.add_argument("--value-weight", type=float, default=1.0)
     t.add_argument("--q-weight", type=float, default=0.0, help="blend search value into the value target")
     t.add_argument("--adjudicate", action="store_true",
-                   help="score move-limit draws in self-play by piece balance (up to +-0.5) instead of 0")
+                   help="score move-limit and repetition draws in self-play by piece balance (up to +-0.5) instead of 0")
     t.add_argument("--checkpoint-every", type=int, default=5)
     t.add_argument("--eval-every", type=int, default=0, help="rate against the ladder every k iterations (0 = never)")
     t.add_argument("--eval-games", type=int, default=16, help="games per ladder rung")

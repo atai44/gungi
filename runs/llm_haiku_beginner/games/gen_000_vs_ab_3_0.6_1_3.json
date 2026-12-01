@@ -1,0 +1,87 @@
+{
+ "label": "gen0 vs ab:3:0.6 #3",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 20318,
+ "white": "ab:3:0.6",
+ "black": "llm",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 11,
+ "final_fen": "3lmg3/2a1(nG)1ay1/pr(fj)spsf2/9/8p/4P4/PF1SPSF1P/1YA1N1(AY)R1/4ML3 b 2J2NRj2nryp beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "Y*g2"
+  },
+  {
+   "color": "black",
+   "move": "J*d8",
+   "plan": "Drop a Major General on f2 to add a defender beside my Marshal and strengthen the back rank without exposing anything.",
+   "fault": false,
+   "cost": 0.0008864900000000001,
+   "seconds": 8.155896186828613,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "d1d3="
+  },
+  {
+   "color": "black",
+   "move": "i7i6",
+   "plan": "Make a safe, low-risk pawn advance on the a-file while keeping the Marshal's defensive structure intact.",
+   "fault": false,
+   "cost": 0.0010762900000000001,
+   "seconds": 8.759508609771729,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "d3d7="
+  },
+  {
+   "color": "black",
+   "move": "b8b7",
+   "plan": "Develop the Rider to h3 to support the front while keeping the L-f1 recapture on f2 intact.",
+   "fault": false,
+   "cost": 0.0018488899999999997,
+   "seconds": 18.329697132110596,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "c3b3"
+  },
+  {
+   "color": "black",
+   "move": "i6i5",
+   "plan": "Make a quiet pawn advance that keeps the f2/e3 defenders (Lieutenant General, Marshal) in place and the Marshal safe.",
+   "fault": false,
+   "cost": 0.0019499899999999998,
+   "seconds": 16.708595037460327,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "P*e4"
+  },
+  {
+   "color": "black",
+   "move": "d8c7=",
+   "plan": "Stack the Major General onto g3 to reach tier 2, threatening to capture the enemy General on f3 sideways next turn.",
+   "fault": false,
+   "cost": 0.0015975899999999999,
+   "seconds": 14.809391736984253,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "d7e8="
+  }
+ ],
+ "seconds": 66.9,
+ "faults": 0,
+ "cost": 0.0074,
+ "llm_score": 0.0
+}

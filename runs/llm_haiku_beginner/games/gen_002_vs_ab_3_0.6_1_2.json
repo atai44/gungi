@@ -1,0 +1,677 @@
+{
+ "label": "gen2 vs ab:3:0.6 #2",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 2020223,
+ "white": "llm",
+ "black": "ab:3:0.6",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 101,
+ "final_fen": "3G2m2/8L/p4N3/4A3p/8(pY)/4P4/P1F(SJ)4P/3M4R/2Y3R2 b P beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "e3e4",
+   "plan": "Open the centre with the e-file soldier to e4, a square no enemy piece reaches, so the Lancer can stack on it next.",
+   "fault": false,
+   "cost": 0.00057078,
+   "seconds": 6.637399911880493,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e8d7="
+  },
+  {
+   "color": "white",
+   "move": "e2e4=",
+   "plan": "Stack Lancer onto e4 to make a tier-2 forward tower, following the proven opening.",
+   "fault": false,
+   "cost": 0.00092621,
+   "seconds": 7.767175912857056,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f9f7="
+  },
+  {
+   "color": "white",
+   "move": "J*e2",
+   "plan": "Drop a Major General on e2 beside my Marshal to solidify the back rank before committing forward.",
+   "fault": false,
+   "cost": 0.00131541,
+   "seconds": 10.957099199295044,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "Y*g9"
+  },
+  {
+   "color": "white",
+   "move": "J*e3",
+   "plan": "Drop a Major General on e3 to support the e4 Lancer and keep the centre solid without hanging anything.",
+   "fault": false,
+   "cost": 0.00178371,
+   "seconds": 17.88834834098816,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "h8g7="
+  },
+  {
+   "color": "white",
+   "move": "g2g4",
+   "plan": "Advance the Archer to g4 safely, adding pressure in front of the enemy Samurai and General while keeping the Marshal sheltered.",
+   "fault": false,
+   "cost": 0.0022479099999999997,
+   "seconds": 21.359803199768066,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "c7d8"
+  },
+  {
+   "color": "white",
+   "move": "e4e7x",
+   "plan": "Trade Lancer for the e7 soldier to open the e-file and remove a forward enemy piece; my Marshal stays safe on e1.",
+   "fault": false,
+   "cost": 0.0016035099999999998,
+   "seconds": 15.889123439788818,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "R*e8"
+  },
+  {
+   "color": "white",
+   "move": "e7d8x",
+   "plan": "Trade the attacked Lancer for the enemy Fortress on d8 rather than losing it for nothing.",
+   "fault": false,
+   "cost": 0.0017845099999999998,
+   "seconds": 15.962577819824219,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e9f8"
+  },
+  {
+   "color": "white",
+   "move": "d8d9x",
+   "plan": "Take the Lieutenant on d9 with the Lancer; no enemy piece can recapture there, so this wins material safely.",
+   "fault": false,
+   "cost": 0.00121381,
+   "seconds": 9.913463354110718,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "P*i8"
+  },
+  {
+   "color": "white",
+   "move": "g4g3=",
+   "plan": "Stack the Archer onto my Fortress at g3 to make a tier-2 piece with longer reach, keeping my Marshal and back rank safe.",
+   "fault": false,
+   "cost": 0.00102241,
+   "seconds": 10.292686462402344,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "d7d9x"
+  },
+  {
+   "color": "white",
+   "move": "e3e4=",
+   "plan": "Build a tier-2 Major General on e4 to advance safely, keeping e2 ready to recapture on f3.",
+   "fault": false,
+   "cost": 0.0013870100000000002,
+   "seconds": 12.84751558303833,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f7f3="
+  },
+  {
+   "color": "white",
+   "move": "e2d3=",
+   "plan": "Raise the Major General to tier 2 on d3 to threaten the enemy General on f3, while keeping the Marshal and the back rank covered.",
+   "fault": false,
+   "cost": 0.00247901,
+   "seconds": 24.391846656799316,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f3f1="
+  },
+  {
+   "color": "white",
+   "move": "e1d2",
+   "plan": "Only legal move; step the Marshal off e1 to d2 to escape the attack.",
+   "fault": false,
+   "cost": 0.0005006100000000001,
+   "seconds": 5.065130949020386,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "N*c1"
+  },
+  {
+   "color": "white",
+   "move": "b2c1x",
+   "plan": "Spy takes the Lancer on c1, removing the threat to my Archer while keeping the c1 landing square safe.",
+   "fault": false,
+   "cost": 0.00189551,
+   "seconds": 16.444679498672485,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "J*b1"
+  },
+  {
+   "color": "white",
+   "move": "d1e2",
+   "plan": "Pull the General off the enemy General's rank-1 line to e2, next to my Marshal so any capture is recaptured.",
+   "fault": false,
+   "cost": 0.00268951,
+   "seconds": 27.282843589782715,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "N*h9"
+  },
+  {
+   "color": "white",
+   "move": "N*e3",
+   "plan": "Add a Lancer beside the Marshal on e3 while keeping G on e2 to block the enemy Lieutenant's diagonal.",
+   "fault": false,
+   "cost": 0.0017528099999999998,
+   "seconds": 16.716124534606934,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "J*e8"
+  },
+  {
+   "color": "white",
+   "move": "e2e3=",
+   "plan": "Stack the General onto the Lancer on e3 to create a tier-2 slider covering the center while the Marshal stays safe on d2.",
+   "fault": false,
+   "cost": 0.00140491,
+   "seconds": 12.900874614715576,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e8f7="
+  },
+  {
+   "color": "white",
+   "move": "c2c1=",
+   "plan": "Stack the Archer onto the Spy at c1 so the tower is tier 2 and safe from the enemy piece on b1.",
+   "fault": false,
+   "cost": 0.0025155100000000003,
+   "seconds": 25.080592393875122,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f1i1"
+  },
+  {
+   "color": "white",
+   "move": "f1h3",
+   "plan": "Move the Lieutenant off the attacked f1 to h3, where it guards the Soldier on i3 and trades for the enemy general if it captures.",
+   "fault": false,
+   "cost": 0.0017939099999999997,
+   "seconds": 17.305739402770996,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "i8i7="
+  },
+  {
+   "color": "white",
+   "move": "h2i2",
+   "plan": "Block the i-file with the Rider so the enemy General on i1 can't reach my Soldier on i3 without a recapture.",
+   "fault": false,
+   "cost": 0.00224601,
+   "seconds": 21.757858514785767,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "i1i2="
+  },
+  {
+   "color": "white",
+   "move": "g3g2",
+   "plan": "Block the General's rank-2 attack on the Marshal with the tier-2 Archer, inviting a trade that removes the enemy General.",
+   "fault": false,
+   "cost": 0.0017425099999999998,
+   "seconds": 17.35466766357422,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "b8b7"
+  },
+  {
+   "color": "white",
+   "move": "N*d4",
+   "plan": "Drop the Lancer on d4 to support the e4 Major General and wall off the centre without exposing it to enemy jumps.",
+   "fault": false,
+   "cost": 0.0026138100000000003,
+   "seconds": 25.31973624229431,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "b1a1"
+  },
+  {
+   "color": "white",
+   "move": "h3d7=",
+   "plan": "Stack the Lieutenant on the enemy Samurai at d7 so the tier-2 tower can't be taken, pinning the Samurai and threatening c8 and e8.",
+   "fault": false,
+   "cost": 0.0035973100000000003,
+   "seconds": 35.645787954330444,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "b7b9"
+  },
+  {
+   "color": "white",
+   "move": "d7i2x",
+   "plan": "Capture the enemy General and Rider on i2 with the tier-2 Lieutenant, since no enemy piece can recapture there.",
+   "fault": false,
+   "cost": 0.00119971,
+   "seconds": 10.08284878730774,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f7h5"
+  },
+  {
+   "color": "white",
+   "move": "f3f4",
+   "plan": "Advance the Samurai to f4 safely, building toward the enemy's right side without giving up material.",
+   "fault": false,
+   "cost": 0.00222121,
+   "seconds": 21.58432102203369,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "i7i5"
+  },
+  {
+   "color": "white",
+   "move": "d4d5",
+   "plan": "Advance the Lancer to d5 safely to build central pressure without giving up material.",
+   "fault": false,
+   "cost": 0.0016999099999999998,
+   "seconds": 15.077127456665039,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "a1a2"
+  },
+  {
+   "color": "white",
+   "move": "a3a2x",
+   "plan": "Take the undefended enemy Major General on a2 with the Soldier from a3, winning material safely.",
+   "fault": false,
+   "cost": 0.0009348100000000001,
+   "seconds": 7.350026369094849,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g7h6"
+  },
+  {
+   "color": "white",
+   "move": "d5d7x",
+   "plan": "Win the Soldier on d7 with the Lancer, then recapture with the Lieutenant if the enemy Lancer retakes.",
+   "fault": false,
+   "cost": 0.0016580099999999997,
+   "seconds": 15.112474203109741,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g8f6"
+  },
+  {
+   "color": "white",
+   "move": "d7d9x",
+   "plan": "Take the free Lancer on d9 with a jump that no enemy piece can answer, gaining material.",
+   "fault": false,
+   "cost": 0.00124291,
+   "seconds": 10.666512727737427,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f6f4x"
+  },
+  {
+   "color": "white",
+   "move": "g2f4x",
+   "plan": "Capture the enemy Archer on f4 with my Archer, removing the threat to g2 and setting up a favorable exchange with the Major General behind.",
+   "fault": false,
+   "cost": 0.00143151,
+   "seconds": 13.542842388153076,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "h6f4x"
+  },
+  {
+   "color": "white",
+   "move": "e4f4x",
+   "plan": "Capture the loose enemy Spy on f4 with the tier-2 Major General, which no enemy piece can recapture, and keep the General guarding the Marshal.",
+   "fault": false,
+   "cost": 0.00124101,
+   "seconds": 10.72695255279541,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f8f9"
+  },
+  {
+   "color": "white",
+   "move": "i2c8x",
+   "plan": "Take the free Archer on c8 with the tier-2 Lieutenant, since no enemy piece can recapture on c8.",
+   "fault": false,
+   "cost": 0.00117091,
+   "seconds": 10.711694478988647,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g9i7="
+  },
+  {
+   "color": "white",
+   "move": "c8b9x",
+   "plan": "Take the free Rider on b9 with the Lieutenant, gaining material without exposing anything.",
+   "fault": false,
+   "cost": 0.0008930100000000001,
+   "seconds": 6.477131605148315,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e8e9"
+  },
+  {
+   "color": "white",
+   "move": "e3e4=",
+   "plan": "Stack the General on e4 to make a tier-2 slider that threatens the Rider on e9 down an open file.",
+   "fault": false,
+   "cost": 0.0018519099999999998,
+   "seconds": 17.266659021377563,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "i7f4x"
+  },
+  {
+   "color": "white",
+   "move": "e3f4x",
+   "plan": "Take the undefended enemy Spy on f4 with the Lancer from e3, winning material with no recapture.",
+   "fault": false,
+   "cost": 0.00108141,
+   "seconds": 9.4470055103302,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g7f8"
+  },
+  {
+   "color": "white",
+   "move": "e4e9=",
+   "plan": "Stack the General on the pinned Rider at e9 to threaten the enemy Marshal on f9, which it cannot capture back.",
+   "fault": false,
+   "cost": 0.00160601,
+   "seconds": 14.316887140274048,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f9g8"
+  },
+  {
+   "color": "white",
+   "move": "c1e4=",
+   "plan": "Stack the Archer onto e4 to build a safe tier-2 forward tower that extends my reach toward the enemy's f7 and e7 squares.",
+   "fault": false,
+   "cost": 0.0018053099999999999,
+   "seconds": 17.159443855285645,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "h5i5="
+  },
+  {
+   "color": "white",
+   "move": "f4f5",
+   "plan": "Advance the Lancer to f5 safely, threatening its two-square jump onto the enemy Samurai on f7.",
+   "fault": false,
+   "cost": 0.0014080100000000001,
+   "seconds": 11.971304416656494,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g8h7"
+  },
+  {
+   "color": "white",
+   "move": "e9h9x",
+   "plan": "Take the h9 Lancer with the tier-2 General, which is unrecapturable and threatens the enemy Marshal down the open h-file.",
+   "fault": false,
+   "cost": 0.00145691,
+   "seconds": 11.940057039260864,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "h7i6"
+  },
+  {
+   "color": "white",
+   "move": "f5f7x",
+   "plan": "Trade my Lancer for the enemy Samurai on f7 to reduce material, keeping my Marshal and General safe.",
+   "fault": false,
+   "cost": 0.0032103100000000005,
+   "seconds": 28.753639936447144,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f8e8"
+  },
+  {
+   "color": "white",
+   "move": "h9e9x",
+   "plan": "Capture the enemy Rider on e9 with the General for free, removing the piece that threatens my back ranks.",
+   "fault": false,
+   "cost": 0.00114511,
+   "seconds": 9.54497766494751,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e8d9x"
+  },
+  {
+   "color": "white",
+   "move": "e9d9x",
+   "plan": "Take the undefended enemy Fortress on d9 with the General for a free material gain, keeping the Marshal far from enemy reach.",
+   "fault": false,
+   "cost": 0.00131841,
+   "seconds": 11.096544742584229,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "i5g3x"
+  },
+  {
+   "color": "white",
+   "move": "R*g1",
+   "plan": "Drop a Rider on g1 to attack the loose enemy Major General on g3 without exposing my Marshal.",
+   "fault": false,
+   "cost": 0.00143101,
+   "seconds": 14.481706142425537,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g3g4"
+  },
+  {
+   "color": "white",
+   "move": "b9g4x",
+   "plan": "Take the loose enemy Major General on g4 with the Lieutenant, a free capture no enemy piece can recapture.",
+   "fault": false,
+   "cost": 0.0011167100000000001,
+   "seconds": 9.27980351448059,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "i6h6"
+  },
+  {
+   "color": "white",
+   "move": "e4e6",
+   "plan": "Advance the tier-2 Archer to e6, safe from all enemy reach, to build pressure toward the enemy Marshal.",
+   "fault": false,
+   "cost": 0.00126671,
+   "seconds": 9.919242858886719,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "h6h7"
+  },
+  {
+   "color": "white",
+   "move": "Y*g3",
+   "plan": "Drop the Spy on g3 to attack the i5 soldier diagonally, with no enemy piece able to reach g3.",
+   "fault": false,
+   "cost": 0.00128431,
+   "seconds": 10.186319351196289,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "i7i6"
+  },
+  {
+   "color": "white",
+   "move": "g3i5=",
+   "plan": "Stack the Spy onto the pinned enemy soldier at i5 safely, keeping material and pressuring the enemy Marshal's zone.",
+   "fault": false,
+   "cost": 0.0015215100000000002,
+   "seconds": 13.249400615692139,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "a7a6"
+  },
+  {
+   "color": "white",
+   "move": "g4i6=",
+   "plan": "Stack the Lieutenant onto the enemy soldier at i6 so it is safe from the tier-1 Marshal and threatens to capture it diagonally from i6.",
+   "fault": false,
+   "cost": 0.00179701,
+   "seconds": 14.973692178726196,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "h7h8"
+  },
+  {
+   "color": "white",
+   "move": "a2a3",
+   "plan": "Keep the net around the enemy Marshal intact and make a quiet waiting move, forcing the enemy soldier to move toward zugzwang.",
+   "fault": false,
+   "cost": 0.0024496099999999996,
+   "seconds": 21.779496908187866,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "a6a7"
+  },
+  {
+   "color": "white",
+   "move": "d9d8",
+   "plan": "Slide the General to d8 to attack the enemy Marshal along rank 8, covering i8 and forcing it into the rank-9 corner.",
+   "fault": false,
+   "cost": 0.0040227100000000005,
+   "seconds": 37.72508978843689,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "h8h9"
+  },
+  {
+   "color": "white",
+   "move": "i6i8",
+   "plan": "Lieutenant to i8 attacks the enemy Marshal; the General on d8 covers rank 8, leaving g9 as its only escape.",
+   "fault": false,
+   "cost": 0.0017908099999999999,
+   "seconds": 16.474803686141968,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "h9g9"
+  },
+  {
+   "color": "white",
+   "move": "d8d9",
+   "plan": "Slide the General to d9 to threaten the enemy Marshal on g9, whose escape squares are all covered.",
+   "fault": false,
+   "cost": 0.00149631,
+   "seconds": 12.646017789840698,
+   "retries": 0
+  }
+ ],
+ "seconds": 788.5,
+ "faults": 0,
+ "cost": 0.0858,
+ "llm_score": 1.0
+}

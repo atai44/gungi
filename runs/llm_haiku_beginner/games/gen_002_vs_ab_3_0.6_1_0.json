@@ -1,0 +1,148 @@
+{
+ "label": "gen2 vs ab:3:0.6 #0",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 2020021,
+ "white": "llm",
+ "black": "ab:3:0.6",
+ "winner": "black",
+ "reason": "mate",
+ "plies": 20,
+ "final_fen": "2nlm2y1/1ra1n(Nn)1y1/p1fs1(sg)f1(pp)/9/3S5/3NP1(Aa)2/P1F2SF1P/1YAJJ2R1/3GML3 w NRYPjr beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "e3e4",
+   "plan": "Advance the e-file soldier to e4 as in past games, then support it by stacking a Lancer on it.",
+   "fault": false,
+   "cost": 0.00048698000000000003,
+   "seconds": 7.208891868591309,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "P*i7"
+  },
+  {
+   "color": "white",
+   "move": "e2e4=",
+   "plan": "Stack the Lancer from e2 onto the e4 Soldier to build a tier-2 central tower, following the playbook opening.",
+   "fault": false,
+   "cost": 0.00083971,
+   "seconds": 7.689413785934448,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "N*f9"
+  },
+  {
+   "color": "white",
+   "move": "e4e7x",
+   "plan": "Win material with a free capture on e7, and threaten the enemy Lancer on e8 from the new tier-2 tower.",
+   "fault": false,
+   "cost": 0.00146991,
+   "seconds": 13.374547004699707,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "Y*h9"
+  },
+  {
+   "color": "white",
+   "move": "J*e2",
+   "plan": "Solidify the back rank next to the Marshal with a safe Major General drop, keeping material and preparing the next advance.",
+   "fault": false,
+   "cost": 0.0017942099999999996,
+   "seconds": 16.524163484573364,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "J*f8"
+  },
+  {
+   "color": "white",
+   "move": "e7f8x",
+   "plan": "Capture the threatening enemy Major General on f8 with the Lancer, removing the attack on e7 and trading toward an open position.",
+   "fault": false,
+   "cost": 0.00133211,
+   "seconds": 11.769306182861328,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f9f8="
+  },
+  {
+   "color": "white",
+   "move": "d3e4=",
+   "plan": "Build a tier-2 Samurai on e4 to extend central reach and support the advance, while nothing threatens it.",
+   "fault": false,
+   "cost": 0.00101881,
+   "seconds": 9.29655909538269,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f9e8="
+  },
+  {
+   "color": "white",
+   "move": "J*d2",
+   "plan": "Solidify the back rank by dropping a Major General beside the Marshal on a square no enemy can reach.",
+   "fault": false,
+   "cost": 0.0012765100000000002,
+   "seconds": 13.10943341255188,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "N*c9"
+  },
+  {
+   "color": "white",
+   "move": "e4d5",
+   "plan": "Pull the Samurai off the General's open e-file to d5, where no enemy piece reaches, and accept losing only the Soldier left on e4.",
+   "fault": false,
+   "cost": 0.0026167100000000004,
+   "seconds": 25.28141689300537,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g8g6"
+  },
+  {
+   "color": "white",
+   "move": "N*d4",
+   "plan": "Drop a Lancer on the safe square d4 to add forward pressure beside the Samurai on d5, without exposing anything to enemy jumps.",
+   "fault": false,
+   "cost": 0.00178021,
+   "seconds": 16.239569664001465,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e8f7="
+  },
+  {
+   "color": "white",
+   "move": "g2g4",
+   "plan": "Advance the g2 Archer to g4 to challenge the enemy Archer on g6, backed by Fortress g3 and Samurai f3 for recapture.",
+   "fault": false,
+   "cost": 0.0018916099999999997,
+   "seconds": 18.278249263763428,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "g6g4="
+  }
+ ],
+ "seconds": 139.0,
+ "faults": 0,
+ "cost": 0.0145,
+ "llm_score": 0.0
+}

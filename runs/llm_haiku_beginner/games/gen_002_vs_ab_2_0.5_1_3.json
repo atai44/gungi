@@ -1,0 +1,100 @@
+{
+ "label": "gen2 vs ab:2:0.5 #3",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 2000310,
+ "white": "ab:2:0.5",
+ "black": "llm",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 13,
+ "final_fen": "3lmg3/1(rf)a1(nJ)1ay1/p3jsf1p/2s1p4/5j1N1/9/PJ(FY)SPSF1P/1YA3AR1/3GML3 b 2NRP2nryp beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "J*b3"
+  },
+  {
+   "color": "black",
+   "move": "e7e6",
+   "plan": "Advance the e3 Soldier to e4 as in the playbook opening, keeping the Marshal's file protected while I build the centre.",
+   "fault": false,
+   "cost": 0.0007543100000000001,
+   "seconds": 5.537144422531128,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "Y*c3"
+  },
+  {
+   "color": "black",
+   "move": "J*e7",
+   "plan": "Drop a Major General on e3 to support the e4 Soldier and the Marshal without exposing any piece to the enemy Spy.",
+   "fault": false,
+   "cost": 0.0009861100000000001,
+   "seconds": 8.199167490005493,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "e2f3="
+  },
+  {
+   "color": "black",
+   "move": "J*e6",
+   "plan": "Drop the Major General onto e4 to build a safe tier-2 centre tower and add coverage in front of my Marshal.",
+   "fault": false,
+   "cost": 0.0012323100000000001,
+   "seconds": 12.423100709915161,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "f3h5"
+  },
+  {
+   "color": "black",
+   "move": "e6f5",
+   "plan": "Advance the tier-2 Major General to d5 to start building coverage around the enemy side, avoiding squares the Spy on g7 reaches.",
+   "fault": false,
+   "cost": 0.00151951,
+   "seconds": 13.8644437789917,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "J*c5"
+  },
+  {
+   "color": "black",
+   "move": "d7c6",
+   "plan": "Challenge the isolated enemy Major General on g5 with the Samurai; any capture on g4 is recaptured by my General on g3.",
+   "fault": false,
+   "cost": 0.00145451,
+   "seconds": 12.983248233795166,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "c5c6="
+  },
+  {
+   "color": "black",
+   "move": "c7b8=",
+   "plan": "Save the threatened Fortress by stacking it onto h2, keeping every enemy capture answerable.",
+   "fault": false,
+   "cost": 0.0022926099999999996,
+   "seconds": 22.181270599365234,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "c6e8="
+  }
+ ],
+ "seconds": 75.2,
+ "faults": 0,
+ "cost": 0.0082,
+ "llm_score": 0.0
+}

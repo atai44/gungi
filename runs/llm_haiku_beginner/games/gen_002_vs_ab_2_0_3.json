@@ -1,0 +1,256 @@
+{
+ "label": "gen2 vs ab:2 #3",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 2020323,
+ "white": "ab:2",
+ "black": "llm",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 37,
+ "final_fen": "3lm4/1(rf)2(nJ)gay1/R3jsf1p/2a1(ps)4/3P5/2FY5/P3PSFNP/1G1SNYARJ/4ML3 b nryp beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "J*i2"
+  },
+  {
+   "color": "black",
+   "move": "e7e6",
+   "plan": "Start the playbook opening by advancing the e-file Soldier to e4, then stack a Lancer behind it.",
+   "fault": false,
+   "cost": 0.0007376100000000001,
+   "seconds": 5.745071649551392,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "J*b3"
+  },
+  {
+   "color": "black",
+   "move": "e8e6=",
+   "plan": "Build a tier-2 forward tower on e4 with the Lancer, a safe square no enemy piece reaches, to start pressure while keeping the Marshal covered.",
+   "fault": false,
+   "cost": 0.00093581,
+   "seconds": 7.49392557144165,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "N*h3"
+  },
+  {
+   "color": "black",
+   "move": "J*d8",
+   "plan": "Drop a Major General beside the Marshal to solidify the back rank before pushing the tier-2 Lancer forward.",
+   "fault": false,
+   "cost": 0.00133621,
+   "seconds": 11.510869026184082,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "Y*f2"
+  },
+  {
+   "color": "black",
+   "move": "d8d7=",
+   "plan": "Stack the Major General on f3 to build a tier-2 central tower that supports the front without trading the Lancer.",
+   "fault": false,
+   "cost": 0.00138171,
+   "seconds": 12.528619766235352,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "N*c1"
+  },
+  {
+   "color": "black",
+   "move": "e6d5",
+   "plan": "Advance the tier-2 Lancer to f5, a square no enemy piece reaches, threatening the Samurai on f7.",
+   "fault": false,
+   "cost": 0.0016244099999999997,
+   "seconds": 13.962523460388184,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "d3d2"
+  },
+  {
+   "color": "black",
+   "move": "d7d5=",
+   "plan": "Stack the Major General onto the f5 Lancer to form a tier-2 forward tower that extends my reach toward the enemy Marshal.",
+   "fault": false,
+   "cost": 0.0013656100000000002,
+   "seconds": 12.525870084762573,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "c2c4"
+  },
+  {
+   "color": "black",
+   "move": "f7f6",
+   "plan": "Advance the Samurai to d4 to build central space and support, without giving up material to the defended captures.",
+   "fault": false,
+   "cost": 0.0017261099999999999,
+   "seconds": 16.944785118103027,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "R*a4"
+  },
+  {
+   "color": "black",
+   "move": "d5c4x",
+   "plan": "Capture the enemy Archer on g6 with the tier-2 Major General, keeping the Lancer on f5 ready to recapture.",
+   "fault": false,
+   "cost": 0.00148301,
+   "seconds": 13.941629886627197,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "c3c4x"
+  },
+  {
+   "color": "black",
+   "move": "d5c4=",
+   "plan": "Stack the Lancer on g6 to pin the enemy Fortress and gain tier 2, so h7's Major General cannot recapture.",
+   "fault": false,
+   "cost": 0.0013401100000000003,
+   "seconds": 11.111580848693848,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "b3b4"
+  },
+  {
+   "color": "black",
+   "move": "c4c1x",
+   "plan": "Trade the tier-2 Lancer for the enemy Lancer on g9 to open the right side and reduce enemy attacking pieces.",
+   "fault": false,
+   "cost": 0.00130541,
+   "seconds": 10.896622896194458,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "d1c1x"
+  },
+  {
+   "color": "black",
+   "move": "c8c6",
+   "plan": "Advance the g2 Archer to g4 so it threatens a free capture on g6 (its two-square jump) with no enemy piece able to hit g4.",
+   "fault": false,
+   "cost": 0.00121411,
+   "seconds": 11.138586282730103,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "b4c4="
+  },
+  {
+   "color": "black",
+   "move": "J*e8",
+   "plan": "Drop the Major General on e2 to shore up the Marshal's back rank and add adjacent coverage, with no enemy piece able to reach that square.",
+   "fault": false,
+   "cost": 0.0009673100000000001,
+   "seconds": 8.524226188659668,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "c4c6="
+  },
+  {
+   "color": "black",
+   "move": "c7b8=",
+   "plan": "Move the exposed Fortress off g3 onto h2, out of the enemy Major General's reach, building a tier-2 tower.",
+   "fault": false,
+   "cost": 0.0020157099999999996,
+   "seconds": 19.003660202026367,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "P*d5"
+  },
+  {
+   "color": "black",
+   "move": "e8e7",
+   "plan": "Shift the J to e3 so it covers f3 sideways and f4 diagonally while keeping the Marshal's shelter intact.",
+   "fault": false,
+   "cost": 0.00198131,
+   "seconds": 19.919296979904175,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "b2d4"
+  },
+  {
+   "color": "black",
+   "move": "f6f7",
+   "plan": "Retreat the threatened Samurai from d4 to d3, out of the enemy Spy's diagonal, keeping the position solid.",
+   "fault": false,
+   "cost": 0.00147601,
+   "seconds": 14.193073749542236,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "a4a5"
+  },
+  {
+   "color": "black",
+   "move": "N*e8",
+   "plan": "Drop a Lancer on e2 to shield the Marshal's flank and tighten the back rank before advancing.",
+   "fault": false,
+   "cost": 0.00108671,
+   "seconds": 8.749793529510498,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "a5a7x"
+  },
+  {
+   "color": "black",
+   "move": "f9f8",
+   "plan": "Bring the General up to d2 for safe support, keeping the Marshal covered while material is still level.",
+   "fault": false,
+   "cost": 0.00180751,
+   "seconds": 17.89355969429016,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "c1b2"
+  },
+  {
+   "color": "black",
+   "move": "d7e6=",
+   "plan": "Stack the threatened Samurai onto e4 to escape the enemy J\u03c4 and create a tier-2 attacker aimed at the soldier on f5.",
+   "fault": false,
+   "cost": 0.00185351,
+   "seconds": 16.411916732788086,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "c6e8="
+  }
+ ],
+ "seconds": 232.6,
+ "faults": 0,
+ "cost": 0.0256,
+ "llm_score": 0.0
+}

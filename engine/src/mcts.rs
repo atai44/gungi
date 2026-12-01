@@ -16,7 +16,7 @@ pub struct MctsConfig {
     pub fpu_reduction: f32,
     pub dirichlet_alpha: f32,
     pub dirichlet_eps: f32,
-    /// Score move-limit draws by piece balance instead of 0 (training aid, see `piece_balance_value`).
+    /// Score move-limit and repetition draws by piece balance instead of 0 (training aid, see `piece_balance_value`).
     pub adjudicate: bool,
 }
 
@@ -99,7 +99,7 @@ impl Tree {
     fn make_node(&self, pos: Position, play_ply: u32, rep: u32) -> Node {
         let (outcome, legal) = status_of(&pos, rep, play_ply, self.max_plies);
         let terminal = outcome.map(|o| {
-            if self.cfg.adjudicate && o.reason == Reason::PlyLimit {
+            if self.cfg.adjudicate && matches!(o.reason, Reason::PlyLimit | Reason::Repetition) {
                 piece_balance_value(&pos, pos.turn)
             } else {
                 result_value(o, pos.turn)

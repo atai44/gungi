@@ -1,0 +1,61 @@
+{
+ "label": "gen2 vs ab:3:0.6 #1",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 2020122,
+ "white": "ab:3:0.6",
+ "black": "llm",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 7,
+ "final_fen": "3lmg3/1ra3ay1/p1fs1sf1p/4(pA)4/9/9/P1FSnSF1P/1Y2(NY)1AR1/3GM(LN)3 b 2JNRP2j2nryp beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "N*f1"
+  },
+  {
+   "color": "black",
+   "move": "e7e6",
+   "plan": "Advance the e-pawn to e4 as in the proven opening, then stack the Lancer from e2 to support it.",
+   "fault": false,
+   "cost": 0.00079711,
+   "seconds": 6.320023536682129,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "Y*e2"
+  },
+  {
+   "color": "black",
+   "move": "e8e6=",
+   "plan": "Stack the Lancer on e4 to build a tier-2 forward tower, as in the proven opening, while no enemy piece reaches e4.",
+   "fault": false,
+   "cost": 0.00092481,
+   "seconds": 6.477299928665161,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "c2d4"
+  },
+  {
+   "color": "black",
+   "move": "e6e3x",
+   "plan": "Take the free Soldier on e7 with the Lancer; no enemy piece recaptures there, so this wins material.",
+   "fault": false,
+   "cost": 0.00143741,
+   "seconds": 13.674880504608154,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "d4e6="
+  }
+ ],
+ "seconds": 26.5,
+ "faults": 0,
+ "cost": 0.0032,
+ "llm_score": 0.0
+}

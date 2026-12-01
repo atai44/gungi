@@ -1,0 +1,61 @@
+{
+ "label": "gen1 vs ab:3:0.6 #1",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 1020119,
+ "white": "ab:3:0.6",
+ "black": "llm",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 7,
+ "final_fen": "3lm(gG)3/1raj2ay1/p1fs1sf1p/4(pn)4/9/9/PNFSPSF1P/1YA1N1AR1/4ML3 b 2JNRYPj2nryp beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "d1d3="
+  },
+  {
+   "color": "black",
+   "move": "e7e6",
+   "plan": "Advance the e-file soldier to e4 to start the playbook plan of stacking a Lancer on it for tier-2 reach.",
+   "fault": false,
+   "cost": 0.0009078000000000001,
+   "seconds": 7.777016878128052,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "N*b3"
+  },
+  {
+   "color": "black",
+   "move": "e8e6=",
+   "plan": "Stack the Lancer on the e4 soldier to make a tier-2 forward base that tier-1 enemies cannot capture.",
+   "fault": false,
+   "cost": 0.0009545,
+   "seconds": 8.016275405883789,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "d3d7="
+  },
+  {
+   "color": "black",
+   "move": "J*d8",
+   "plan": "Block the enemy General's f-file attack on my Lieutenant and Marshal with a Major General on f2, which is recapturable.",
+   "fault": false,
+   "cost": 0.0017588,
+   "seconds": 17.21392059326172,
+   "retries": 0
+  },
+  {
+   "color": "white",
+   "move": "d7f9="
+  }
+ ],
+ "seconds": 33.2,
+ "faults": 0,
+ "cost": 0.0036,
+ "llm_score": 0.0
+}

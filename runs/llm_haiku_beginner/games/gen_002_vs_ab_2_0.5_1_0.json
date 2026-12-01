@@ -1,0 +1,209 @@
+{
+ "label": "gen2 vs ab:2:0.5 #0",
+ "mode": "beginner",
+ "max_plies": 200,
+ "seed": 2000007,
+ "white": "llm",
+ "black": "ab:2:0.5",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 29,
+ "final_fen": "p2l1g3/r1a1n1ay1/prf1msf1p/1n1(sJ)3j1/2n6/4P4/P1(FY)SJ(SN)F1P/2A3AR1/3GML3 b NRYP beginner p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "e3e4",
+   "plan": "Open with e3e4 as the playbook says, then stack the e2 Lancer on it to build a tier-2 forward tower.",
+   "fault": false,
+   "cost": 0.00043438000000000005,
+   "seconds": 6.483882665634155,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "J*f8"
+  },
+  {
+   "color": "white",
+   "move": "e2e4=",
+   "plan": "Stack Lancer on e4 to form a tier-2 forward tower, following the proven opening while keeping the Marshal safe.",
+   "fault": false,
+   "cost": 0.00079021,
+   "seconds": 5.793201923370361,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "N*b8"
+  },
+  {
+   "color": "white",
+   "move": "J*e2",
+   "plan": "Solidify the back rank next to the Marshal with a safe drop on e2, keeping material even while the structure builds.",
+   "fault": false,
+   "cost": 0.00092621,
+   "seconds": 7.492563724517822,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "b8b6"
+  },
+  {
+   "color": "white",
+   "move": "J*e3",
+   "plan": "Drop the Major General on e3 beside the Marshal to solidify the centre and keep material safe for a later push.",
+   "fault": false,
+   "cost": 0.00148521,
+   "seconds": 13.480477809906006,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "Y*e7"
+  },
+  {
+   "color": "white",
+   "move": "e4e7x",
+   "plan": "Capture the enemy tower on e7 with the tier-2 Lancer, winning two pieces for one even if the enemy recaptures.",
+   "fault": false,
+   "cost": 0.0012963100000000002,
+   "seconds": 12.004820585250854,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "R*a8"
+  },
+  {
+   "color": "white",
+   "move": "e7f8x",
+   "plan": "Trade my Lancer for the enemy Major General on f8, removing their most active attacker near my lines.",
+   "fault": false,
+   "cost": 0.0013832100000000002,
+   "seconds": 12.098945617675781,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "e9f8x"
+  },
+  {
+   "color": "white",
+   "move": "N*f2",
+   "plan": "Drop a Lancer on f2 beside my Marshal to solidify the back rank; no enemy piece reaches f2.",
+   "fault": false,
+   "cost": 0.00088091,
+   "seconds": 9.07876706123352,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "P*a8"
+  },
+  {
+   "color": "white",
+   "move": "e4e3=",
+   "plan": "Stack the soldier onto e3 to make a tier-2 Major General tower, keeping the Marshal's neighbourhood solid before pushing.",
+   "fault": false,
+   "cost": 0.0008859100000000001,
+   "seconds": 5.941436290740967,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "a8a9"
+  },
+  {
+   "color": "white",
+   "move": "f2f3=",
+   "plan": "Stack the Lancer onto f3 to build a tier-2 forward tower, increasing reach without exposing the Marshal.",
+   "fault": false,
+   "cost": 0.00097581,
+   "seconds": 7.739448547363281,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "J*h6"
+  },
+  {
+   "color": "white",
+   "move": "e3e4",
+   "plan": "Advance the soldier to e4 to gain central space while no enemy piece can reach that square.",
+   "fault": false,
+   "cost": 0.0011398100000000002,
+   "seconds": 9.360321283340454,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "N*c6"
+  },
+  {
+   "color": "white",
+   "move": "e3e4=",
+   "plan": "Build a tier-2 tower on e4 with the Major General to extend forward reach while the enemy has no attacking lines.",
+   "fault": false,
+   "cost": 0.00094461,
+   "seconds": 6.880699157714844,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "b8b7"
+  },
+  {
+   "color": "white",
+   "move": "e2e3",
+   "plan": "Advance the Major General to e3 to shield the Marshal while keeping all pieces out of enemy reach.",
+   "fault": false,
+   "cost": 0.0012091100000000002,
+   "seconds": 9.42362928390503,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "c6c5"
+  },
+  {
+   "color": "white",
+   "move": "b2c3=",
+   "plan": "Stack Spy onto Fortress at c3 so the tower is height 2 and the enemy Lancer cannot capture it.",
+   "fault": false,
+   "cost": 0.00125311,
+   "seconds": 10.044973850250244,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "f8e7"
+  },
+  {
+   "color": "white",
+   "move": "e4d5",
+   "plan": "Step the tier-2 Major General to d5 where no enemy piece reaches it, threatening to capture the lancer on c5 sideways.",
+   "fault": false,
+   "cost": 0.00138451,
+   "seconds": 11.702258586883545,
+   "retries": 0
+  },
+  {
+   "color": "black",
+   "move": "d7d6"
+  },
+  {
+   "color": "white",
+   "move": "d5d6=",
+   "plan": "Stack the Major General onto the enemy Samurai at d6, pinning it and creating a tier-2 piece no enemy tier-1 piece can capture, next to their Marshal.",
+   "fault": false,
+   "cost": 0.0017692099999999998,
+   "seconds": 16.027183771133423,
+   "retries": 0
+  }
+ ],
+ "seconds": 143.6,
+ "faults": 0,
+ "cost": 0.0168,
+ "llm_score": 1.0
+}

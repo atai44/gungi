@@ -116,7 +116,8 @@ impl Slot {
     fn finalize(&mut self, adjudicate: bool) {
         let outcome = self.game.outcome().expect("finalize on unfinished game");
         let mut samples = std::mem::take(&mut self.samples);
-        let soft = adjudicate && outcome.reason == crate::game::Reason::PlyLimit;
+        let soft = adjudicate
+            && matches!(outcome.reason, crate::game::Reason::PlyLimit | crate::game::Reason::Repetition);
         for s in samples.iter_mut() {
             s.z = match outcome.winner {
                 None if soft => crate::game::piece_balance_value(&self.game.pos, s.turn),

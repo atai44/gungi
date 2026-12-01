@@ -12,7 +12,8 @@ import os
 
 from . import arena
 
-BLUE, ORANGE = "#257de0", "#f47230"
+BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"
+LLM_STYLES = [(ORANGE, "s"), (AQUA, "D")]
 TEXT, MUTED, GRID = "#191919", "#666666", "#e6e6e6"
 
 
@@ -87,18 +88,21 @@ def chart(summary: dict, path: str) -> None:
         xs, ys, es = [x_of(p["games"]) for p in pts], [p["elo"] for p in pts], [p["se"] for p in pts]
         ax.fill_between(xs, [y - e for y, e in zip(ys, es)], [y + e for y, e in zip(ys, es)], color=BLUE,
                         alpha=0.12, lw=0)
-        ax.plot(xs, ys, color=BLUE, lw=2, marker="o", ms=4.5, mec="white", mew=1, label="AlphaZero-style self-play")
+        ax.plot(xs, ys, color=BLUE, lw=2, marker="o", ms=4.5, mec="white", mew=1, label="AlphaZero-style self-play (4 CPU cores)")
         ax.annotate("AlphaZero-style", (xs[-1], ys[-1]), xytext=(-6, 9), textcoords="offset points",
                     ha="right", fontsize=9, color=TEXT)
-    for name, run in summary["llm"].items():
+    for k, (name, run) in enumerate(summary["llm"].items()):
         pts = run["points"]
         if not pts:
             continue
-        xs, ys, es = [x_of(p["games"]) for p in pts], [p["elo"] for p in pts], [p["se"] for p in pts]
-        ax.errorbar(xs, ys, yerr=es, color=ORANGE, lw=2, marker="s", ms=5.5, mec="white", mew=1, capsize=3,
-                    elinewidth=1, label=f"Claude ({run['model']}) + playbook")
-        ax.annotate(f"Claude {run['model']}", (xs[-1], ys[-1]), xytext=(8, 8), textcoords="offset points",
-                    fontsize=9, color=TEXT)
+        color, marker = LLM_STYLES[k % len(LLM_STYLES)]
+        # Runs that share an x position are nudged apart so their error bars stay readable.
+        nudge = 1.0 + 0.18 * k
+        xs, ys, es = [x_of(p["games"]) * nudge for p in pts], [p["elo"] for p in pts], [p["se"] for p in pts]
+        ax.errorbar(xs, ys, yerr=es, color=color, lw=2, marker=marker, ms=5.5, mec="white", mew=1, capsize=3,
+                    elinewidth=1, label=f"Claude {run['model'].capitalize()} + self-written playbook")
+        ax.annotate(f"Claude {run['model'].capitalize()}", (xs[-1], ys[-1]),
+                    xytext=(8, 8) if k == 0 else (8, -14), textcoords="offset points", fontsize=9, color=TEXT)
     ax.set_xscale("log")
     ax.set_xlim(0.4, x_max)
     ticks = [0.5] + [t for t in (1, 10, 100, 1000, 10000, 100000, 1000000) if t < x_max]
