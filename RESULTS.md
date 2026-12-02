@@ -162,8 +162,9 @@ Paired contrasts (regret points, negative is better, ± s.e. over positions):
 - **Everything plateaus near 3.1 points of regret and about 25% blunders**, the level of the
   depth-2 searcher that plays half its moves at random, and far from full `ab:2` (0.95, 5%).
   No setting tested closes the tactical gap.
-- **Haiku at medium effort is the value pick**: within noise of Opus at high effort at about
-  1/35 of the cost per move.
+- **On this metric Haiku at medium effort is the value pick**: within noise of Opus at high
+  effort at about 1/35 of the cost per move. Real games under the full rules tell a different
+  story about Opus (next section).
 - The screen was stopped at the interim look. The decision-relevant effect (Haiku low →
   medium) was resolved, and the remaining differences among the plateau cells are a few tenths
   of a point against cost ratios of 3–35×; doubling the sample would not change the choice.
@@ -191,7 +192,107 @@ way (+90) but is inside its error.
   at medium effort before it is taken as a property of the method.
 
 Cost of this experiment: $0.98 calibration + $6.76 screen + $2.50 ladder + $2.49 head-to-head
-= **$12.73**. Total model spend in the project so far: **$26.92**.
+= **$12.73**.
+
+## Do stronger models play better? Full-rules tournament and diagnostics
+
+The screen above said Haiku, Sonnet and Opus choose equally good single moves at medium effort.
+Two follow-ups tested that: real games under the full **Advanced** rules (draft, all pieces,
+towers of 3), and probes into where the single-move errors come from.
+
+### Tournament: Advanced rules, medium effort, 12 games per pairing
+
+| Pairing | Result | Score |
+|---|---|---|
+| Opus vs Haiku | +9 −1 =2 | 10 / 12 |
+| Opus vs Sonnet | +10 −0 =2 | 11 / 12 |
+| Haiku vs Sonnet | +2 −2 =8 | 6 / 12 |
+
+Elo fitted over the 36 games (field mean 0, bootstrap s.e.): **Opus +198 ± 44**, Haiku −88 ± 39,
+Sonnet −109 ± 33. White (the first player) won 12 of the 24 decisive games. All 4,224 move
+decisions were legal. Drafts were short: players placed 9–11 of their 25 pieces before
+declaring done.
+
+So in real games the strongest model is far stronger, which the single-move screen did not
+predict. The screen did predict Haiku ≈ Sonnet, and (earlier) Haiku medium > Haiku low.
+
+### Every move of those games, graded by the engine
+
+| Player | Regret, full grader | Regret, material only | Dropped material | Checks per 100 moves | Forced wins taken |
+|---|---|---|---|---|---|
+| Opus | 1.23 ± 0.18 | 1.54 ± 0.14 | 9.5% | 20.2 | 19 of 32 |
+| Haiku | 1.52 ± 0.11 | 1.65 ± 0.14 | 11.8% | 9.9 | 3 of 14 |
+| Sonnet | 1.27 ± 0.10 | 1.27 ± 0.11 | 13.7% | 7.0 | 2 of 6 |
+
+- **Per-move regret is about the same for all three**, in the games as in the screen. Opus is
+  not winning by making fewer short-range mistakes; Sonnet's material regret is the lowest.
+- **Opus plays for mate and the others do not.** It gives check about twice as often, reaches
+  positions with a forced win two to five times as often and takes 59% of them (Haiku 21%,
+  Sonnet 33%). Its plans mention checking, attacking or mating the enemy Marshal on 32% of
+  moves (Haiku 10%, Sonnet 14%). Its wins take a median of 59 moves; the few Haiku and Sonnet
+  wins take about 127, and 8 of the 12 Haiku–Sonnet games ran to the 200-move limit.
+- **Within a game regret does track the result**: the side with the lower mean regret won 19
+  of the 24 decisive games (correlation with the score 0.42; material grader 16 of 24, 0.27).
+  Part of that is circular, since a side being mated is graded on worse positions.
+
+"Forced wins" are positions where the depth-3 search sees the enemy Marshal fall; consecutive
+moves in one game are counted separately, so the counts are not independent.
+
+**Reading:** regret against a three-move search measures short-range tactical soundness. It
+responds to effort and separates careless from careful play, but it is blind to the skill that
+decided these games, which is steering the game towards a mating attack over many moves. For
+choosing a model it is the wrong yardstick on its own.
+
+### Why the single-move screen plateaus
+
+Three probes on the same 30 Beginner positions, all three models at medium effort ($6.68):
+
+1. **Threat-reading quiz** ("list every capture the enemy could make right now"): Haiku and
+   Opus 100% recall and precision, Sonnet 100% recall and 97% precision. The models read
+   immediate threats off the text board essentially perfectly.
+2. **Tactical facts supplied** (the enemy's available captures, and a mark on every move that
+   leaves the moved piece capturable): no reliable change in move quality for any model
+   (regret differences −0.42 ± 0.32 to +0.42 ± 0.42).
+3. **Error classification** with a plain material count, so the engine's own taste for pins
+   and development plays no part:
+
+| Cell | Fine | Missed a material win | Dropped material |
+|---|---|---|---|
+| Haiku low | 69% | 12% | 19% |
+| Haiku medium | 80% | 12% | 8% |
+| Haiku high | 83% | 13% | 3% |
+| Sonnet low | 77% | 13% | 10% |
+| Sonnet medium | 78% | 13% | 8% |
+| Sonnet high | 83% | 13% | 3% |
+| Opus low | 87% | 13% | 0% |
+| Opus medium | 80% | 10% | 10% |
+| Opus high | 80% | 13% | 7% |
+
+- **Dropping material falls with effort** for Haiku and Sonnet; every such drop was visible one
+  reply ahead.
+- **Missing a win is constant at 10–13% for every model and effort.** A win of 3+ points exists
+  in 11 of the 30 positions, and nearly all of the misses need the opponent's reply and a
+  follow-up to see. No setting looks that far ahead for material on its own.
+- With the original grader, most of the plateau sat in the 9 positions where the engine wanted
+  a stack onto an enemy piece and the models captured instead; when the best move was a capture,
+  medium- and high-effort answers were within about 1 point of it.
+
+So the plateau has two parts: blunder avoidance, which effort buys and which saturates, and
+multi-move calculation, which nothing tested here buys. Opus cells have 30 answers each, so
+their percentages move in steps of 3 points.
+
+### What this changes
+
+- The earlier line "paying for a bigger model does not look worthwhile" was wrong for real
+  play. In Advanced games Opus is about 300 Elo above Haiku and Sonnet at the same effort.
+- Model choice should be made on games, or on a benchmark of the missing skill (for example
+  conversion of positions with a forced win), not on short-horizon regret alone.
+- Not yet tested: whether Opus's edge also holds in Beginner mode, where the screen was run;
+  other effort levels in games; and where any of this sits on the ladder in Advanced mode,
+  which has no calibrated ladder yet.
+
+Cost: tournament $102.08 (Opus vs Sonnet $46.08, Opus vs Haiku $32.38, Haiku vs Sonnet $23.62),
+probes $6.68.
 
 ## Cost
 
@@ -200,7 +301,11 @@ Cost of this experiment: $0.98 calibration + $6.76 screen + $2.50 ladder + $2.49
 | Haiku: 8 self-play games + 2 reflections | 1,440 | $1.99 |
 | Haiku: 72 rating games | 3,186 | $4.58 |
 | Sonnet: 12 rating games | 467 | $7.62 |
-| **Total model spend** | | **$14.19** |
+| Pilot subtotal | | $14.19 |
+| Model × effort experiment | 3,141 | $12.73 |
+| Advanced-rules tournament | 5,010 | $102.08 |
+| Diagnostic probes | 270 | $6.68 |
+| **Total model spend** | | **$135.68** |
 
 Haiku costs about $0.0014 per move and 10 s; Sonnet at low effort about $0.016 per move. A Haiku
 self-play generation of 4 games takes about 40 minutes of wall time at 4 games in parallel.

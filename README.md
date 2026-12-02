@@ -99,6 +99,17 @@ python -m gungi_lab.llm.bench doe --out runs/bench_x --name bench_v2
 python -m gungi_lab.llm.selfplay h2h --run runs/h2h_x --a haiku:medium --b haiku:low --games 12
 ```
 
+Tournament analysis and diagnostics:
+
+```bash
+python -m gungi_lab.llm.selfplay h2h --run runs/adv_x --a opus:medium --b haiku:medium --games 12 --mode advanced
+python -m gungi_lab.llm.tourney elo runs/adv_h2h_*
+python -m gungi_lab.llm.tourney grade runs/adv_h2h_*      # engine-grade every move played
+python -m gungi_lab.llm.tourney regret runs/adv_h2h_*
+python -m gungi_lab.llm.probe run --out runs/probe_x --variant quiz,threats,tags --cells opus:medium
+python -m gungi_lab.llm.probe mistakes runs/bench_v2 runs/probe_v1
+```
+
 Model calls go through the `claude` CLI and are logged with their cost in `<run>/ledger.jsonl`.
 `--model mock` runs the whole loop for free with random moves.
 

@@ -1,0 +1,55 @@
+{
+ "players": {
+  "haiku:medium": {
+   "games": 24,
+   "moves": 1553,
+   "regret": 1.5173307060648034,
+   "regret_se": 0.11399642329566835,
+   "material_regret": 1.648154797006615,
+   "material_regret_se": 0.1428874329002453,
+   "dropped": 0.11783644558918223,
+   "missed_win": 0.07340631036703155,
+   "checks_per_100": 9.916291049581455,
+   "forced_wins_available": 14,
+   "forced_wins_taken": 3
+  },
+  "opus:medium": {
+   "games": 24,
+   "moves": 1050,
+   "regret": 1.2253331443307107,
+   "regret_se": 0.17592838405946898,
+   "material_regret": 1.5427855399153696,
+   "material_regret_se": 0.13777896911533263,
+   "dropped": 0.09523809523809523,
+   "missed_win": 0.11523809523809524,
+   "checks_per_100": 20.19047619047619,
+   "forced_wins_available": 32,
+   "forced_wins_taken": 19
+  },
+  "sonnet:medium": {
+   "games": 24,
+   "moves": 1621,
+   "regret": 1.2720639205548345,
+   "regret_se": 0.10148221927813321,
+   "material_regret": 1.267410654208314,
+   "material_regret_se": 0.10881174095174359,
+   "dropped": 0.13695249845774213,
+   "missed_win": 0.03639728562615669,
+   "checks_per_100": 6.971005552128316,
+   "forced_wins_available": 6,
+   "forced_wins_taken": 2
+  }
+ },
+ "per_game_regret": {
+  "agree": 19,
+  "decisive": 24,
+  "corr": 0.4249652613333482,
+  "games": 36
+ },
+ "per_game_mat_regret": {
+  "agree": 16,
+  "decisive": 24,
+  "corr": 0.27102869980930155,
+  "games": 36
+ }
+}

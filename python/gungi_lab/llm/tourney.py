@@ -145,48 +145,74 @@ def grade(args) -> None:
 
 
 def regret(args) -> None:
+    """Per-player move quality in the games, and whether the better-graded side won."""
     with open(os.path.join(args.out, "graded.jsonl")) as f:
         moves = [json.loads(line) for line in f if line.strip()]
     results = {(r["run"], f"h2h_{r['game']:03d}.json"): r for r in h2h_rows(args.runs)}
-    # Per game and player.
-    per: dict[tuple[str, str, str], list[float]] = {}
+    by_game: dict[tuple[str, str], list[dict]] = {}
     for m in moves:
-        per.setdefault((m["run"], m["game"], m["player"]), []).append(m["regret"])
-    players = sorted({k[2] for k in per})
-    print(f"{'player':<16} {'games':>5} {'moves':>6} {'regret':>7} {'+-se':>6} {'blunder%':>8} {'random':>7}")
+        m["mat_regret"] = m["best_gain"] - m["gain"]
+        by_game.setdefault((m["run"], m["game"]), []).append(m)
+    # A check given by X shows up as X's opponent facing an attacked marshal on its next move.
+    checks: dict[str, int] = {}
+    for ms in by_game.values():
+        names = sorted({m["player"] for m in ms})
+        for m in ms:
+            if m["attacked"]:
+                for other in names:
+                    if other != m["player"]:
+                        checks[other] = checks.get(other, 0) + 1
+    players = sorted({m["player"] for m in moves})
+    print(f"{'player':<16} {'games':>5} {'moves':>6} {'regret':>7} {'+-se':>5} {'material':>9} {'+-se':>5} "
+          f"{'dropped':>8} {'missed':>7} {'checks/100':>10} {'forced wins taken':>18}")
     summary = {}
+
+    def mean_se(values: list[float]) -> tuple[float, float]:
+        m = sum(values) / len(values)
+        return m, math.sqrt(sum((v - m) ** 2 for v in values) / (len(values) - 1) / len(values))
+
     for p in players:
-        game_means = [sum(v) / len(v) for k, v in per.items() if k[2] == p]
-        all_moves = [m for m in moves if m["player"] == p]
-        mean = sum(game_means) / len(game_means)
-        se = math.sqrt(sum((x - mean) ** 2 for x in game_means) / (len(game_means) - 1) / len(game_means))
-        summary[p] = {"games": len(game_means), "moves": len(all_moves), "regret": mean, "se": se,
-                      "blunder": sum(1 for m in all_moves if m["regret"] >= BLUNDER) / len(all_moves),
-                      "random_regret": sum(m["random_regret"] for m in all_moves) / len(all_moves)}
+        mine = [m for m in moves if m["player"] == p]
+        games = {}
+        for m in mine:
+            games.setdefault((m["run"], m["game"]), []).append(m)
+        reg, reg_se = mean_se([sum(x["regret"] for x in g) / len(g) for g in games.values()])
+        mat, mat_se = mean_se([sum(x["mat_regret"] for x in g) / len(g) for g in games.values()])
+        bad = [m for m in mine if m["mat_regret"] >= BLUNDER]
+        # Positions where the search sees a forced win within its horizon (marshal capture in <= 3 plies).
+        wins = [m for m in mine if m["best_gain"] >= 15]
+        summary[p] = {
+            "games": len(games), "moves": len(mine), "regret": reg, "regret_se": reg_se,
+            "material_regret": mat, "material_regret_se": mat_se,
+            "dropped": sum(1 for m in bad if m["gain"] <= -1.5) / len(mine),
+            "missed_win": sum(1 for m in bad if m["gain"] > -1.5) / len(mine),
+            "checks_per_100": 100 * checks.get(p, 0) / len(mine),
+            "forced_wins_available": len(wins), "forced_wins_taken": sum(1 for m in wins if m["gain"] >= 15),
+        }
         s = summary[p]
-        print(f"{p:<16} {s['games']:>5} {s['moves']:>6} {s['regret']:>7.2f} {s['se']:>6.2f} "
-              f"{100 * s['blunder']:>7.0f}% {s['random_regret']:>7.2f}")
-    # Does the player with the lower regret win?
-    pts = []
-    for (run, game), r in results.items():
-        a = per.get((run, game, r["a"]))
-        b = per.get((run, game, r["b"]))
-        if a and b:
-            pts.append((sum(b) / len(b) - sum(a) / len(a), r["score_a"]))  # positive = A played better
+        print(f"{p:<16} {s['games']:>5} {s['moves']:>6} {reg:>7.2f} {reg_se:>5.2f} {mat:>9.2f} {mat_se:>5.2f} "
+              f"{100 * s['dropped']:>7.1f}% {100 * s['missed_win']:>6.1f}% {s['checks_per_100']:>10.1f} "
+              f"{s['forced_wins_taken']:>8}/{s['forced_wins_available']:<9}")
     out = {"players": summary}
-    if len(pts) >= 3:
+    for key, label in (("regret", "full grader"), ("mat_regret", "material grader")):
+        pts = []
+        for (run, game), r in results.items():
+            ms = by_game.get((run, game), [])
+            a = [m[key] for m in ms if m["player"] == r["a"]]
+            b = [m[key] for m in ms if m["player"] == r["b"]]
+            if a and b:
+                pts.append((sum(b) / len(b) - sum(a) / len(a), r["score_a"]))  # positive = A played better
+        if len(pts) < 3:
+            continue
         decisive = [(d, s) for d, s in pts if s != 0.5]
         agree = sum(1 for d, s in decisive if (d > 0) == (s == 1.0))
         xs, ys = [d for d, _ in pts], [s for _, s in pts]
         mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
-        sxx = sum((x - mx) ** 2 for x in xs)
-        syy = sum((y - my) ** 2 for y in ys)
-        sxy = sum((x - mx) * (y - my) for x, y in zip(xs, ys))
-        corr = sxy / math.sqrt(sxx * syy) if sxx > 0 and syy > 0 else float("nan")
-        print(f"\nper game: the side with the lower mean regret won {agree} of {len(decisive)} decisive games; "
-              f"correlation(regret advantage, score) = {corr:.2f} over {len(pts)} games")
-        out["per_game"] = {"agree": agree, "decisive": len(decisive), "corr": corr, "games": len(pts),
-                           "points": pts}
+        sxx, syy = sum((x - mx) ** 2 for x in xs), sum((y - my) ** 2 for y in ys)
+        corr = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / math.sqrt(sxx * syy) if sxx and syy else 0.0
+        print(f"{label}: the side with the lower mean regret won {agree} of {len(decisive)} decisive games; "
+              f"correlation with the score = {corr:.2f} over {len(pts)} games")
+        out[f"per_game_{key}"] = {"agree": agree, "decisive": len(decisive), "corr": corr, "games": len(pts)}
     with open(os.path.join(args.out, "regret.json"), "w") as f:
         json.dump(out, f, indent=1)
 
