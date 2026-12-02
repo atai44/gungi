@@ -104,7 +104,7 @@ def train_steps(model, opt, replay: Replay, args, steps: int, rng) -> dict:
 def nearest_rungs(mode: str, max_plies: int, estimate: float, k: int) -> list[str]:
     """The k ladder agents whose ratings are closest to `estimate`, weakest first."""
     ladder = arena.load_ladder(mode, max_plies)
-    names = [n for n in arena.LADDER if n in ladder]
+    names = [n for n in arena.ladder_for(mode) if n in ladder]
     near = sorted(names, key=lambda n: abs(ladder[n] - estimate))[:k]
     return sorted(near, key=lambda n: ladder[n])
 

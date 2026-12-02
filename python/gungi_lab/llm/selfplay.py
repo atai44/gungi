@@ -291,6 +291,82 @@ def rate(args) -> None:
     print(f"generation {args.gen}: Elo {rating:.0f} +- {se:.0f}   {detail}", flush=True)
 
 
+def vs_ladder(args) -> None:
+    """Full games between one model setting ("model:effort", empty playbook) and built-in agents.
+
+    Resumable: finished games are kept in <run>/games.jsonl and unfinished ones resume from their
+    last saved move. The rating is fitted against the calibrated ladder of the mode.
+    """
+    import threading
+
+    os.makedirs(os.path.join(args.run, "games"), exist_ok=True)
+    ledger = Ledger(os.path.join(args.run, "ledger.jsonl"))
+    model, effort = args.player.split(":")
+    player = LLMPlayer(make_client(model, None if effort == "default" else effort), ledger, args.mode, "")
+    res_path = os.path.join(args.run, "games.jsonl")
+    done = set()
+    if os.path.exists(res_path):
+        with open(res_path) as f:
+            done = {(r["opponent"], r["index"]) for r in map(json.loads, f)}
+    rungs = args.rungs.split(",")
+    jobs = [(opp, i) for i in range(args.games) for opp in rungs if (opp, i) not in done]
+    stop = threading.Event()
+    lock = threading.Lock()
+
+    def one(job):
+        opp, i = job
+        if stop.is_set():
+            return
+        llm_white = i % 2 == 0
+        tag = f"{opp.replace(':', '_')}_{i:02d}"
+        try:
+            rec = play_game(player if llm_white else opp, opp if llm_white else player, args.mode, args.max_plies,
+                            seed=9000 + 101 * i + 7 * rungs.index(opp), label=f"{args.player} vs {opp} #{i}",
+                            verbose=args.verbose, partial_path=os.path.join(args.run, "games", tag + ".partial.json"),
+                            should_stop=stop.is_set)
+        except Exception as exc:  # noqa: BLE001 - saved; resumes on rerun
+            stop.set()
+            print(f"{opp} #{i} interrupted: {type(exc).__name__}: {str(exc)[:300]}", flush=True)
+            return
+        rec["white"] = args.player if llm_white else opp
+        rec["black"] = opp if llm_white else args.player
+        score = 0.5 if rec["winner"] is None else float((rec["winner"] == "white") == llm_white)
+        with open(os.path.join(args.run, "games", tag + ".json"), "w") as f:
+            json.dump(rec, f, indent=1)
+        row = {"player": args.player, "opponent": opp, "index": i, "llm_white": llm_white, "score": score,
+               "reason": rec["reason"], "plies": rec["plies"], "play_plies": rec["play_plies"],
+               "cost": rec["cost"], "faults": rec["faults"]}
+        with lock:
+            with open(res_path, "a") as f:
+                f.write(json.dumps(row) + "\n")
+        print(json.dumps(row), flush=True)
+
+    with ThreadPoolExecutor(max_workers=args.concurrency) as ex:
+        list(ex.map(one, jobs))
+    with open(res_path) as f:
+        rows = [json.loads(line) for line in f if line.strip()]
+    if not rows:
+        return
+    if not os.path.exists(arena.ladder_path(args.mode, args.max_plies)):
+        print(f"{len(rows)} games recorded; no calibrated ladder for {args.mode}/{args.max_plies} yet, so no rating")
+        return
+    ladder = arena.load_ladder(args.mode, args.max_plies)
+    results = [(r["opponent"], r["score"]) for r in rows if r["opponent"] in ladder]
+    rating, se = elo.rate_one(results, ladder)
+    detail: dict[str, list] = {}
+    for opp, sc in results:
+        d = detail.setdefault(opp, [0.0, 0])
+        d[0] += sc
+        d[1] += 1
+    summary = {"player": args.player, "elo": rating, "se": se, "games": len(results),
+               "detail": {k: {"score": v[0], "games": v[1]} for k, v in detail.items()},
+               "cost": round(ledger.cost, 2)}
+    with open(os.path.join(args.run, "rating.json"), "w") as f:
+        json.dump(summary, f, indent=1)
+    print(f"{args.player}: Elo {rating:.0f} +- {se:.0f} over {len(results)} games  "
+          + "  ".join(f"{k} {v[0]}/{v[1]}" for k, v in detail.items()) + f"  ${ledger.cost:.2f}", flush=True)
+
+
 def h2h(args) -> None:
     """Direct match between two model settings ("model:effort"), colours alternating."""
     import math
@@ -394,8 +470,17 @@ def main() -> None:
     hh.add_argument("--max-plies", type=int, default=200)
     hh.add_argument("--concurrency", type=int, default=6)
     hh.add_argument("--verbose", action="store_true")
+    vl = sub.add_parser("vsladder")
+    vl.add_argument("--run", required=True)
+    vl.add_argument("--player", required=True, help="model:effort")
+    vl.add_argument("--rungs", required=True, help="comma-separated built-in agents")
+    vl.add_argument("--games", type=int, default=6, help="games per rung")
+    vl.add_argument("--mode", default="advanced")
+    vl.add_argument("--max-plies", type=int, default=200)
+    vl.add_argument("--concurrency", type=int, default=8)
+    vl.add_argument("--verbose", action="store_true")
     args = ap.parse_args()
-    {"learn": learn, "rate": rate, "h2h": h2h}[args.cmd](args)
+    {"learn": learn, "rate": rate, "h2h": h2h, "vsladder": vs_ladder}[args.cmd](args)
 
 
 if __name__ == "__main__":

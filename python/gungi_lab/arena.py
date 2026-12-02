@@ -24,7 +24,19 @@ from . import elo
 # plays a uniformly random move with probability eps.
 LADDER = ["random", "ab:1", "ab:2:0.75", "ab:2:0.5", "ab:2:0.25", "ab:2", "ab:3:0.6", "ab:3:0.3", "ab:3:0.15", "ab:3", "ab:4"]
 # Depth-4 search is slow, so its pairings get fewer games.
-SLOW = {"ab:4"}
+SLOW_PREFIXES = ("ab:4", "ab:5")
+
+
+def is_slow(agent: str) -> bool:
+    return agent.startswith(SLOW_PREFIXES)
+
+
+# Rungs used for the full (Advanced) game.
+LADDER_ADVANCED = ["random", "ab:1", "ab:2:0.5", "ab:2", "ab:3:0.3", "ab:3", "ab:4:0.3", "ab:4"]
+
+
+def ladder_for(mode: str) -> list[str]:
+    return LADDER_ADVANCED if mode in ("advanced", "intermediate") else LADDER
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.normpath(os.path.join(HERE, "..", "..", "data"))
@@ -39,7 +51,8 @@ def load_ladder(mode: str, max_plies: int) -> dict[str, float]:
         return json.load(f)["ratings"]
 
 
-def calibrate(mode: str, max_plies: int, games: int, games_slow: int, seed: int = 0, span: int = 3) -> dict:
+def calibrate(mode: str, max_plies: int, games: int, games_slow: int, seed: int = 0, span: int = 3,
+              agents: list[str] | None = None) -> dict:
     """Round-robin between ladder agents up to `span` rungs apart; fits Elo with random = 0.
 
     Resumable: pairings already stored in the ladder file are not replayed.
@@ -62,15 +75,16 @@ def calibrate(mode: str, max_plies: int, games: int, games_slow: int, seed: int 
         os.replace(path + ".tmp", path)
         return out
 
-    todo = [(i, j) for i, j in itertools.combinations(range(len(LADDER)), 2) if j - i <= span]
+    names = agents or ladder_for(mode)
+    todo = [(i, j) for i, j in itertools.combinations(range(len(names)), 2) if j - i <= span]
     # Fast pairings first so a usable ladder exists early.
-    todo.sort(key=lambda ij: (LADDER[ij[0]] in SLOW or LADDER[ij[1]] in SLOW, ij))
+    todo.sort(key=lambda ij: (is_slow(names[ij[0]]) or is_slow(names[ij[1]]), ij))
     out = write() if pairs else {}
     for i, j in todo:
-        a, b = LADDER[i], LADDER[j]
+        a, b = names[i], names[j]
         if f"{b}|{a}" in pairs:
             continue
-        n = games_slow if (a in SLOW or b in SLOW) else games
+        n = games_slow if (is_slow(a) or is_slow(b)) else games
         if n <= 0:
             continue
         t = time.time()
@@ -86,7 +100,7 @@ def calibrate(mode: str, max_plies: int, games: int, games_slow: int, seed: int 
         print(f"{b:>10} vs {a:<10} {row['score']:5.1f}/{n}  draws {row['draws']:3d}  "
               f"plies {row['avg_plies']:.0f}  {row['seconds']}s", flush=True)
         out = write()
-    for name in LADDER:
+    for name in names:
         if name in out.get("ratings", {}):
             print(f"  {name:<10} {out['ratings'][name]:7.0f}")
     return out
@@ -142,7 +156,7 @@ def rate_net(model, mode: str, max_plies: int, sims: int, games_per_rung: int, r
              seed: int = 0, verbose: bool = True) -> dict:
     """Rates a network against the calibrated ladder. Returns rating, standard error and raw scores."""
     ladder = load_ladder(mode, max_plies)
-    rungs = rungs or LADDER
+    rungs = rungs or ladder_for(mode)
     results: list[tuple[str, float]] = []
     detail = {}
     for k, opp in enumerate(rungs):
@@ -166,9 +180,12 @@ def main() -> None:
     c.add_argument("--games", type=int, default=60)
     c.add_argument("--games-slow", type=int, default=24)
     c.add_argument("--seed", type=int, default=0)
+    c.add_argument("--span", type=int, default=3, help="pair agents up to this many rungs apart")
+    c.add_argument("--agents", default="", help="comma-separated ladder (default depends on the mode)")
     args = ap.parse_args()
     if args.cmd == "calibrate":
-        calibrate(args.mode, args.max_plies, args.games, args.games_slow, args.seed)
+        calibrate(args.mode, args.max_plies, args.games, args.games_slow, args.seed, args.span,
+                  args.agents.split(",") if args.agents else None)
 
 
 if __name__ == "__main__":
