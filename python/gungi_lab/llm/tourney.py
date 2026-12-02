@@ -19,6 +19,7 @@ import gungi_engine as ge
 
 from .. import elo
 from .bench import BLUNDER, DEPTH, utility
+from .probe import material_balance
 
 
 def h2h_rows(runs: list[str]) -> list[dict]:
@@ -105,11 +106,17 @@ def grade_game(path: str) -> list[dict]:
             scores = {m: utility(s) for m, s in game.analyze(DEPTH)}
             best = max(scores.values())
             vals = sorted(best - v for v in scores.values())
+            # Second opinion: plain material, relative to the material balance before the move.
+            cur = material_balance(game)
+            gains = {m: (max(-15.0, min(15.0, s - cur)) if abs(s) < 1000 else math.copysign(15.0, s))
+                     for m, s in game.analyze(DEPTH, True, True)}
+            best_gain = max(gains.values())
             out.append({
                 "game": os.path.basename(path), "run": os.path.dirname(os.path.dirname(path)), "ply": i,
                 "color": e["color"], "player": rec[e["color"]], "regret": best - scores[e["move"]],
                 "n_moves": len(scores), "random_regret": sum(vals) / len(vals), "best": best,
-                "fault": bool(e.get("fault")),
+                "best_gain": best_gain, "gain": gains[e["move"]], "move": e["move"],
+                "attacked": game.marshal_attacked(e["color"]), "fault": bool(e.get("fault")),
             })
         game.play(e["move"])
     return out
