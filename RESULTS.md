@@ -364,7 +364,8 @@ which is within the noise of 18-game samples (the two ratings are about one stan
 apart). It cost about $3.96 per game against $2.43 at medium. Six of its 12 losses were mates
 within 20 moves of the draft ending, against 4 of 9.5 at medium, so the draft weakness noted
 above is not something extra thinking fixed. This matches the single-decision screen, where
-Opus also gained nothing from low to high effort.
+Opus also gained nothing from low to high effort. High effort did change the calls: about 2,600
+output tokens and 32 seconds per move, against 1,400 and 19 at medium.
 
 Cost: $71.28.
 
@@ -401,7 +402,7 @@ $58.31, Sonnet $25.42, Haiku $3.33).
 | Diagnostic probes | 270 | $6.68 |
 | Opus vs Fable (5 games) | 1,309 | $80.86 |
 | Models vs alpha-beta (72 games) | 4,172 | $87.06 |
-| Opus high vs alpha-beta (18 games) | 1000 | $71.28 |
+| Opus high vs alpha-beta (18 games) | 1,000 | $71.28 |
 | **Total model spend** | | **$374.88** |
 
 Haiku costs about $0.0014 per move and 10 s; Sonnet at low effort about $0.016 per move. A Haiku
