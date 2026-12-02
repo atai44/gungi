@@ -85,10 +85,18 @@ class ClaudeCLI:
             try:
                 proc = subprocess.run(cmd, input=user, capture_output=True, text=True, timeout=self.timeout,
                                       cwd=self.cwd)
-                data = json.loads(proc.stdout)
+                try:
+                    data = json.loads(proc.stdout)
+                except json.JSONDecodeError:
+                    raise RuntimeError((proc.stdout or proc.stderr or "no output")[-300:]) from None
                 if data.get("is_error"):
                     raise RuntimeError(str(data.get("result"))[:300])
                 usage = data.get("usage", {})
+                served = list(data.get("modelUsage", {}))
+                # Never accept an answer produced by a different model than the one asked for
+                # (the CLI can fall back when a model is busy or out of quota).
+                if self.model in ("haiku", "sonnet", "opus", "fable") and any(self.model not in m for m in served):
+                    raise RuntimeError(f"asked for {self.model} but was served {served}")
                 return Reply(
                     text=data.get("result", ""),
                     cost_usd=float(data.get("total_cost_usd", 0.0)),
@@ -96,7 +104,7 @@ class ClaudeCLI:
                     + int(usage.get("cache_creation_input_tokens", 0)),
                     output_tokens=int(usage.get("output_tokens", 0)),
                     seconds=time.time() - t,
-                    model=next(iter(data.get("modelUsage", {})), self.model),
+                    model=",".join(served) or self.model,
                 )
             except Exception as exc:  # noqa: BLE001 - retry on any failure of the external call
                 last = f"{type(exc).__name__}: {exc}"

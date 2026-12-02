@@ -60,7 +60,7 @@ class LLMPlayer:
                 plan = PLAN_LINE.findall(text)
                 return {
                     "move": prompts.from_view(mv, color), "plan": (plan[-1].strip() if plan else "")[:240],
-                    "fault": False, "cost": cost, "seconds": seconds, "retries": attempt,
+                    "fault": False, "cost": cost, "seconds": seconds, "retries": attempt, "served": reply.model,
                 }
         # Two failures: fall back to a random legal move and record the fault.
         return {"move": rng.choice(legal_real), "plan": "(invalid answer; random move played)", "fault": True,
@@ -68,7 +68,7 @@ class LLMPlayer:
 
 
 def play_game(white, black, mode: str, max_plies: int, seed: int, label: str = "", verbose: bool = False,
-              partial_path: str | None = None) -> dict:
+              partial_path: str | None = None, should_stop=None) -> dict:
     """Plays one game. Each side is an `LLMPlayer` or a built-in agent spec string.
 
     With `partial_path`, the move log is saved after every move and an interrupted game resumes
@@ -86,6 +86,8 @@ def play_game(white, black, mode: str, max_plies: int, seed: int, label: str = "
             history.append((e["color"], e["move"]))
     t0 = time.time()
     while not game.is_over():
+        if should_stop is not None and should_stop():
+            raise RuntimeError("stopped: another game could not reach its model")
         color = game.turn
         side = white if color == "white" else black
         if isinstance(side, str):
@@ -306,15 +308,22 @@ def h2h(args) -> None:
         with open(res_path) as f:
             done = {json.loads(line)["game"] for line in f if line.strip()}
 
+    import threading
+
+    stop = threading.Event()
+
     def one(i: int) -> dict:
         a_white = i % 2 == 0
         white, black = (args.a, args.b) if a_white else (args.b, args.a)
         try:
             rec = play_game(players[white], players[black], args.mode, args.max_plies, seed=7000 + i,
                             label=f"{white} (W) vs {black} (B) #{i}", verbose=args.verbose,
-                            partial_path=os.path.join(args.run, "games", f"h2h_{i:03d}.partial.json"))
-        except Exception as exc:  # noqa: BLE001 - keep the other games going; this one resumes on rerun
-            print(f"game {i} interrupted: {type(exc).__name__}: {str(exc)[:200]}", flush=True)
+                            partial_path=os.path.join(args.run, "games", f"h2h_{i:03d}.partial.json"),
+                            should_stop=stop.is_set)
+        except Exception as exc:  # noqa: BLE001 - the game is saved and resumes on rerun
+            # A model that cannot be reached (quota, outage) will fail every game, so stop them all.
+            stop.set()
+            print(f"game {i} interrupted: {type(exc).__name__}: {str(exc)[:300]}", flush=True)
             return {}
         rec["white"], rec["black"] = white, black
         score_a = 0.5 if rec["winner"] is None else float((rec["winner"] == "white") == a_white)
