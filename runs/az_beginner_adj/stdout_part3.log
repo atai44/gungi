@@ -1,1 +1,11 @@
 resumed from runs/az_beginner_adj/checkpoints/iter_00015.pt: iteration 15, 3840 games, 135449 samples in window
+iter   16  games   4096  samples  143505  decisive 0.04  plies 125  loss 3.289 (p 3.210 v 0.079)  sp 479s tr 16s
+iter   17  games   4352  samples  151155  decisive 0.00  plies 117  loss 3.242 (p 3.166 v 0.076)  sp 428s tr 14s
+iter   18  games   4608  samples  159348  decisive 0.03  plies 129  loss 3.131 (p 3.055 v 0.076)  sp 450s tr 15s
+    vs random       8.0/12  (88s)
+    vs ab:1         6.0/12  (93s)
+    vs ab:2:0.75    5.5/12  (93s)
+    vs ab:2:0.5     3.5/12  (92s)
+  eval @ iter 18 (4608 games): Elo 190 +- 55 (365s)
+iter   19  games   4864  samples  168004  decisive 0.02  plies 134  loss 2.974 (p 2.903 v 0.071)  sp 485s tr 19s
+iter   20  games   5120  samples  176484  decisive 0.02  plies 131  loss 2.864 (p 2.796 v 0.069)  sp 456s tr 15s
