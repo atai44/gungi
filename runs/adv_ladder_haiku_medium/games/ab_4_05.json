@@ -1,0 +1,247 @@
+{
+ "label": "haiku:medium vs ab:4 #5",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9526,
+ "white": "ab:4",
+ "black": "haiku:medium",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 29,
+ "play_plies": 3,
+ "final_fen": "3fmj3/2pa(gL)lk2/1nrscn3/9/9/9/1CRSYJ3/1R1G1N1Y1/1T3MF2 b JS2NF4P2AKjsnr2yf3pat advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*f1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "plan": "Place my Marshal on the back-rank centre (e1), far from the enemy Marshal, so I can build a protected formation around it.",
+   "fault": false,
+   "cost": 0.0006387700000000001,
+   "seconds": 5.077302932739258,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*b2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*e8",
+   "plan": "Place the General on e2 to guard the Marshal's approaches with long-range forward, backward, and sideways control.",
+   "fault": false,
+   "cost": 0.00074877,
+   "seconds": 5.7750630378723145,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*f2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*d9",
+   "plan": "Place a Fortress beside my Marshal on f1 to cover it and build a defensive cluster in the back ranks.",
+   "fault": false,
+   "cost": 0.0010205700000000002,
+   "seconds": 11.084709644317627,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "C*b3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*f8",
+   "plan": "Place the Lieutenant General on d2 for long diagonal reach and central control, supporting the Marshal and General.",
+   "fault": false,
+   "cost": 0.00099767,
+   "seconds": 8.301947116851807,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*g1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*d8",
+   "plan": "Place an Archer at f2 to cover the f and g files with long-range fire and support the Marshal's side of the board.",
+   "fault": false,
+   "cost": 0.00077647,
+   "seconds": 7.693630933761597,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*d3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*f9",
+   "plan": "Drop a Major General on d1 to shore up the Marshal's only open neighbouring square before the enemy pieces arrive.",
+   "fault": false,
+   "cost": 0.0008730700000000001,
+   "seconds": 6.89749002456665,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "T*b1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "C*e7",
+   "plan": "Add a long-range Cannon on e3 in front of the Marshal cluster to threaten advancing enemy pieces and keep the centre covered.",
+   "fault": false,
+   "cost": 0.0008971700000000001,
+   "seconds": 7.8328258991241455,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*d2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*f7",
+   "plan": "Add a Lancer on d3 to extend my front line and cover central squares before the enemy arrives.",
+   "fault": false,
+   "cost": 0.00106267,
+   "seconds": 8.752810716629028,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*f3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*d7",
+   "plan": "Add a Samurai on f3 to strengthen the front line in the centre while keeping the Marshal's cover intact.",
+   "fault": false,
+   "cost": 0.00108507,
+   "seconds": 10.470776557922363,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "Y*h2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*c7",
+   "plan": "Place a Rider on the open g3 square to extend my front line and project reach toward the enemy's right side.",
+   "fault": false,
+   "cost": 0.00137687,
+   "seconds": 11.521052837371826,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "Y*e3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*b7",
+   "plan": "Add a Lancer on h3 to extend the right-flank front and give forward reach toward the enemy h-file stacks.",
+   "fault": false,
+   "cost": 0.00099307,
+   "seconds": 8.752542495727539,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*c3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "K*g8",
+   "plan": "Place the Musketeer on c2 to add a forward jumper on the open western flank before the draft closes.",
+   "fault": false,
+   "cost": 0.00103057,
+   "seconds": 11.337738752365112,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*i2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "End the draft now; the remaining pieces stay in hand for flexible drops once the position opens.",
+   "fault": false,
+   "cost": 0.00084767,
+   "seconds": 7.811019659042358,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "i2d7=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*c8",
+   "plan": "Drop a Soldier on g2 so any Lieutenant capture on g3 can be recaptured, making every enemy capture a trade.",
+   "fault": false,
+   "cost": 0.00611027,
+   "seconds": 61.078303813934326,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d7e8=",
+   "phase": "play"
+  }
+ ],
+ "seconds": 177.9,
+ "faults": 0,
+ "cost": 0.0185
+}

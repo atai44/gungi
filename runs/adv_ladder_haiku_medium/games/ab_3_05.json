@@ -1,0 +1,279 @@
+{
+ "label": "haiku:medium vs ab:3 #5",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9519,
+ "white": "ab:3",
+ "black": "haiku:medium",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 33,
+ "play_plies": 5,
+ "final_fen": "3fmj3/2fg(lG)p3/1sns1c3/9/2n1a4/9/T1S2N3/AJN3K1S/1CMA1YLJ1 b N2RY2F4Pjn2r2y3pakt advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*c1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "plan": "Place the Marshal on the back rank at e1, keeping it safe and central while the draft continues.",
+   "fault": false,
+   "cost": 0.0006081700000000001,
+   "seconds": 4.769761800765991,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*f3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*d8",
+   "plan": "Place the General beside my Marshal on f2 to guard the Marshal's flank and give strong sideways and backward cover.",
+   "fault": false,
+   "cost": 0.0007700700000000001,
+   "seconds": 6.667957305908203,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*i2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*e8",
+   "plan": "Place the Lieutenant General on e2 beside the Marshal and General to add long-range diagonal defense and cover.",
+   "fault": false,
+   "cost": 0.0007197700000000001,
+   "seconds": 5.4056055545806885,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "T*a3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*f9",
+   "plan": "Place a Major General beside my Marshal on d1 to guard its flank and add support near the back ranks.",
+   "fault": false,
+   "cost": 0.0007325700000000001,
+   "seconds": 5.7852783203125,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "C*b1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*e7",
+   "plan": "Drop an Archer on e3 to add ranged reach in front of the Lieutenant while keeping the Marshal's shield intact.",
+   "fault": false,
+   "cost": 0.00127607,
+   "seconds": 11.456422805786133,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*b2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*f8",
+   "plan": "Add a Soldier at d2 to tighten the defence around the Marshal on e1 while keeping flexible pieces in hand for later drops.",
+   "fault": false,
+   "cost": 0.00139777,
+   "seconds": 12.41089415550232,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*c3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*d7",
+   "plan": "Add a Samurai at f3 to reinforce the front line near the General and Lieutenant while keeping the Marshal protected behind.",
+   "fault": false,
+   "cost": 0.00090927,
+   "seconds": 7.1797943115234375,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*g1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*c7",
+   "plan": "Place a Lancer on the empty g3 square to add forward reach on the right flank, where the enemy is massing pieces.",
+   "fault": false,
+   "cost": 0.00099277,
+   "seconds": 7.773129463195801,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "A*d1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*d9",
+   "plan": "Fill the open f1 flank next to my Marshal with a Fortress to make the back rank solid before the enemy arrives.",
+   "fault": false,
+   "cost": 0.00095227,
+   "seconds": 8.307123899459839,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*h1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "C*f7",
+   "plan": "Add a Cannon on d3 for central forward reach while keeping the Marshal's shield intact.",
+   "fault": false,
+   "cost": 0.0010859700000000001,
+   "seconds": 9.142119646072388,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "Y*f1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*c7",
+   "plan": "Stack a second Lancer on g3 to make a tier-2 forward attacker with longer reach, keeping the Marshal fortress intact.",
+   "fault": false,
+   "cost": 0.0013773700000000002,
+   "seconds": 12.03580379486084,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "A*a2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*c8",
+   "plan": "Place a Fortress on g2 during the draft to back up the g3 tower and cover the right flank, keeping the Marshal's cluster intact.",
+   "fault": false,
+   "cost": 0.0012192700000000002,
+   "seconds": 10.259513139724731,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*c2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*b7",
+   "plan": "Add a Samurai on h3 to cover the right flank and support the g3 Lancer tower against the enemy's advancing pieces.",
+   "fault": false,
+   "cost": 0.00122467,
+   "seconds": 12.735167503356934,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "K*g2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "End the draft now to keep reserve pieces in hand for flexible drops around my Marshal.",
+   "fault": false,
+   "cost": 0.0007114700000000001,
+   "seconds": 6.62174391746521,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*d1",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e7e5",
+   "plan": "Advance the Archer to e5 to safely pressure the enemy lancer on d7 with a diagonal capture threat.",
+   "fault": false,
+   "cost": 0.0009589700000000001,
+   "seconds": 8.003602266311646,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d1d7=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c7c5",
+   "plan": "Save the Lancer tower from the enemy general by moving the top Lancer to g5, which is safe and threatens the samurai on g7.",
+   "fault": false,
+   "cost": 0.0030143700000000006,
+   "seconds": 28.924177885055542,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d7e8=",
+   "phase": "play"
+  }
+ ],
+ "seconds": 157.7,
+ "faults": 0,
+ "cost": 0.018
+}

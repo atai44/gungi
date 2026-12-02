@@ -1,0 +1,1889 @@
+{
+ "label": "sonnet:medium vs ab:1 #4",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9404,
+ "white": "sonnet:medium",
+ "black": "ab:1",
+ "winner": null,
+ "reason": "ply_limit",
+ "plies": 235,
+ "play_plies": 200,
+ "final_fen": "9/2P6/C8/1R7/9/3J5/9/m8/6M2 w - advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "plan": "Place the Marshal on e1, a safe central back-rank square, so other pieces can be built around it.",
+   "fault": false,
+   "cost": 0.0046847,
+   "seconds": 4.101687669754028,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*d9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*e2",
+   "plan": "Place the General on e2 to guard the Marshal and control the e-file.",
+   "fault": false,
+   "cost": 0.0045943,
+   "seconds": 7.113168478012085,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*i8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*d2",
+   "plan": "Build a compact defense around the Marshal with a Major General beside the General.",
+   "fault": false,
+   "cost": 0.0102847,
+   "seconds": 4.822336435317993,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "C*e7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*c2",
+   "plan": "Develop a Lieutenant General on c2 for long diagonal coverage next to the Marshal's group.",
+   "fault": false,
+   "cost": 0.011450700000000001,
+   "seconds": 5.825093746185303,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "K*f9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*d3",
+   "plan": "Build a forward guard in front of the Marshal with a Lancer, which is solid and flexible.",
+   "fault": false,
+   "cost": 0.0109887,
+   "seconds": 5.836169481277466,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*f8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*e3",
+   "plan": "Strengthen the front line with a Lancer next to my Major Generals, keeping most pieces in hand for later drops.",
+   "fault": false,
+   "cost": 0.0107527,
+   "seconds": 5.242114305496216,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "T*b9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*f2",
+   "plan": "Strengthen the empty right side next to my Marshal with a Samurai, which can also advance later.",
+   "fault": false,
+   "cost": 0.0109287,
+   "seconds": 5.984829664230347,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*f7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*f3",
+   "plan": "Keep building a compact formation around my Marshal, starting with a cheap Soldier on the front rank.",
+   "fault": false,
+   "cost": 0.0112727,
+   "seconds": 5.916159629821777,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*g8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*c3",
+   "plan": "Add a Soldier on c3 to build out the front line and keep the structure compact around the Marshal.",
+   "fault": false,
+   "cost": 0.011370700000000001,
+   "seconds": 6.201518774032593,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*b7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*b2",
+   "plan": "Keep developing the draft by placing a Rider on b2 to widen the left side of my formation.",
+   "fault": false,
+   "cost": 0.0117627,
+   "seconds": 5.895595073699951,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*a8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "A*c1",
+   "plan": "Add an Archer behind my front lines, where it can jump forward over my pieces.",
+   "fault": false,
+   "cost": 0.0120207,
+   "seconds": 6.320903539657593,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*c8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*g2",
+   "plan": "Develop a Lancer on the open kingside to add forward reach and support the advance.",
+   "fault": false,
+   "cost": 0.0114427,
+   "seconds": 5.999724388122559,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*h8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*g3",
+   "plan": "Add a Soldier to my front rank on the right flank, keeping the other pieces in hand for later drops.",
+   "fault": false,
+   "cost": 0.0121927,
+   "seconds": 5.556028604507446,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*e8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "Y*d1",
+   "plan": "Develop a Spy behind my lines to cover the diagonals near my Marshal while the draft continues.",
+   "fault": false,
+   "cost": 0.0123807,
+   "seconds": 6.717795372009277,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*h7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*h3",
+   "plan": "Develop a Samurai on the right flank to strengthen the front line and keep the remaining pieces in hand for drops.",
+   "fault": false,
+   "cost": 0.012682700000000002,
+   "seconds": 5.900426149368286,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*i9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "done",
+   "plan": "End the draft and keep the remaining pieces in hand for flexible drops later.",
+   "fault": false,
+   "cost": 0.012866699999999998,
+   "seconds": 7.343900918960571,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "Y*g9",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*i7",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*c9",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "f3f4",
+   "plan": "Advance a soldier to gain space safely while keeping the Marshal protected and the structure intact.",
+   "fault": false,
+   "cost": 0.0121907,
+   "seconds": 6.0650954246521,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8h3x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g2h3x",
+   "plan": "Capture the intruding enemy Lieutenant on h3 with the g2 Lancer to win material.",
+   "fault": false,
+   "cost": 0.0141247,
+   "seconds": 7.172171115875244,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g8g3x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f2g3x",
+   "plan": "Capture the intruding enemy General on g3 with the Samurai, removing its threats at no apparent risk.",
+   "fault": false,
+   "cost": 0.0143047,
+   "seconds": 7.6369099617004395,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "Y*c7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "F*f3",
+   "plan": "Develop a Fortress behind the f4 soldier to support it and keep the position solid.",
+   "fault": false,
+   "cost": 0.0154467,
+   "seconds": 8.118827819824219,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "N*b8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "R*f2",
+   "plan": "Develop a Rider from hand to f2 to add defence and reach behind the front line without exposing anything.",
+   "fault": false,
+   "cost": 0.0155747,
+   "seconds": 8.18369436264038,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "N*a7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "A*g2",
+   "plan": "Bring an Archer into play from hand on a safe back square to strengthen the formation without exposing anything.",
+   "fault": false,
+   "cost": 0.015118699999999999,
+   "seconds": 8.373744249343872,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*d8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "C*c4",
+   "plan": "Drop the Cannon on c4 to threaten the enemy Spy on c7 while it sits on a square no enemy piece can attack.",
+   "fault": false,
+   "cost": 0.0185727,
+   "seconds": 9.457764387130737,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*d7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "K*e4",
+   "plan": "Bring a Musketeer into play at e4 to build forward pressure safely, without risking the Cannon.",
+   "fault": false,
+   "cost": 0.0171687,
+   "seconds": 9.557795286178589,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e7e4x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e3e4x",
+   "plan": "Capture the enemy cannon on e4 with the Lancer to end the check on my Marshal at no real cost.",
+   "fault": false,
+   "cost": 0.0136607,
+   "seconds": 6.87703537940979,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*g7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "P*e3",
+   "plan": "Fill the hole behind the e4 Lancer with a safe Soldier drop and keep my formation compact rather than trade the Cannon for a Spy.",
+   "fault": false,
+   "cost": 0.0183527,
+   "seconds": 11.400935888290405,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*a9",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "N*d4",
+   "plan": "Develop the Lancer from hand to d4, a safe square, to strengthen the centre without risking any piece.",
+   "fault": false,
+   "cost": 0.0176587,
+   "seconds": 9.192483901977539,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9c8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "Y*b3",
+   "plan": "Drop the Spy onto a safe square to add a piece without exposing anything, while I build a position for later attacks.",
+   "fault": false,
+   "cost": 0.0177767,
+   "seconds": 9.545552492141724,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c7e5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d4e5x",
+   "plan": "Capture the advanced enemy Spy on e5 with the d4 Lancer, since nothing can recapture, which removes its threats.",
+   "fault": false,
+   "cost": 0.0164007,
+   "seconds": 8.960703611373901,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c9c7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "F*d4",
+   "plan": "Add a safe supporting piece in the centre from my hand without exposing anything to capture.",
+   "fault": false,
+   "cost": 0.020202700000000004,
+   "seconds": 11.522019386291504,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f8e7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e5e7=",
+   "plan": "Stack the Lancer on the Major General at e7, where tier-1 enemy pieces can't capture it, pinning it and threatening the Rider.",
+   "fault": false,
+   "cost": 0.0199187,
+   "seconds": 11.670007705688477,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c7d5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d4d5x",
+   "plan": "Capture the enemy archer on d5 with the Fortress to remove its threat to my d3, c3 and e3 pieces.",
+   "fault": false,
+   "cost": 0.0180607,
+   "seconds": 9.390079021453857,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a7a5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e7e8x",
+   "plan": "Capture the undefended rook on e8 with the deep Lancer to win material safely.",
+   "fault": false,
+   "cost": 0.0199947,
+   "seconds": 10.79413390159607,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e7e8x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h3h4",
+   "plan": "Advance the lancer on the h-file safely to build pressure on the kingside without exposing any piece to capture.",
+   "fault": false,
+   "cost": 0.0187287,
+   "seconds": 8.591006994247437,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a5a3",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b2b1",
+   "plan": "Step the Rider off b2 so the enemy Lancer on a3 can't win it, keeping my position intact.",
+   "fault": false,
+   "cost": 0.020520700000000003,
+   "seconds": 11.977441787719727,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h7i5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h4i5x",
+   "plan": "Capture the enemy archer on i5 with the h4 Lancer to win material safely.",
+   "fault": false,
+   "cost": 0.014338700000000001,
+   "seconds": 6.457151412963867,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h8h7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "i5i7=",
+   "plan": "Stack the Lancer onto the enemy Fortress at i7, pinning it where no tier-1 enemy piece can capture the tower.",
+   "fault": false,
+   "cost": 0.020304700000000002,
+   "seconds": 12.484603881835938,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a3a1",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b1a1x",
+   "plan": "Capture the stray enemy lancer on a1 with the rider for free material.",
+   "fault": false,
+   "cost": 0.0147287,
+   "seconds": 6.100121736526489,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g9h8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "i7i8x",
+   "plan": "Capture the enemy Major General on i8 with the Lancer, accepting a likely Samurai recapture.",
+   "fault": false,
+   "cost": 0.0200947,
+   "seconds": 10.697896480560303,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i9i8x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "T*h3",
+   "plan": "Bring the last piece into play with a safe drop, keeping my formation intact and avoiding any loss.",
+   "fault": false,
+   "cost": 0.0170967,
+   "seconds": 8.947272062301636,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f7f6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g2g4",
+   "plan": "Develop the Archer to g4, a safe square, so it threatens to capture the enemy Samurai on f6 next turn.",
+   "fault": false,
+   "cost": 0.0166567,
+   "seconds": 8.576628923416138,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d7d6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d5d6x",
+   "plan": "Capture the soldier on d6 with the Fortress to remove the threat to it and gain material, leaving the f6 capture for next turn.",
+   "fault": false,
+   "cost": 0.0184567,
+   "seconds": 9.370486497879028,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b8a7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g4f6x",
+   "plan": "Win a free piece by capturing the Samurai on f6 with the Archer, which looks safe from recapture.",
+   "fault": false,
+   "cost": 0.0152587,
+   "seconds": 8.299094676971436,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h7h5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f6e8x",
+   "plan": "Capture the enemy Major General on e8 with the Archer, which looks safe from recapture and pressures their back rank.",
+   "fault": false,
+   "cost": 0.0164967,
+   "seconds": 8.79590630531311,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h5h3x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4e5",
+   "plan": "Advance the lancer to e5 to add pressure toward the enemy camp while keeping my Marshal and pieces safe.",
+   "fault": false,
+   "cost": 0.0191727,
+   "seconds": 10.67172884941101,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f9f7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e5e7",
+   "plan": "Advance the Lancer to e7, a safe square, to threaten the d8 pawn and pressure the enemy Marshal on c8.",
+   "fault": false,
+   "cost": 0.0213127,
+   "seconds": 14.723847389221191,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f7e8x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e7e8x",
+   "plan": "Capture the enemy Musketeer on e8 with the Lancer to win material and push pressure toward their Marshal.",
+   "fault": false,
+   "cost": 0.018808699999999998,
+   "seconds": 10.794939041137695,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h3h2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e8e7",
+   "plan": "Reposition the Lancer to e7, where it looks safe and threatens to capture the pawn on d8 beside the enemy Marshal.",
+   "fault": false,
+   "cost": 0.021088700000000002,
+   "seconds": 12.119182348251343,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a7a5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f4f5",
+   "plan": "Advance the f-pawn to f5, where nothing can capture it, and keep the structure solid while looking for a safe attack on the enemy Marshal.",
+   "fault": false,
+   "cost": 0.0202187,
+   "seconds": 11.763694524765015,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i7i6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e7d8=",
+   "plan": "Stack the Lancer on d8 to pin the pawn next to the enemy Marshal while staying safe from capture, since only a tier-2 piece could take the tower.",
+   "fault": false,
+   "cost": 0.020374700000000003,
+   "seconds": 12.078108072280884,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i8h7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d8c9",
+   "plan": "Move the Lancer to c9 to threaten capturing the enemy Marshal on c8 with a backward move and force it to flee.",
+   "fault": false,
+   "cost": 0.022348700000000003,
+   "seconds": 14.808632373809814,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8c9x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f5f6",
+   "plan": "Advance the soldier safely to f6 to build pressure toward the enemy Marshal's side without exposing any piece.",
+   "fault": false,
+   "cost": 0.020000700000000003,
+   "seconds": 11.223666906356812,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a5a3",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a1a3x",
+   "plan": "Capture the enemy Lancer on a3 with the Rider from a1 to remove its threat and win material.",
+   "fault": false,
+   "cost": 0.0137907,
+   "seconds": 7.299385070800781,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h7h6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f2g2",
+   "plan": "Bring the Rider to g2 so it threatens to capture the enemy Lancer on h2 next move.",
+   "fault": false,
+   "cost": 0.0168547,
+   "seconds": 9.022753953933716,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c9d9",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g2h2x",
+   "plan": "Capture the enemy Lancer on h2 with the Rider to win material safely.",
+   "fault": false,
+   "cost": 0.013418699999999999,
+   "seconds": 6.254388809204102,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8d7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d6d7x",
+   "plan": "Capture the enemy soldier on d7 with the Fortress, gaining material and advancing toward the enemy Marshal safely.",
+   "fault": false,
+   "cost": 0.0149587,
+   "seconds": 6.886752367019653,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b7b6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e3e4",
+   "plan": "Advance the e3 soldier to open the e-file so the General can swing up and attack the enemy Marshal on d9.",
+   "fault": false,
+   "cost": 0.0211947,
+   "seconds": 12.010445356369019,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a8a6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4e5",
+   "plan": "Advance the e-pawn safely to open the e-file for my General and build pressure toward the enemy Marshal.",
+   "fault": false,
+   "cost": 0.0192047,
+   "seconds": 11.30029821395874,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h6i5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e2e5=",
+   "plan": "Stack the General on e5 to open the e-file toward the enemy Marshal and prepare a coordinated attack with the Fortress on d7.",
+   "fault": false,
+   "cost": 0.0231127,
+   "seconds": 15.705867528915405,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a6a4",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a3a4x",
+   "plan": "Capture the enemy rook on a4 with my rook to win material safely and remove the threat to a3.",
+   "fault": false,
+   "cost": 0.0162247,
+   "seconds": 7.840462684631348,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a9a8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e5e9",
+   "plan": "Drive the General to e9 to attack the Marshal on d9 and force it to flee, keeping pressure on the enemy king.",
+   "fault": false,
+   "cost": 0.0200147,
+   "seconds": 12.11351728439331,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9e9x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e5e6",
+   "plan": "Advance the e-pawn safely toward the enemy Marshal to build pressure on the e-file.",
+   "fault": false,
+   "cost": 0.0195667,
+   "seconds": 11.173358917236328,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e9d9",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e6e7",
+   "plan": "Advance the e-file soldier to e7 safely to build pressure near the enemy Marshal while keeping my own Marshal covered.",
+   "fault": false,
+   "cost": 0.0197827,
+   "seconds": 13.968522310256958,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9c8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d7c7",
+   "plan": "Fortress to c7 attacks the enemy Marshal. The square is protected by the c4 Cannon, forcing the enemy to respond.",
+   "fault": false,
+   "cost": 0.023616699999999997,
+   "seconds": 14.361691951751709,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b6c7x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c4c7=",
+   "plan": "Stack the cannon on the c7 fortress, which is safe from the Marshal because the tower is two tall, and pin it next to their Marshal.",
+   "fault": false,
+   "cost": 0.0227447,
+   "seconds": 12.619715690612793,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a8a7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c7a7x",
+   "plan": "Win a free pawn with the cannon while keeping my Marshal safe, then keep pressing the enemy Marshal with the advanced pieces.",
+   "fault": false,
+   "cost": 0.018448700000000002,
+   "seconds": 10.597663879394531,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d3d4",
+   "plan": "Advance the Major General up the d-file to pressure the enemy Marshal on d7 while keeping my own Marshal safe.",
+   "fault": false,
+   "cost": 0.0188727,
+   "seconds": 11.170615673065186,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d7e7x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c2f5",
+   "plan": "Protect the f6 pawn by bringing the Lieutenant to f5, and develop an active piece toward the enemy Marshal.",
+   "fault": false,
+   "cost": 0.0201667,
+   "seconds": 14.010270357131958,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e7f6=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f3f4",
+   "plan": "Bring the Fortress up to f4 so it can stack on my Lieutenant at f5 next move, giving a tier-2 piece that can capture the Marshal on f6.",
+   "fault": false,
+   "cost": 0.0234067,
+   "seconds": 14.709571838378906,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f6d4x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f4e4",
+   "plan": "Attack the enemy Marshal on d4 with a protected Fortress on e4, forcing it to flee and covering nearly all of its escape squares.",
+   "fault": false,
+   "cost": 0.0222427,
+   "seconds": 14.619791746139526,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d4e4=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c1d3",
+   "plan": "Put the Archer on d3 so the Major General can stack onto it and threaten the Marshal on e4.",
+   "fault": false,
+   "cost": 0.0321847,
+   "seconds": 23.464232683181763,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e4f5=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d3d2=",
+   "plan": "Stack the Archer onto d2 to make it tier 2, threatening to capture the enemy Marshal on f5 next move.",
+   "fault": false,
+   "cost": 0.0224867,
+   "seconds": 14.215992212295532,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f5f6=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f5b9x",
+   "plan": "Win material by capturing the enemy Tactician on b9 with the Lieutenant, while my Marshal stays safe.",
+   "fault": false,
+   "cost": 0.0189307,
+   "seconds": 11.312615871429443,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c7c6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d2e4=",
+   "plan": "Stack the Archer onto e4 so it attacks the enemy Marshal on f6 and forces it to move.",
+   "fault": false,
+   "cost": 0.0213567,
+   "seconds": 13.116205930709839,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f6g5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b9e6",
+   "plan": "Develop the Lieutenant General to e6 safely, where it eyes the squares around the enemy Marshal, while the archer keeps f6 protected.",
+   "fault": false,
+   "cost": 0.0264327,
+   "seconds": 17.186851501464844,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i5i4",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g3g4",
+   "plan": "Threaten the enemy Marshal with the Samurai on g4, backed by the Lieutenant on the e6-g4 diagonal, so any capture on g4 loses their Marshal.",
+   "fault": false,
+   "cost": 0.0184607,
+   "seconds": 9.771883964538574,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g5g4=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4e6=",
+   "plan": "Move the Archer out of the enemy Marshal's two-square reach by stacking it on my Lieutenant at e6.",
+   "fault": false,
+   "cost": 0.0277847,
+   "seconds": 18.845457315444946,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g4e6x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g4g5",
+   "plan": "Defend the f6 Soldier with the Samurai so a Marshal capture on f6 would lose the Marshal.",
+   "fault": false,
+   "cost": 0.0196127,
+   "seconds": 13.626107931137085,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e6f6=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g5g4",
+   "plan": "Pull the attacked Samurai back to safety, since it can't capture the Marshal on a two-high tower.",
+   "fault": false,
+   "cost": 0.0212387,
+   "seconds": 15.068456649780273,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c6c5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h2h4",
+   "plan": "Advance the h2 Rider to h4, safe from the enemy Samurai, so it can stack for tier 2 and threaten the exposed Marshal.",
+   "fault": false,
+   "cost": 0.0238007,
+   "seconds": 16.03241539001465,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f6h4x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g4f5",
+   "plan": "Pull the unprotected Samurai out of the enemy Marshal's reach to f5 and keep material.",
+   "fault": false,
+   "cost": 0.0211747,
+   "seconds": 13.29217529296875,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i4i5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d2e3",
+   "plan": "Advance the Major General toward the enemy Marshal's side while keeping my Marshal safe.",
+   "fault": false,
+   "cost": 0.0173487,
+   "seconds": 10.804992914199829,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c5c4",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c3c4x",
+   "plan": "Capture the enemy Fortress on c4 with the pawn to remove the threat to c3 and win material.",
+   "fault": false,
+   "cost": 0.0140827,
+   "seconds": 8.30429220199585,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g7g6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f5g6x",
+   "plan": "Win a free pawn by capturing g6 with the Samurai, keeping pressure on the enemy Marshal's side.",
+   "fault": false,
+   "cost": 0.013962700000000001,
+   "seconds": 7.647805452346802,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h8f6x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e3f4",
+   "plan": "Bring the Major General toward the enemy Marshal on h4, via f4 and then g4, while staying out of enemy reach.",
+   "fault": false,
+   "cost": 0.018396700000000002,
+   "seconds": 12.433862447738647,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h4g3",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4f3",
+   "plan": "Check the enemy Marshal with a protected Fortress on f3 to push it back and keep the initiative.",
+   "fault": false,
+   "cost": 0.0192767,
+   "seconds": 12.145994901657104,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g3f4=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a4a5",
+   "plan": "Keep the f3 Fortress guarded by the d1 Spy and make a safe waiting move while the Marshal stays out of reach.",
+   "fault": false,
+   "cost": 0.0210187,
+   "seconds": 13.911150693893433,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i5i4",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d1e2",
+   "plan": "Keep the Fortress protected and the position safe while I look for a way to build a tier-2 attacker on their Marshal.",
+   "fault": false,
+   "cost": 0.021026700000000002,
+   "seconds": 14.087827682495117,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f6g5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g6g5x",
+   "plan": "Capture the enemy Spy on g5 with the Samurai to win material while my Marshal stays safe.",
+   "fault": false,
+   "cost": 0.023402700000000002,
+   "seconds": 15.895792961120605,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i4i3",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c4c5",
+   "plan": "Make a safe waiting move that leaves my pieces and Marshal untouched while I work toward a tier-2 attacker.",
+   "fault": false,
+   "cost": 0.0291587,
+   "seconds": 20.873711824417114,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i6i5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c5c6",
+   "plan": "Keep the structure intact, with e2 guarding f3, while making a harmless waiting move.",
+   "fault": false,
+   "cost": 0.0206167,
+   "seconds": 13.243841409683228,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i5i4",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c6c7",
+   "plan": "Make a harmless waiting move that doesn't weaken my defenses, since no safe attack on the tier-2 enemy Marshal exists.",
+   "fault": false,
+   "cost": 0.0199047,
+   "seconds": 12.700108528137207,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i4h4",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g5g6",
+   "plan": "Move the loose Samurai away from the enemy Marshal's reach while keeping my Marshal's defenders solid.",
+   "fault": false,
+   "cost": 0.0230427,
+   "seconds": 14.819654941558838,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i3h2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e2f3=",
+   "plan": "Stack the Spy onto the Fortress at f3 to make an uncapturable tier-2 tower that covers e4 and g4 and restricts the enemy Marshal.",
+   "fault": false,
+   "cost": 0.0228347,
+   "seconds": 14.653557538986206,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h2h3",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f3e2",
+   "plan": "Retreat the Spy to e2 so that if their Marshal takes the Fortress on f3, the Spy captures it on a height-1 square.",
+   "fault": false,
+   "cost": 0.0317067,
+   "seconds": 22.80605149269104,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h3h2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c7c8",
+   "plan": "Make a safe waiting move away from the action, avoiding a repetition draw while keeping my king-side defence intact.",
+   "fault": false,
+   "cost": 0.021206700000000002,
+   "seconds": 14.612975358963013,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h4g4",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c8c9",
+   "plan": "Wait safely with a distant piece, keeping the Fortress on f3 guarded by the Spy on e2.",
+   "fault": false,
+   "cost": 0.0216727,
+   "seconds": 14.038812160491943,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h2g1",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c9c8",
+   "plan": "Make a safe waiting move that keeps F on f3 protected by Y on e2 and the Marshal covered.",
+   "fault": false,
+   "cost": 0.020450700000000002,
+   "seconds": 13.741571187973022,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g4g3",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f3g3x",
+   "plan": "Capture the enemy piece on g3 with the Fortress before it is lost for nothing, winning material.",
+   "fault": false,
+   "cost": 0.0201587,
+   "seconds": 14.017847061157227,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f4g3x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f4g4",
+   "plan": "Attack the enemy Marshal with a protected Major General on g4, forcing it to move.",
+   "fault": false,
+   "cost": 0.0162547,
+   "seconds": 9.567084074020386,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g3g4=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a5a7=",
+   "plan": "Stack the Rider onto the Cannon to get a tier-2 piece that can later capture the enemy Marshal's tower.",
+   "fault": false,
+   "cost": 0.0158607,
+   "seconds": 10.340776920318604,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g4g6x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a7a6",
+   "plan": "Bring the Rider onto rank 6 to build pressure on the enemy Marshal while keeping my own Marshal and pieces safe.",
+   "fault": false,
+   "cost": 0.017746699999999997,
+   "seconds": 10.760250329971313,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g6f6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e1f1",
+   "plan": "Step the Marshal to f1 safely so it threatens the Samurai on g1 without exposing any piece.",
+   "fault": false,
+   "cost": 0.0159287,
+   "seconds": 10.175114154815674,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f6e5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f1g1x",
+   "plan": "Win material by capturing the enemy Samurai on g1 with my Marshal, which is safe from the distant enemy Marshal.",
+   "fault": false,
+   "cost": 0.013536699999999999,
+   "seconds": 6.706833362579346,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e5d6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e2c4",
+   "plan": "Tighten a net around the lone enemy Marshal by covering d5 and e6 with the Spy from c4.",
+   "fault": false,
+   "cost": 0.0176527,
+   "seconds": 10.659350633621216,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d6c5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g4f5",
+   "plan": "Advance the Major General toward the enemy Marshal while keeping the c4 Spy protected, to build a net.",
+   "fault": false,
+   "cost": 0.017954700000000004,
+   "seconds": 10.773758172988892,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c5c4=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b3d1",
+   "plan": "Move the undefended Spy out of the enemy Marshal's reach and stay safe until the move limit.",
+   "fault": false,
+   "cost": 0.0222167,
+   "seconds": 14.575701475143433,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c4a6=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d1e2",
+   "plan": "Make a safe waiting move, keeping my Marshal far from the enemy Marshal while the game runs toward the move limit.",
+   "fault": false,
+   "cost": 0.019104700000000002,
+   "seconds": 11.169267177581787,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a6a7=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f5e6",
+   "plan": "Bring the Major General toward the enemy Marshal to cover its escape squares while a6 stays protected by the Y on c4.",
+   "fault": false,
+   "cost": 0.0212547,
+   "seconds": 13.256792306900024,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a7a6=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e2c4=",
+   "plan": "Stack the Spies on c4 so the tier-2 Spy attacks the Marshal on a6 along the diagonal and restricts its escape squares.",
+   "fault": false,
+   "cost": 0.0184947,
+   "seconds": 11.833802938461304,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a6c4x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a6a4",
+   "plan": "Advance the Rider to a4, out of the Marshal's reach, to start boxing in the lone enemy Marshal.",
+   "fault": false,
+   "cost": 0.0147907,
+   "seconds": 8.567598819732666,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c4b3",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a4a6",
+   "plan": "Keep the Rider safe from the enemy Marshal, then bring other pieces closer to restrict it.",
+   "fault": false,
+   "cost": 0.014416700000000001,
+   "seconds": 8.013330221176147,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b3b2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e6e5",
+   "plan": "Advance the Major General toward the enemy Marshal and avoid any risk to my own Marshal until the move limit.",
+   "fault": false,
+   "cost": 0.0128247,
+   "seconds": 6.45051646232605,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b2b1",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e5e4",
+   "plan": "Advance the Major General safely toward the enemy Marshal while keeping my own Marshal out of danger until the move limit.",
+   "fault": false,
+   "cost": 0.0118867,
+   "seconds": 6.527767181396484,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b1b2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4d4",
+   "plan": "Advance the Major General toward the enemy Marshal while keeping my own Marshal safe until the move limit.",
+   "fault": false,
+   "cost": 0.0125047,
+   "seconds": 6.198190689086914,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b2b1",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a6b6",
+   "plan": "No capture of the enemy Marshal is possible, so make a harmless move and keep my Marshal safe until the move limit.",
+   "fault": false,
+   "cost": 0.010886700000000001,
+   "seconds": 4.608580827713013,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b1a2",
+   "phase": "play"
+  }
+ ],
+ "seconds": 683.1,
+ "faults": 0,
+ "cost": 2.0659
+}

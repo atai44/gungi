@@ -287,12 +287,86 @@ their percentages move in steps of 3 points.
   play. In Advanced games Opus is about 300 Elo above Haiku and Sonnet at the same effort.
 - Model choice should be made on games, or on a benchmark of the missing skill (for example
   conversion of positions with a forced win), not on short-horizon regret alone.
-- Not yet tested: whether Opus's edge also holds in Beginner mode, where the screen was run;
-  other effort levels in games; and where any of this sits on the ladder in Advanced mode,
-  which has no calibrated ladder yet.
+- Not yet tested: whether Opus's edge also holds in Beginner mode, where the screen was run,
+  and other effort levels in games. The Advanced-mode ladder results are in the next section.
 
 Cost: tournament $102.08 (Opus vs Sonnet $46.08, Opus vs Haiku $32.38, Haiku vs Sonnet $23.62),
 probes $6.68.
+
+## Full games against alpha-beta, and Opus vs Fable (Advanced rules)
+
+### Advanced-mode ladder
+
+Built-in agents only, 40 games per pairing (24 where depth 4 is involved), `random = 0`
+(`data/ladder_advanced_200.json`). The agents draft with a simple heuristic (Marshal on the back
+rank, then random placements, stopping at random after 15 pieces) and then search.
+
+| Agent | Elo |
+|---|---|
+| random | 0 |
+| ab:1 | 92 |
+| ab:2:0.5 | 352 |
+| ab:2 | 589 |
+| ab:3:0.3 | 627 |
+| ab:4:0.3 | 742 |
+| ab:3 | 942 |
+| ab:4 | 1089 |
+
+Depth 5 is implemented but takes about 3 minutes of CPU per game, so it is not on the ladder.
+
+### Models against alpha-beta depths 1–4
+
+Medium effort, empty playbook, 6 games per depth (colours alternating), 72 games in all.
+
+| Model | vs ab:1 | vs ab:2 | vs ab:3 | vs ab:4 | Elo (ladder games only) |
+|---|---|---|---|---|---|
+| Opus | +5 −1 =0 | +4 −2 =0 | +2 −2 =2 | +1 −4 =1 | 798 ± 97 |
+| Haiku | +6 −0 =0 | +1 −4 =1 | +0 −5 =1 | +0 −6 =0 | 515 ± 109 |
+| Sonnet | +2 −1 =3 | +0 −4 =2 | +0 −6 =0 | +0 −6 =0 | 283 ± 121 |
+
+Fitting the 72 ladder games, the 36 tournament games and the 5 finished Opus–Fable games
+together, with the ladder held fixed (bootstrap s.e.):
+
+| Player | Elo | Roughly level with |
+|---|---|---|
+| Fable (medium) | 824 ± 171 | between ab:3 and ab:4 |
+| Opus (medium) | 766 ± 79 | ab:4:0.3, below ab:3 |
+| Haiku (medium) | 465 ± 56 | between ab:2:0.5 and ab:2 |
+| Sonnet (medium) | 390 ± 61 | just above ab:2:0.5 |
+
+- **The ladder confirms the tournament's ordering.** Opus is about 300 Elo above Haiku on both
+  measures (tournament +286, ladder +283). Sonnet is the weakest under the full rules; the
+  ladder puts it further below Haiku than the tournament did (8 of their 12 games were draws).
+- **Opus takes points off depth-3 and depth-4 search** (4 / 12); Haiku and Sonnet together
+  scored 0.5 / 24 against those depths.
+- **Sonnet draws a lot.** Three of its six games against depth 1, which plays one ply ahead,
+  ran to the move limit. It plays safely but rarely converts.
+- **The draft decides many games against deep search.** Ten of the 18 model losses to depth 3
+  and 4 were mates within 20 moves of the draft ending; the engine punishes an open line to the
+  Marshal at once. Sonnet as the second player often declared done after only 5–7 pieces, which
+  ends the draft for both sides. One Opus win was the reverse: the engine's heuristic draft left
+  its Marshal on an open file and Opus captured it on the first move.
+- Every one of the 3,600+ model decisions in these games was legal.
+
+### Opus vs Fable (medium effort)
+
+Stopped after 5 of 10 games when the Fable usage limit was reached. The other five games are
+saved move by move (`runs/adv_h2h_opus_fable/games/*.partial.json`) and resume with the same
+command.
+
+| Game | White | Black | Result | Moves |
+|---|---|---|---|---|
+| 0 | Opus | Fable | Fable mates | 98 |
+| 1 | Fable | Opus | Fable mates | 99 |
+| 3 | Fable | Opus | Opus mates | 42 |
+| 4 | Opus | Fable | Opus mates | 11 |
+| 5 | Fable | Opus | Fable mates | 73 |
+
+Fable 3, Opus 2. At the stop, Fable was ahead on material in three of the five unfinished
+games. Five games cannot separate the two (Fable +58 ± 175 Elo over Opus).
+
+Cost of this section: Opus–Fable $80.86 (Fable $51, Opus $30), ladder games $87.06 (Opus
+$58.31, Sonnet $25.42, Haiku $3.33).
 
 ## Cost
 
@@ -305,7 +379,9 @@ probes $6.68.
 | Model × effort experiment | 3,141 | $12.73 |
 | Advanced-rules tournament | 5,010 | $102.08 |
 | Diagnostic probes | 270 | $6.68 |
-| **Total model spend** | | **$135.68** |
+| Opus vs Fable (5 games) | 1,309 | $80.86 |
+| Models vs alpha-beta (72 games) | 4,172 | $87.06 |
+| **Total model spend** | | **$303.60** |
 
 Haiku costs about $0.0014 per move and 10 s; Sonnet at low effort about $0.016 per move. A Haiku
 self-play generation of 4 games takes about 40 minutes of wall time at 4 games in parallel.
