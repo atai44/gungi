@@ -1,0 +1,263 @@
+{
+ "label": "haiku:medium vs ab:4 #1",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9122,
+ "white": "ab:4",
+ "black": "haiku:medium",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 31,
+ "play_plies": 17,
+ "final_fen": "3j5/3p1(lG)L2/R8/m(JAS)7/4s4/9/9/1K2N2T1/2MN2S2 b JNR2YF4PCAjs3n2r2y2f3pcakt advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*c1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "plan": "Place my Marshal on the back rank at e1, central and safe, to start the draft.",
+   "fault": false,
+   "cost": 0.0006138700000000001,
+   "seconds": 8.251592874526978,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "T*h2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*e8",
+   "plan": "Place my General on e2 to shield the Marshal on e1 and keep a flexible piece near home.",
+   "fault": false,
+   "cost": 0.0008107699999999999,
+   "seconds": 8.528145551681519,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "K*b2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*f8",
+   "plan": "Place the Lieutenant General on d2 beside the Marshal to guard diagonals and the center approach.",
+   "fault": false,
+   "cost": 0.0007956700000000001,
+   "seconds": 7.7552385330200195,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*e2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*d8",
+   "plan": "Add a Samurai on f2 to guard the Marshal's open flank and keep the formation compact.",
+   "fault": false,
+   "cost": 0.00115507,
+   "seconds": 10.897181510925293,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*f1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*d9",
+   "plan": "Guard the Marshal's open flank with a Major General on f1 during the draft.",
+   "fault": false,
+   "cost": 0.0008995700000000001,
+   "seconds": 8.838730573654175,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*d1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*e7",
+   "plan": "Place an Archer on e3 to add forward shooting power in front of the Marshal's defensive cluster.",
+   "fault": false,
+   "cost": 0.00110257,
+   "seconds": 11.748703002929688,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*g1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "End the draft now, keeping my reserve in hand for flexible drops while the enemy's drops are confined to their home ranks.",
+   "fault": false,
+   "cost": 0.00105017,
+   "seconds": 13.40775752067566,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "f1f8=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e9d9=",
+   "plan": "Move the Marshal out of the Lieutenant General's diagonal by stacking onto my Major General at f1.",
+   "fault": false,
+   "cost": 0.00097677,
+   "seconds": 10.375773191452026,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "F*f8",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8e7=",
+   "plan": "Move the General off the Fortress's sideways line onto the Archer at e3, where it's safe and gains tier 2 reach.",
+   "fault": false,
+   "cost": 0.0037097700000000003,
+   "seconds": 38.56641221046448,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f8e7x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8e7x",
+   "plan": "Capture the advanced enemy Fortress on e3 to remove a forward defender, accepting an even trade if the General recaptures.",
+   "fault": false,
+   "cost": 0.0032227700000000002,
+   "seconds": 32.5197479724884,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "L*f8",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e7e6",
+   "plan": "Save the Samurai from the enemy Lieutenant on d2 by moving it to e4, outside every enemy attack line.",
+   "fault": false,
+   "cost": 0.0032549700000000003,
+   "seconds": 31.103694438934326,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f8g8",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e6e5",
+   "plan": "Retreat the threatened Samurai from e4 to e5, where no enemy piece currently attacks it, keeping material.",
+   "fault": false,
+   "cost": 0.00401287,
+   "seconds": 37.206324338912964,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "J*b6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*d8",
+   "plan": "Drop a Soldier on f2 to block the enemy General's rank-2 slide toward my Marshal, backed by the Marshal's recapture.",
+   "fault": false,
+   "cost": 0.00166297,
+   "seconds": 15.888704299926758,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "A*b6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9b7",
+   "plan": "Step the Marshal to h3, out of the Archer's line of fire on g1, keeping it alive.",
+   "fault": false,
+   "cost": 0.0008657700000000001,
+   "seconds": 8.113743782043457,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "S*b6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b7a6",
+   "plan": "Escape the Samurai's attack by moving the Marshal to i4, the only square out of reach of the enemy's pieces.",
+   "fault": false,
+   "cost": 0.00126037,
+   "seconds": 11.941465139389038,
+   "retries": 0,
+   "served": "claude-haiku-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "R*a7",
+   "phase": "play"
+  }
+ ],
+ "seconds": 490.5,
+ "faults": 0,
+ "cost": 0.0254
+}
