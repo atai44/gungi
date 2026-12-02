@@ -348,6 +348,26 @@ together, with the ladder held fixed (bootstrap s.e.):
   its Marshal on an open file and Opus captured it on the first move.
 - Every one of the 3,600+ model decisions in these games was legal.
 
+### Opus at high effort against depths 2–4
+
+6 more games per depth with Opus at high effort, otherwise identical.
+
+| Opponent | Opus high | Opus medium (above) |
+|---|---|---|
+| ab:2 | +3 −2 =1 (3.5 / 6) | +4 −2 =0 (4 / 6) |
+| ab:3 | +1 −3 =2 (2 / 6) | +2 −2 =2 (3 / 6) |
+| ab:4 | +0 −6 =0 (0 / 6) | +1 −4 =1 (1.5 / 6) |
+| Total | 5.5 / 18, Elo 718 ± 102 | 8.5 / 18, Elo 862 ± 96 (these depths only) |
+
+High effort did not help; if anything it scored 3 points worse over the same 18 pairings,
+which is within the noise of 18-game samples (the two ratings are about one standard error
+apart). It cost about $3.96 per game against $2.43 at medium. Six of its 12 losses were mates
+within 20 moves of the draft ending, against 4 of 9.5 at medium, so the draft weakness noted
+above is not something extra thinking fixed. This matches the single-decision screen, where
+Opus also gained nothing from low to high effort.
+
+Cost: $71.28.
+
 ### Opus vs Fable (medium effort)
 
 Stopped after 5 of 10 games when the Fable usage limit was reached. The other five games are
@@ -381,7 +401,8 @@ $58.31, Sonnet $25.42, Haiku $3.33).
 | Diagnostic probes | 270 | $6.68 |
 | Opus vs Fable (5 games) | 1,309 | $80.86 |
 | Models vs alpha-beta (72 games) | 4,172 | $87.06 |
-| **Total model spend** | | **$303.60** |
+| Opus high vs alpha-beta (18 games) | 1000 | $71.28 |
+| **Total model spend** | | **$374.88** |
 
 Haiku costs about $0.0014 per move and 10 s; Sonnet at low effort about $0.016 per move. A Haiku
 self-play generation of 4 games takes about 40 minutes of wall time at 4 games in parallel.
