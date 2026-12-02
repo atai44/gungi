@@ -2,3 +2,24 @@
 {"player": "sonnet:medium", "opponent": "ab:3", "index": 0, "llm_white": true, "score": 0.0, "reason": "mate", "plies": 33, "play_plies": 6, "cost": 0.1725, "faults": 0}
 {"player": "sonnet:medium", "opponent": "ab:4", "index": 1, "llm_white": false, "score": 0.0, "reason": "mate", "plies": 29, "play_plies": 3, "cost": 0.187, "faults": 0}
 {"player": "sonnet:medium", "opponent": "ab:2", "index": 1, "llm_white": false, "score": 0.0, "reason": "mate", "plies": 81, "play_plies": 69, "cost": 0.7438, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:3", "index": 2, "llm_white": true, "score": 0.0, "reason": "mate", "plies": 100, "play_plies": 66, "cost": 0.9353, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:4", "index": 0, "llm_white": true, "score": 0.0, "reason": "mate", "plies": 167, "play_plies": 132, "cost": 1.5016, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:1", "index": 1, "llm_white": false, "score": 1.0, "reason": "mate", "plies": 178, "play_plies": 158, "cost": 1.6933, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:1", "index": 2, "llm_white": true, "score": 1.0, "reason": "mate", "plies": 172, "play_plies": 131, "cost": 1.6072, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:2", "index": 3, "llm_white": false, "score": 0.0, "reason": "mate", "plies": 19, "play_plies": 5, "cost": 0.1085, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:1", "index": 0, "llm_white": true, "score": 0.5, "reason": "ply_limit", "plies": 236, "play_plies": 200, "cost": 1.9611, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:4", "index": 3, "llm_white": false, "score": 0.0, "reason": "mate", "plies": 23, "play_plies": 7, "cost": 0.1235, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:2", "index": 2, "llm_white": true, "score": 0.5, "reason": "ply_limit", "plies": 232, "play_plies": 200, "cost": 1.847, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:3", "index": 4, "llm_white": true, "score": 0.0, "reason": "mate", "plies": 40, "play_plies": 8, "cost": 0.22, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:2", "index": 0, "llm_white": true, "score": 0.0, "reason": "mate", "plies": 217, "play_plies": 188, "cost": 2.0189, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:3", "index": 3, "llm_white": false, "score": 0.0, "reason": "mate", "plies": 53, "play_plies": 33, "cost": 0.4679, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:3", "index": 5, "llm_white": false, "score": 0.0, "reason": "mate", "plies": 37, "play_plies": 21, "cost": 0.2899, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:4", "index": 4, "llm_white": true, "score": 0.0, "reason": "mate", "plies": 58, "play_plies": 26, "cost": 0.4235, "faults": 0}
+{"player": "sonnet:medium", "opponent": "ab:4", "index": 5, "llm_white": false, "score": 0.0, "reason": "mate", "plies": 19, "play_plies": 5, "cost": 0.1164, "faults": 0}
+ab:2 #4 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+ab:4 #2 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+ab:1 #5 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+ab:1 #4 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+ab:1 #3 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+ab:2 #5 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+sonnet:medium: Elo 392 +- 145 over 18 games  ab:3 0.0/6  ab:4 0.0/5  ab:2 0.5/4  ab:1 2.5/3  $20.64

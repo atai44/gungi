@@ -1,0 +1,167 @@
+{
+ "label": "sonnet:medium vs ab:2 #3",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9310,
+ "white": "ab:2",
+ "black": "sonnet:medium",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 19,
+ "play_plies": 5,
+ "final_fen": "4plm2/4gj(sL)2/5jn2/9/9/9/3N3C1/2P4N1/5TM1G b 2J2SN2R2Y2F3P2AKs2n2r2y2f3pc2akt advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*g1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*g9",
+   "plan": "Place the Marshal on a safe back-rank square, then build a protective cluster of pieces around it.",
+   "fault": false,
+   "cost": 0.0049736,
+   "seconds": 4.517760276794434,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*d3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*e8",
+   "plan": "Develop the General on the second rank for strong rook-like control while keeping the Marshal protected.",
+   "fault": false,
+   "cost": 0.0109187,
+   "seconds": 4.8838653564453125,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*c2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*f9",
+   "plan": "Build a defensive structure around the Marshal, starting with a Lieutenant General next to it on d1.",
+   "fault": false,
+   "cost": 0.010732700000000001,
+   "seconds": 5.236096382141113,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*a1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*f8",
+   "plan": "Build a sturdy defensive structure around the Marshal with a flexible Major General, then keep developing the other pieces.",
+   "fault": false,
+   "cost": 0.0106007,
+   "seconds": 5.667088508605957,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "T*f1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*g8",
+   "plan": "Keep building a compact defence around my Marshal, starting with a Samurai in front of it.",
+   "fault": false,
+   "cost": 0.0101247,
+   "seconds": 5.601686239242554,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*i1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*f7",
+   "plan": "Add a Lancer in front of my Major General to build a forward guard around my Marshal.",
+   "fault": false,
+   "cost": 0.011894700000000001,
+   "seconds": 6.3621156215667725,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*h2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "End the draft now and keep the remaining pieces in hand, so I can drop them where the position needs them.",
+   "fault": false,
+   "cost": 0.0118147,
+   "seconds": 6.96811056137085,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "C*h3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "N*g7",
+   "plan": "Develop a Lancer to c3 to build a solid front near my Marshal while the enemy is still far away.",
+   "fault": false,
+   "cost": 0.0129887,
+   "seconds": 6.941715717315674,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a1g7=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*e9",
+   "plan": "Drop a Soldier on e1 as a harmless developing move and keep recapture options open against the enemy Lieutenant on c3.",
+   "fault": false,
+   "cost": 0.024436700000000002,
+   "seconds": 17.454652786254883,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g7g8=",
+   "phase": "play"
+  }
+ ],
+ "seconds": 63.7,
+ "faults": 0,
+ "cost": 0.1085
+}

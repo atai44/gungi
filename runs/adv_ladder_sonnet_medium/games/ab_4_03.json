@@ -1,0 +1,199 @@
+{
+ "label": "sonnet:medium vs ab:4 #3",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9324,
+ "white": "ab:4",
+ "black": "sonnet:medium",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 23,
+ "play_plies": 7,
+ "final_fen": "5m3/3f1(lG)g2/3anjs2/9/9/9/4L1J2/4R3R/SP2M3Y b JS3NY2F3PC2AKTjs2n2r2yf4pcakt advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e8",
+   "plan": "Place the Marshal on e2, just in front of the back rank, to build a protected setup around it.",
+   "fault": false,
+   "cost": 0.0047036000000000005,
+   "seconds": 4.481296539306641,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "Y*i1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*f7",
+   "plan": "Build a compact defence around the Marshal with a Major General on d3.",
+   "fault": false,
+   "cost": 0.0107107,
+   "seconds": 5.677427291870117,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*i2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*g8",
+   "plan": "Place the General next to the Marshal to protect it and build a strong defensive structure.",
+   "fault": false,
+   "cost": 0.0114827,
+   "seconds": 6.22676944732666,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*e2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*e7",
+   "plan": "Add a Lancer in front of the Marshal to build a solid center during the draft.",
+   "fault": false,
+   "cost": 0.0112667,
+   "seconds": 5.944143533706665,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*a1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*f8",
+   "plan": "Place the Lieutenant General at d2 to guard the Marshal diagonally and build a solid centre.",
+   "fault": false,
+   "cost": 0.0113707,
+   "seconds": 6.334388256072998,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*b1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*d8",
+   "plan": "Add a Fortress next to the Marshal to strengthen the defensive structure before play begins.",
+   "fault": false,
+   "cost": 0.011828700000000001,
+   "seconds": 6.143190860748291,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*e3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*g7",
+   "plan": "Build a solid front line by adding a Samurai at c3 beside the Major General and Lancer.",
+   "fault": false,
+   "cost": 0.0109187,
+   "seconds": 6.162134885787964,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*g3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "End the draft with a solid setup around my Marshal and keep the remaining pieces in hand for flexible drops.",
+   "fault": false,
+   "cost": 0.0124927,
+   "seconds": 7.437462329864502,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*d1",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "A*d7",
+   "plan": "Develop an Archer to f3 to build the front line and cover the center squares ahead.",
+   "fault": false,
+   "cost": 0.0129967,
+   "seconds": 8.027766942977905,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d1d7=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8e9",
+   "plan": "Step the Marshal out of the General's diagonal to e1, then regroup and look to attack the f3 tower.",
+   "fault": false,
+   "cost": 0.0165827,
+   "seconds": 10.789846181869507,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d7d8=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e9f9",
+   "plan": "Forced move: the Marshal steps out of attack to d1, the only legal move.",
+   "fault": false,
+   "cost": 0.0091487,
+   "seconds": 5.886389255523682,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d8f8=",
+   "phase": "play"
+  }
+ ],
+ "seconds": 96.7,
+ "faults": 0,
+ "cost": 0.1235
+}

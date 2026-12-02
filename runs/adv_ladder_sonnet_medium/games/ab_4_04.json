@@ -1,0 +1,476 @@
+{
+ "label": "sonnet:medium vs ab:4 #4",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9425,
+ "white": "sonnet:medium",
+ "black": "ab:4",
+ "winner": "black",
+ "reason": "mate",
+ "plies": 58,
+ "play_plies": 26,
+ "final_fen": "1tl1m2sc/yn1j2pp1/pn1f3j1/9/4P4/5P3/1NRNN1F2/k2(JgM)(afr)SJY1/3A1SP2 w YFPCAKTsnp advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "plan": "Place the Marshal on e1, behind the lines, to start building a protected structure around it.",
+   "fault": false,
+   "cost": 0.0045167,
+   "seconds": 4.163679361343384,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*e2",
+   "plan": "Place the General in front of the Marshal to guard the center file and build a solid defense.",
+   "fault": false,
+   "cost": 0.0051603,
+   "seconds": 6.060298442840576,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "T*b9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*d2",
+   "plan": "Build a solid defensive core around the Marshal with a Major General at d2.",
+   "fault": false,
+   "cost": 0.010660699999999999,
+   "seconds": 5.728264570236206,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*d8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*f2",
+   "plan": "Build a solid defensive formation around the Marshal by adding a Samurai beside the General.",
+   "fault": false,
+   "cost": 0.0111347,
+   "seconds": 5.6678173542022705,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*i8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*c2",
+   "plan": "Develop a Lieutenant General near the Marshal for diagonal coverage and defense.",
+   "fault": false,
+   "cost": 0.0099507,
+   "seconds": 3.8346669673919678,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*h7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*e3",
+   "plan": "Place a Soldier on e3 to shield the central General and start building a solid front line.",
+   "fault": false,
+   "cost": 0.0112727,
+   "seconds": 5.088881254196167,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*a7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*d3",
+   "plan": "Add a Lancer at d3 to strengthen the center and support the advance.",
+   "fault": false,
+   "cost": 0.011162700000000001,
+   "seconds": 4.4426960945129395,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "Y*a8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*c3",
+   "plan": "Add a Rider to the front line for forward and backward reach while keeping the Marshal protected.",
+   "fault": false,
+   "cost": 0.0123447,
+   "seconds": 5.913875341415405,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*b7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*f3",
+   "plan": "Add a soldier at f3 to widen the front line and keep placing, since the enemy may continue the draft if I say done.",
+   "fault": false,
+   "cost": 0.012876700000000001,
+   "seconds": 6.011215686798096,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*c9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "A*d1",
+   "plan": "Place an Archer behind the centre to strengthen the formation and give it forward-jumping reach.",
+   "fault": false,
+   "cost": 0.0118467,
+   "seconds": 5.4974045753479,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "C*i9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*g2",
+   "plan": "Add a Major General on the right flank to balance the formation and protect the Marshal's side.",
+   "fault": false,
+   "cost": 0.0120087,
+   "seconds": 5.4613072872161865,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*b8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*f1",
+   "plan": "Strengthen the defense around my Marshal with a Samurai placed on the back rank.",
+   "fault": false,
+   "cost": 0.012390700000000001,
+   "seconds": 5.94368052482605,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*h9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*g3",
+   "plan": "Strengthen the right flank with a Fortress, which also guards the Marshal's side.",
+   "fault": false,
+   "cost": 0.012234700000000001,
+   "seconds": 5.679939270019531,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*d7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*b3",
+   "plan": "Keep building the front line by adding a Lancer next to the Rider; I'll hold the remaining pieces in hand for later drops.",
+   "fault": false,
+   "cost": 0.0112347,
+   "seconds": 5.732442855834961,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*h8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "done",
+   "plan": "End the draft now and keep the remaining pieces in hand to drop later wherever they are needed.",
+   "fault": false,
+   "cost": 0.0119787,
+   "seconds": 8.709283113479614,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "Y*g7",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*g8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "f3f4",
+   "plan": "Advance the f3 soldier one step to start gaining central space while keeping the structure solid.",
+   "fault": false,
+   "cost": 0.0118767,
+   "seconds": 4.952539920806885,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i8i1",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "P*g1",
+   "plan": "Block the enemy General's rank-1 slide with a Soldier on g1, which is protected by the Major General on g2.",
+   "fault": false,
+   "cost": 0.0187847,
+   "seconds": 12.084266662597656,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i1g1=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "Y*h2",
+   "plan": "Develop a Spy to h2 to watch g1 and the kingside while building toward tier-2 attackers.",
+   "fault": false,
+   "cost": 0.0201287,
+   "seconds": 12.882106304168701,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "A*e5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e3e4",
+   "plan": "Advance the e3 pawn to e4 to threaten the enemy Archer on e5, with d3 still covered for a recapture.",
+   "fault": false,
+   "cost": 0.0208287,
+   "seconds": 12.503657102584839,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "A*e5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "R*e4",
+   "plan": "Drop the Rider on e4 to build a tier-2 tower that threatens to capture the enemy archer tower on e5.",
+   "fault": false,
+   "cost": 0.0232947,
+   "seconds": 13.529253482818604,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g1f1=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e1d2=",
+   "plan": "Move the Marshal out of attack by stacking onto my own piece on d2, the only legal move.",
+   "fault": false,
+   "cost": 0.0093167,
+   "seconds": 6.0582945346832275,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e5e2x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4e5x",
+   "plan": "Capture the e5 archer with the Rider to remove the threat to my d3 Lancer and win material.",
+   "fault": false,
+   "cost": 0.022874699999999998,
+   "seconds": 14.722482919692993,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g7e5x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4e5x",
+   "plan": "Capture the enemy spy on e5 with the e4 soldier to win material and remove its diagonal threats.",
+   "fault": false,
+   "cost": 0.021262700000000002,
+   "seconds": 13.651335000991821,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "R*e1",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c2d1=",
+   "plan": "Protect the d1 Archer by stacking the Lieutenant on it, and threaten the enemy Archer on e2 diagonally.",
+   "fault": false,
+   "cost": 0.026842699999999997,
+   "seconds": 18.417218685150146,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "K*a2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d1e1x",
+   "plan": "Capture the enemy Rider on e1 with the Lieutenant, so any General recapture is answered by my Marshal.",
+   "fault": false,
+   "cost": 0.0218207,
+   "seconds": 14.9321928024292,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "F*e2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d2e2=",
+   "plan": "Stack the Marshal onto e2 to neutralize the attacking Fortress and sit on a tower of height 3 that the enemy cannot capture.",
+   "fault": false,
+   "cost": 0.0185387,
+   "seconds": 12.183471918106079,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f1e1x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "N*e3",
+   "plan": "Add a Lancer next to my Marshal while the enemy General on e1 stays contained by recaptures on d1 and f1.",
+   "fault": false,
+   "cost": 0.0227847,
+   "seconds": 13.881052255630493,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e1d2=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e2d2=",
+   "plan": "Stack the Marshal onto the enemy General on d2 to pin it and stop its threats, while the Marshal stays uncapturable at tier 3.",
+   "fault": false,
+   "cost": 0.0243267,
+   "seconds": 15.342510223388672,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "R*e2",
+   "phase": "play"
+  }
+ ],
+ "seconds": 349.7,
+ "faults": 0,
+ "cost": 0.4235
+}

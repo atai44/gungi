@@ -1,1 +1,13 @@
 {"player": "haiku:medium", "opponent": "ab:4", "index": 1, "llm_white": false, "score": 0.0, "reason": "mate", "plies": 31, "play_plies": 17, "cost": 0.0254, "faults": 0}
+{"player": "haiku:medium", "opponent": "ab:3", "index": 1, "llm_white": false, "score": 0.5, "reason": "repetition", "plies": 96, "play_plies": 72, "cost": 0.0902, "faults": 0}
+{"player": "haiku:medium", "opponent": "ab:3", "index": 0, "llm_white": true, "score": 0.0, "reason": "mate", "plies": 112, "play_plies": 82, "cost": 0.1244, "faults": 0}
+{"player": "haiku:medium", "opponent": "ab:4", "index": 0, "llm_white": true, "score": 0.0, "reason": "mate", "plies": 122, "play_plies": 84, "cost": 0.1236, "faults": 0}
+ab:2 #1 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+ab:2 #0 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+ab:3 #2 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+ab:4 #2 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+ab:2 #2 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+ab:1 #2 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+ab:1 #1 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+ab:1 #0 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5:10pm (UTC)
+haiku:medium: Elo 817 +- 204 over 4 games  ab:4 0.0/2  ab:3 0.5/2  $1.37

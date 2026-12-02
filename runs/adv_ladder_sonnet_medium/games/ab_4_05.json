@@ -1,0 +1,167 @@
+{
+ "label": "sonnet:medium vs ab:4 #5",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9526,
+ "white": "ab:4",
+ "black": "sonnet:medium",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 19,
+ "play_plies": 5,
+ "final_fen": "4m4/4(ljG)g3/3psn3/9/9/9/1C1S5/1R3N3/1T3MF2 b L2JS2NR2YF4P2AKjs2n2r2y2f3pc2akt advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*f1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "plan": "Place the Marshal on the back rank in the center so the rest of the army can be built around it.",
+   "fault": false,
+   "cost": 0.0047396,
+   "seconds": 5.149434804916382,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*b2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*f8",
+   "plan": "Develop a strong defender, the General, near my Marshal during the draft.",
+   "fault": false,
+   "cost": 0.0109467,
+   "seconds": 5.851193904876709,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*f2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*e8",
+   "plan": "Develop a Lieutenant General in front of the Marshal to guard it diagonally and keep the draft going.",
+   "fault": false,
+   "cost": 0.0124707,
+   "seconds": 6.224217653274536,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "C*b3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*d8",
+   "plan": "Place a Major General beside the General and Lieutenant to build a solid defensive structure around the Marshal.",
+   "fault": false,
+   "cost": 0.0109187,
+   "seconds": 5.169258117675781,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*g1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*e7",
+   "plan": "Keep developing during the draft with a Samurai in front of the Marshal, so the centre is covered.",
+   "fault": false,
+   "cost": 0.0113667,
+   "seconds": 7.3383753299713135,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*d3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*f7",
+   "plan": "Keep building a solid front line with a Lancer next to my advanced Samurai, so more pieces can be dropped later.",
+   "fault": false,
+   "cost": 0.011410700000000001,
+   "seconds": 6.1652491092681885,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "T*b1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "End the draft now, since my Marshal, General, Lieutenant and front pieces are placed and the rest of my hand stays flexible for drops.",
+   "fault": false,
+   "cost": 0.011348700000000001,
+   "seconds": 6.970888376235962,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*d3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*d7",
+   "plan": "Strengthen the front line by dropping a Soldier next to my advanced pieces while keeping the Marshal safe.",
+   "fault": false,
+   "cost": 0.0126427,
+   "seconds": 6.232983112335205,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d3d7=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8e8=",
+   "plan": "Stack the Major General on the Lieutenant General at e2 to reach tier 2, threaten the f3 General and cover e3.",
+   "fault": false,
+   "cost": 0.0305607,
+   "seconds": 23.343291521072388,
+   "retries": 0,
+   "served": "claude-sonnet-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d7e8=",
+   "phase": "play"
+  }
+ ],
+ "seconds": 87.4,
+ "faults": 0,
+ "cost": 0.1164
+}
