@@ -1,0 +1,247 @@
+{
+ "label": "gen 2 vs ab:4 #1",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 52115,
+ "white": "ab:4",
+ "black": "opus:medium",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 29,
+ "play_plies": 9,
+ "final_fen": "5(fp)m2/2ljp1(gL)2/2psnj3/9/9/9/9/CF2Y1JKT/4GAM2 b J2S3N2RYF4PAs2n2r2yfpc2akt advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*g1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "plan": "Place the Marshal on e1 per the playbook, then build a tower beside it to climb onto.",
+   "fault": false,
+   "cost": 0.019563200000000003,
+   "seconds": 5.812583923339844,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*g2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*f9",
+   "plan": "Start the Fortress+Soldier tower at d1 so my Marshal can climb onto it and reach tier 3 early.",
+   "fault": false,
+   "cost": 0.0222952,
+   "seconds": 5.109515905380249,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*e1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*e8",
+   "plan": "Block the enemy General's open e-file toward my Marshal with a Soldier defended by the Marshal.",
+   "fault": false,
+   "cost": 0.030083199999999997,
+   "seconds": 11.099289417266846,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "A*f1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*f9",
+   "plan": "Build the F+P tower on d1 so my Marshal can climb to tier 3 early.",
+   "fault": false,
+   "cost": 0.0239952,
+   "seconds": 5.670510530471802,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "T*i2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*g8",
+   "plan": "Place General on the enemy Marshal's c-file, aiming to stack-walk onto the lone Major General at c8.",
+   "fault": false,
+   "cost": 0.0299752,
+   "seconds": 9.575406074523926,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "K*h2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*c8",
+   "plan": "Place Lieutenant General on g2 with an open diagonal to the enemy Tactician at a8, building pressure while keeping hand pieces.",
+   "fault": false,
+   "cost": 0.0313112,
+   "seconds": 11.652111053466797,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*b2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*e7",
+   "plan": "Block the enemy General's e-file with a Lancer on e3, defended by the e2 Soldier, while keeping the c-file open for my General.",
+   "fault": false,
+   "cost": 0.028595199999999998,
+   "seconds": 10.09536862373352,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "Y*e2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*f7",
+   "plan": "Block the open i8\u2013c2 diagonal against an enemy Lieutenant General drop with a well-defended Major General that also guards e3.",
+   "fault": false,
+   "cost": 0.0410472,
+   "seconds": 16.708586931228638,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "C*a2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*d7",
+   "plan": "Add a Samurai on f3, defended by the Lieutenant General, to strengthen rank 3 while keeping a large hand.",
+   "fault": false,
+   "cost": 0.0423712,
+   "seconds": 16.32083797454834,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*c3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "End the draft with a solid defended setup and a large hand of drops for flexible play.",
+   "fault": false,
+   "cost": 0.0359792,
+   "seconds": 14.273539304733276,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "c3a5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*c7",
+   "plan": "Block the Lieutenant General's check with a defended Soldier on g3, so any capture costs them their Lieutenant General.",
+   "fault": false,
+   "cost": 0.0431392,
+   "seconds": 19.46800661087036,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a5c7=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "J*d8",
+   "plan": "Block the diagonal check on f2 with a Major General that defends f3, g2 and itself against the tier-2 Lieutenant.",
+   "fault": false,
+   "cost": 0.0487312,
+   "seconds": 19.86520552635193,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c7d8=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e9f8",
+   "plan": "Escape the check from the tier-2 Lieutenant General at f2 by stepping to d2, the only legal move.",
+   "fault": false,
+   "cost": 0.0195672,
+   "seconds": 4.833756685256958,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d8e8=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f8g9",
+   "plan": "Escape check to c1, then climb onto d1 to tier 3, threatening to capture the intruding Lieutenant General tower on e2.",
+   "fault": false,
+   "cost": 0.0358792,
+   "seconds": 14.195962905883789,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e8g8=",
+   "phase": "play"
+  }
+ ],
+ "seconds": 175.9,
+ "faults": 0,
+ "cost": 0.4525
+}

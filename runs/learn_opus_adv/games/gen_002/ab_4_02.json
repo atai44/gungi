@@ -1,0 +1,245 @@
+{
+ "label": "gen 2 vs ab:4 #2",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 52216,
+ "white": "opus:medium",
+ "black": "ab:4",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 31,
+ "play_plies": 1,
+ "final_fen": "rnsksma2/1pff1(aG)1l1/cpgtn3n/9/9/9/2PSP1N2/2SJ5/3(FP)M4 b LJ2N2R2YFPC2AKT2jr2y2p advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "plan": "Place the Marshal on e1, then build a climbing tower beside it per the playbook.",
+   "fault": false,
+   "cost": 0.010254800000000001,
+   "seconds": 6.526949882507324,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*f9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*d1",
+   "plan": "Begin building the F+P climbing tower on d1 next to my Marshal for early tier-3 safety.",
+   "fault": false,
+   "cost": 0.010474,
+   "seconds": 5.72998833656311,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "K*d9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*d1",
+   "plan": "Build the F+P tower on d1 so my Marshal can climb to tier 3 early.",
+   "fault": false,
+   "cost": 0.0201432,
+   "seconds": 4.867638826370239,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*c7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*f2",
+   "plan": "Put my General on the enemy Marshal's open f-file, forcing a block and preparing a stack-walk attack toward f9.",
+   "fault": false,
+   "cost": 0.0281272,
+   "seconds": 8.118957281112671,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*h8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*e3",
+   "plan": "Place a soldier on e3, defended diagonally by the f2 General, off the enemy G and L lines.",
+   "fault": false,
+   "cost": 0.0367672,
+   "seconds": 13.224891185760498,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "T*d7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*d2",
+   "plan": "Place a Major General on d2 to defend e3 and the Marshal area, keeping the f-file open for my General.",
+   "fault": false,
+   "cost": 0.0375992,
+   "seconds": 14.259765625,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*d8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*g3",
+   "plan": "Add a defended Lancer on g3 to strengthen the right side while keeping the f-file open for my General.",
+   "fault": false,
+   "cost": 0.0375712,
+   "seconds": 13.607357025146484,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*b9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*d3",
+   "plan": "Add a defended Samurai on d3 for structure, keeping the f-file open for G f2xf9 on the Marshal.",
+   "fault": false,
+   "cost": 0.0350392,
+   "seconds": 12.774769067764282,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*i7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*c3",
+   "plan": "Block the open c-file and h8 diagonal with a Soldier defended by J d2, keeping a big hand.",
+   "fault": false,
+   "cost": 0.033599199999999996,
+   "seconds": 11.358542919158936,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*c8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*c2",
+   "plan": "Keep the f-file open for G f2xf9 while adding a second defender to c3 against the enemy g and l.",
+   "fault": false,
+   "cost": 0.044555199999999996,
+   "seconds": 16.501095294952393,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*c9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "done",
+   "plan": "End the draft with a solid defended setup and a large hand for drops, towers and Tactician betrayals.",
+   "fault": false,
+   "cost": 0.0321432,
+   "seconds": 11.020999908447266,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "C*a7",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*e9",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*b8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*a9",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*f8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*g9",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*b7",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*e7",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "f2f8=",
+   "plan": "Stack the General onto the f8 archer, giving an unanswerable check to the f9 Marshal for immediate mate.",
+   "fault": false,
+   "cost": 0.0471112,
+   "seconds": 17.279444217681885,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  }
+ ],
+ "seconds": 135.3,
+ "faults": 0,
+ "cost": 0.3734
+}
