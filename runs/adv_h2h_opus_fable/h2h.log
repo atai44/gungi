@@ -10,3 +10,9 @@ game 8 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeEr
 game 7 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your Fable limit · resets 10pm (UTC). Switch to another model to continue.
 opus:medium vs fable:medium: +2 -3 =0  score 2.0/5  Elo diff -58 +- 175  cost $80.86
 /usr/local/bin/python: Error while finding module specification for 'gungi_lab.llm.selfplay' (ModuleNotFoundError: No module named 'gungi_lab')
+{"game": 8, "a": "opus:medium", "b": "fable:medium", "a_white": true, "score_a": 1.0, "reason": "mate", "plies": 190, "play_plies": 145, "cost": 11.5022, "faults": 0}
+{"game": 2, "a": "opus:medium", "b": "fable:medium", "a_white": true, "score_a": 1.0, "reason": "mate", "plies": 179, "play_plies": 137, "cost": 12.2051, "faults": 0}
+{"game": 6, "a": "opus:medium", "b": "fable:medium", "a_white": true, "score_a": 0.5, "reason": "ply_limit", "plies": 240, "play_plies": 200, "cost": 15.4298, "faults": 0}
+{"game": 7, "a": "opus:medium", "b": "fable:medium", "a_white": false, "score_a": 0.5, "reason": "ply_limit", "plies": 234, "play_plies": 200, "cost": 15.9774, "faults": 0}
+{"game": 9, "a": "opus:medium", "b": "fable:medium", "a_white": false, "score_a": 0.5, "reason": "ply_limit", "plies": 244, "play_plies": 200, "cost": 16.4499, "faults": 0}
+opus:medium vs fable:medium: +4 -3 =3  score 5.5/10  Elo diff +32 +- 97  cost $101.68
