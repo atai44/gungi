@@ -24,3 +24,6 @@ gen 2 vs ab:2 #3: 1.0 (mate, 14 play moves, $0.68)
 gen 2 vs ab:4 #0: 0.0 (mate, 18 play moves, $0.79)
 gen 2 vs ab:2 #0: 1.0 (mate, 25 play moves, $0.95)
 gen 2 vs ab:3 #1: 0.0 (mate, 31 play moves, $1.03)
+gen 2 vs ab:3 #3: 0.5 (ply_limit, 200 play moves, $5.93)
+gen 2 ab:4 #3 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5pm (UTC)
+stopped: rerun the same command to resume
