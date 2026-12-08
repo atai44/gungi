@@ -27,3 +27,8 @@ gen 2 vs ab:3 #1: 0.0 (mate, 31 play moves, $1.03)
 gen 2 vs ab:3 #3: 0.5 (ply_limit, 200 play moves, $5.93)
 gen 2 ab:4 #3 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 5pm (UTC)
 stopped: rerun the same command to resume
+gen 2 vs ab:4 #3: 0.5 (ply_limit, 200 play moves, $7.30)
+generation 2: Elo 1009 +- 117  vs ab:2: 4.0/4; vs ab:3: 2.5/4; vs ab:4: 1.5/4  quick losses 2  total $57.73
+playbook generation 3: 910 words (reflection $0.46, 36837 tokens in)
+gen 3 vs ab:3 #0: 1.0 (capture, 1 play moves, $0.32)
+gen 3 vs ab:2 #2: 1.0 (mate, 1 play moves, $0.39)
