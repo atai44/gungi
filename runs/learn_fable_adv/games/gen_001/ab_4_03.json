@@ -1,0 +1,1794 @@
+{
+ "label": "gen 1 vs ab:4 #3",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 51317,
+ "white": "ab:4",
+ "black": "fable:medium",
+ "winner": null,
+ "reason": "ply_limit",
+ "plies": 222,
+ "play_plies": 200,
+ "final_fen": "3(pjm)2N(PG)1/3(tf)2R2/N5L2/2S1SJ3/9/M1(yY)3P2/2KC5/3F4P/9 w - advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "plan": "Start the playbook draft by placing the Marshal on e1, ready to build 2-towers around it.",
+   "fault": false,
+   "cost": 0.09217600000000001,
+   "seconds": 3.1402928829193115,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*i1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*e8",
+   "plan": "Start the playbook draft by placing a Soldier on e2 as the base of the Marshal's future tower.",
+   "fault": false,
+   "cost": 0.0377034,
+   "seconds": 3.0246222019195557,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*f3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*e8",
+   "plan": "Continue the playbook draft by stacking the second Soldier on e2 to build an armoured 2-tower in front of the Marshal.",
+   "fault": false,
+   "cost": 0.039095399999999995,
+   "seconds": 2.7816386222839355,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*h1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*f8",
+   "plan": "Continue the playbook draft by placing the Lancer on d2 as the base of the General's tower.",
+   "fault": false,
+   "cost": 0.0404714,
+   "seconds": 3.0716826915740967,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "C*d3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*f8",
+   "plan": "Continue the fixed draft by stacking the General on d2 to form an armoured 2-tower beside the Marshal.",
+   "fault": false,
+   "cost": 0.0386554,
+   "seconds": 2.6471996307373047,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "K*c1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*d8",
+   "plan": "Continue the playbook draft by placing a Lancer on f2 as the base of the L tower.",
+   "fault": false,
+   "cost": 0.0391914,
+   "seconds": 2.479447603225708,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*f2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*d8",
+   "plan": "Continue the playbook draft by stacking the Lieutenant General on f2 to make an armoured 2-tower.",
+   "fault": false,
+   "cost": 0.0384554,
+   "seconds": 2.4585487842559814,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*g3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*f9",
+   "plan": "Continue the fixed draft by placing a Soldier on d1, which the Major General will top to make a 2-tower.",
+   "fault": false,
+   "cost": 0.0387754,
+   "seconds": 2.3610622882843018,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*c3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*f9",
+   "plan": "Continue the playbook draft by stacking the Major General on d1 to make it a 2-tower.",
+   "fault": false,
+   "cost": 0.0387514,
+   "seconds": 2.1146585941314697,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*a3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*d9",
+   "plan": "Place the Soldier on f1 to complete the playbook setup, giving the Marshal its step square before ending the draft.",
+   "fault": false,
+   "cost": 0.0409914,
+   "seconds": 3.029752254486084,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*g1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "Draft is complete per playbook; end it and keep the remaining pieces in hand for safe drops later.",
+   "fault": false,
+   "cost": 0.0400794,
+   "seconds": 2.612011432647705,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "f2c2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e9d9=",
+   "plan": "Start the Marshal climb by stacking onto f1 for tier 2, heading to tier 3 on e2 next move.",
+   "fault": false,
+   "cost": 0.047999400000000005,
+   "seconds": 3.512507915496826,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f3g4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9e8=",
+   "plan": "Put the Marshal on the e2 tower at tier 3 where nothing can capture it, then re-top f1 next move.",
+   "fault": false,
+   "cost": 0.0555354,
+   "seconds": 5.823843955993652,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "N*e3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "J*d9",
+   "plan": "Re-top the f1 step so no height-1 piece remains at home for the enemy General or Lieutenant to stack on.",
+   "fault": false,
+   "cost": 0.0539674,
+   "seconds": 5.826919317245483,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "S*e4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f8f6",
+   "plan": "Advance the General to a safe d4 outpost to extend the drop zone, then re-top the Lancer on d2 next move.",
+   "fault": false,
+   "cost": 0.0868314,
+   "seconds": 15.856548309326172,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "A*e4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f6f8=",
+   "plan": "Pull the General out of the Archer's fire and back onto the Lancer, restoring the d2 two-tower before looking for a safer dive.",
+   "fault": false,
+   "cost": 0.0873514,
+   "seconds": 14.912801742553711,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "N*e4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8d9=",
+   "plan": "Step the Marshal off the e-file onto the f1 tower at tier 3, keeping G and L free to capture the Lancer if it dives.",
+   "fault": false,
+   "cost": 0.0764234,
+   "seconds": 12.536134243011475,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "Y*c4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "A*e8",
+   "plan": "Drop Archer on e2 to make a tier-3 shooter that threatens to capture the enemy 3-tower on e6.",
+   "fault": false,
+   "cost": 0.0971274,
+   "seconds": 17.359861850738525,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4e8x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f9e8x",
+   "plan": "Capture the intruding Lancer for free with the Major General, keeping G, L and the Marshal tower intact, then re-top d1 and e2 with drops.",
+   "fault": false,
+   "cost": 0.06939139999999999,
+   "seconds": 9.885226249694824,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4e6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "R*e8",
+   "plan": "Top up e2 into a 2-tower so the archer cannot capture it, while the Rider threatens the archer on e4.",
+   "fault": false,
+   "cost": 0.0686234,
+   "seconds": 9.507548093795776,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "Y*c6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8e6x",
+   "plan": "Capture the intruding archer for free; if the spy enters e2, the General on d2 takes it.",
+   "fault": false,
+   "cost": 0.07701540000000001,
+   "seconds": 11.022849082946777,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c4e6x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "Y*e8",
+   "plan": "Top up e2 with a Spy so the tier-1 enemy spies cannot take it, while threatening the spy on g4.",
+   "fault": false,
+   "cost": 0.09994340000000002,
+   "seconds": 16.99672222137451,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "A*e6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f8e8=",
+   "plan": "Stack General on e2 to make an immune 3-tower, saving G, Y and J from the archer; recapture the archer if it takes f2.",
+   "fault": false,
+   "cost": 0.15315140000000002,
+   "seconds": 34.58091926574707,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e6d8x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8d8x",
+   "plan": "Capture the intruding archer with the General, keeping the Marshal on tier 3 and opening the f-file for a later dive.",
+   "fault": false,
+   "cost": 0.0742394,
+   "seconds": 11.970552682876587,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "R*d6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8d6=",
+   "plan": "Stack the General on the attacking rider to pin it, stay immune to the cannon, and threaten both spies and the cannon.",
+   "fault": false,
+   "cost": 0.07979939999999999,
+   "seconds": 12.5596022605896,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "F*e6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d6e6=",
+   "plan": "Stack the General on e4 to pin the Fortress, reach an uncapturable tier 3, and threaten the Rider and the e-file.",
+   "fault": false,
+   "cost": 0.1427594,
+   "seconds": 30.451095581054688,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c6d5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e6e4=",
+   "plan": "Dive the General onto e6 as an armoured tier-2 tower, threatening e7= with check and a smother on e8.",
+   "fault": false,
+   "cost": 0.24371939999999997,
+   "seconds": 62.92467021942139,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e6e8x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e4e3=",
+   "plan": "Stack General on e7 for an uncapturable check, pinning the lancer and extending my drop zone to rank 7 for the smother.",
+   "fault": false,
+   "cost": 0.17727139999999997,
+   "seconds": 41.718008041381836,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e1f1",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "A*d4",
+   "plan": "Archer on f6 covers e8 and hits the General on g8; next G stacks on c9 with check, leaving the Marshal no flight square.",
+   "fault": false,
+   "cost": 0.4535354000000001,
+   "seconds": 126.52480292320251,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c3d4x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e3g1=",
+   "plan": "Stack G on c9 with check from an uncapturable tier-2 tower, forcing the Marshal to e8 and opening rank 9 for drops.",
+   "fault": false,
+   "cost": 0.8751354,
+   "seconds": 257.75788617134094,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f1e2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "F*e1",
+   "plan": "Drop Fortress on e9, guarded by the General, to cover d9/f9 so that c9e7= next move is mate.",
+   "fault": false,
+   "cost": 0.1463274,
+   "seconds": 32.80757284164429,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "F*g3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g1g3=",
+   "plan": "Stack G on c7 to pin their only tier-2 piece, become uncapturable at tier 3, and tighten the net around the Marshal on e8.",
+   "fault": false,
+   "cost": 0.2681434,
+   "seconds": 69.81408166885376,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e8f8x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g3e3=",
+   "plan": "Stack the General on e7 at tier 2 to check the Marshal; every flight is covered and nothing can capture it, so mate.",
+   "fault": false,
+   "cost": 0.1066714,
+   "seconds": 19.934001922607422,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g3e3x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "K*d1",
+   "plan": "Drop Musketeer on f9 with check, forking Marshal and General, guarded by the Fortress, to win the General.",
+   "fault": false,
+   "cost": 0.1921674,
+   "seconds": 46.18851041793823,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e2d1=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f9f8x",
+   "plan": "Capture the intruding Fortress on d2 for free with the Soldier, keeping the Marshal safe on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.06357539999999999,
+   "seconds": 8.603354692459106,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e3g1=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "S*e7",
+   "plan": "Drop a Samurai on the unattacked e3 square to fork the Rider on f4 and Spy on e4, trading for one of them.",
+   "fault": false,
+   "cost": 0.20415939999999996,
+   "seconds": 53.162030935287476,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g1e1x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e7d6=",
+   "plan": "Stack the Samurai on the f4 Rider to pin it under an armoured tower, threaten the f5 Spy and extend my drop zone.",
+   "fault": false,
+   "cost": 0.11617540000000001,
+   "seconds": 26.018054962158203,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d1c2=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "C*d6",
+   "plan": "Build an untouchable tier-3 Cannon on f4 covering f7-f9, guarding f9 against their Marshal and preparing a guarded check drop there.",
+   "fault": false,
+   "cost": 0.3280794,
+   "seconds": 87.10727167129517,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e1d1x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d6e6x",
+   "plan": "Capture the e4 spy with the Cannon, drawing the f5 spy away from g4 to build a tier-3 Rider tower aimed at g8.",
+   "fault": false,
+   "cost": 0.1529754,
+   "seconds": 35.38263177871704,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d5e6x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d6d4=",
+   "plan": "Stack the Samurai on f6 as an armoured outpost, extending my drop zone to rank 6 for an attack on the Marshal.",
+   "fault": false,
+   "cost": 0.0927674,
+   "seconds": 17.2414870262146,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "S*e5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "N*c5",
+   "plan": "Drop Lancer on g5 to guard g6/h6 against the Marshal's approach and prepare a Rider drop on top for a g-file check.",
+   "fault": false,
+   "cost": 0.2841514,
+   "seconds": 76.1031653881073,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c2a2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "Y*c4",
+   "plan": "Drop Spy on g6 for a guarded check that shields my Lancer and wins the General if it captures.",
+   "fault": false,
+   "cost": 0.12017540000000002,
+   "seconds": 25.087979078292847,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e6c4=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d4d6=",
+   "plan": "Stack the Samurai on the enemy rider to pin it safely at tier 2 near my Marshal, threatening the samurai on e5.",
+   "fault": false,
+   "cost": 0.1339914,
+   "seconds": 32.45453143119812,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d4c5x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d6c5x",
+   "plan": "Win the Major General on g5 for free with the tier-2 Samurai; the Marshal stays safe on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.0881834,
+   "seconds": 15.829970359802246,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "T*e3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "S*c7",
+   "plan": "Drop Samurai on g3 to attack the rider on f4 and cover g4, keeping the Marshal safe on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.10110340000000001,
+   "seconds": 20.991066217422485,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e3c5x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c7d6x",
+   "plan": "Capture the intruding rider with the Samurai, trading up in material while the Marshal stays safe on tier 3.",
+   "fault": false,
+   "cost": 0.0629994,
+   "seconds": 9.616954326629639,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c5d6x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "R*d8",
+   "plan": "Keep the Marshal on tier 3 and drop the Rider on f2 to threaten the Tactician on f4.",
+   "fault": false,
+   "cost": 0.0683434,
+   "seconds": 10.65843152999878,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d6e7",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8e8",
+   "plan": "Sidestep the Rider to e2 so it escapes the Tactician, guards d2, and threatens to capture the Tactician next move.",
+   "fault": false,
+   "cost": 0.07537540000000001,
+   "seconds": 12.240264654159546,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e7f8=^1",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "F*e8",
+   "plan": "Drop Fortress onto e2 to make a tier-2 piece that threatens to capture the d2 tactician tower while the Marshal stays on tier 3.",
+   "fault": false,
+   "cost": 0.0766474,
+   "seconds": 13.532801389694214,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f8f7",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8f8x",
+   "plan": "Capture the intruding soldier on d2 with the Fortress, then threaten the Tactician on d3 or recapture on e2.",
+   "fault": false,
+   "cost": 0.07099939999999999,
+   "seconds": 11.272792100906372,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f7e8x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f8e8x",
+   "plan": "Capture the intruding Tactician with the Fortress so the Marshal stays safe on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.0470074,
+   "seconds": 4.291772842407227,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a3b4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "T*e8",
+   "plan": "Keep the Marshal on its tier-3 tower and armour the Fortress on e2 into a 2-tower against the advancing tier-1 pieces.",
+   "fault": false,
+   "cost": 0.0700714,
+   "seconds": 11.253527164459229,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c1c3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9e8=",
+   "plan": "Keep the Marshal on tier 3 by shuttling between e2 and f1, aiming for a draw by repetition.",
+   "fault": false,
+   "cost": 0.06419939999999999,
+   "seconds": 10.237749338150024,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e5d6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9d8",
+   "plan": "Post the Major General on f2 to guard e3, f3 and g3 against the Samurai while the Marshal stays at tier 3.",
+   "fault": false,
+   "cost": 0.0687514,
+   "seconds": 10.869119644165039,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c2i2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8d9=",
+   "plan": "Consolidate the two loose pieces into one 2-tower beside the tier-3 Marshal so no tier-1 enemy piece can capture or stack on them.",
+   "fault": false,
+   "cost": 0.057975399999999996,
+   "seconds": 8.350095510482788,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "i2i9",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8d9=",
+   "plan": "Shuffle the Marshal between the two towers at tier 3, keeping everything immune to tier-1 attackers and aiming for repetition.",
+   "fault": false,
+   "cost": 0.0596154,
+   "seconds": 8.501191139221191,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d6d5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9e8=",
+   "plan": "Shuffle the Marshal between the two towers, staying at tier 3 and keeping both towers immune, aiming for a draw by repetition.",
+   "fault": false,
+   "cost": 0.0610874,
+   "seconds": 9.323734045028687,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e3d4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8d9=",
+   "plan": "Shuffle the Marshal between my two towers at tier 3, keeping everything immune to tier-1 attackers and holding for a draw.",
+   "fault": false,
+   "cost": 0.0571194,
+   "seconds": 7.805210590362549,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g4f5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9e8=",
+   "plan": "Keep the Marshal on a full tier-3 tower and both towers immune to the tier-1 General, shuffling towards a draw.",
+   "fault": false,
+   "cost": 0.06514339999999999,
+   "seconds": 10.052245140075684,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "P*h9",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8d9=",
+   "plan": "Keep the Marshal on a tier-3 tower, shuffling between e2 and f1 to stay uncapturable and aim for a draw.",
+   "fault": false,
+   "cost": 0.0581754,
+   "seconds": 7.888087034225464,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g3g5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9e8=",
+   "plan": "Keep the Marshal on a tier-3 tower where no enemy piece can capture it, holding for the move-limit draw.",
+   "fault": false,
+   "cost": 0.0544154,
+   "seconds": 7.186919689178467,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "i9h9=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8d9=",
+   "plan": "Stack the Marshal on f1 to make a full 3-tower the tier-2 General cannot capture, keeping the fortress and aiming for a draw.",
+   "fault": false,
+   "cost": 0.0702634,
+   "seconds": 12.170565128326416,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b4b5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8e9",
+   "plan": "Keep the Marshal on its tier-3 tower and block the enemy General's rank-1 line with the Tactician, holding for a draw.",
+   "fault": false,
+   "cost": 0.0980314,
+   "seconds": 19.80974793434143,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h1i2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e9d8",
+   "plan": "Move the Tactician off the General's rank-1 line to f2, keeping the Marshal on tier 3 and holding for a draw.",
+   "fault": false,
+   "cost": 0.0944474,
+   "seconds": 18.962655782699585,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d5d6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8d8=",
+   "plan": "Stack Fortress on the Tactician so both are immune to tier-1 attackers while the Marshal stays on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.0697114,
+   "seconds": 10.936976194381714,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d6d5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9d8=",
+   "plan": "Keep the Marshal on a tier-3 tower and shuffle between f1 and f2 to hold the fortress and aim for a draw.",
+   "fault": false,
+   "cost": 0.0846234,
+   "seconds": 16.2693133354187,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g5g6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8d9=",
+   "plan": "Keep the Marshal at tier 3 by shuffling between f1 and f2, holding both towers and aiming for a draw by repetition.",
+   "fault": false,
+   "cost": 0.08361539999999999,
+   "seconds": 15.45619797706604,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g6f6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9d8=",
+   "plan": "Keep the Marshal on a tier-3 tower and repeat positions for a draw, since I am clearly behind.",
+   "fault": false,
+   "cost": 0.0941274,
+   "seconds": 19.945748567581177,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f6g6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8d9=",
+   "plan": "Repeat the Marshal shuffle between f2 and f1, staying on tier 3, to reach a draw by fourfold repetition.",
+   "fault": false,
+   "cost": 0.0537754,
+   "seconds": 7.454873323440552,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g6g7",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9d8=",
+   "plan": "Keep the Marshal on a tier-3 tower by shuttling between f1 and f2, staying uncapturable and aiming for a draw.",
+   "fault": false,
+   "cost": 0.0632634,
+   "seconds": 9.707200765609741,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b5a6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8d9=",
+   "plan": "Keep the Marshal on a tier-3 tower and shuffle between f2 and f1 to repeat positions for a draw.",
+   "fault": false,
+   "cost": 0.06991140000000001,
+   "seconds": 11.367990016937256,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a2a3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal safe on tier 3 at f1 and shuffle the Fortress to hold the position for a draw.",
+   "fault": false,
+   "cost": 0.0875994,
+   "seconds": 16.853522539138794,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d4e5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal on tier 3 and stack the Fortress on the Tactician so f2 is a 2-tower the Marshal can step onto.",
+   "fault": false,
+   "cost": 0.0799754,
+   "seconds": 13.844293355941772,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d5c6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress safely, aiming for a draw by repetition or the move limit.",
+   "fault": false,
+   "cost": 0.0706234,
+   "seconds": 12.182996988296509,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c6c5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal on its tier-3 tower and stack the Fortress on the Tactician so no loose piece hangs, heading for a draw.",
+   "fault": false,
+   "cost": 0.05735939999999999,
+   "seconds": 7.492835283279419,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c5c6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Clearly behind, so repeat the Fortress shuffle to reach a fourfold-repetition draw while the Marshal stays safe on tier 3.",
+   "fault": false,
+   "cost": 0.0489434,
+   "seconds": 5.110822677612305,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4d5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal on its tier-3 tower and shuttle the Fortress onto f2 to hold for a draw.",
+   "fault": false,
+   "cost": 0.0579434,
+   "seconds": 8.050597667694092,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a3b4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal safe on its tier-3 tower and repeat the Fortress shuffle to seek a draw by repetition.",
+   "fault": false,
+   "cost": 0.0527914,
+   "seconds": 7.475234031677246,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b4a5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal on its tier-3 tower and repeat the Fortress shuffle to aim for a draw by repetition.",
+   "fault": false,
+   "cost": 0.048303399999999996,
+   "seconds": 5.439896106719971,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "i2h2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal on its tier-3 tower and shuttle the Fortress to repeat positions for a draw.",
+   "fault": false,
+   "cost": 0.0673114,
+   "seconds": 11.140719890594482,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h2h3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress to hold the fortress for a draw.",
+   "fault": false,
+   "cost": 0.0574234,
+   "seconds": 7.666790723800659,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f5e6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal untouchable on its 3-tower and shuffle the Fortress safely, running the clock toward the draw.",
+   "fault": false,
+   "cost": 0.0901914,
+   "seconds": 17.655277490615845,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h3i4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Re-stack the Fortress on f2 to keep a 2-tower beside the tier-3 Marshal and continue repeating for a draw.",
+   "fault": false,
+   "cost": 0.0630794,
+   "seconds": 9.468610286712646,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "i4h3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Repeat the fortress shuttle to reach fourfold repetition and draw, keeping the Marshal on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.0468874,
+   "seconds": 4.948429346084595,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h3g4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Stack the Fortress on the Tactician to keep a 2-tower beside the tier-3 Marshal and hold out for the move-limit draw.",
+   "fault": false,
+   "cost": 0.053783399999999995,
+   "seconds": 6.986978769302368,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g4i6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress safely, aiming for a draw by repetition or the move limit.",
+   "fault": false,
+   "cost": 0.0701514,
+   "seconds": 12.40665864944458,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d1d2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Stack the Fortress back on f2 to keep a compact 2-tower beside the tier-3 Marshal and play for the draw.",
+   "fault": false,
+   "cost": 0.0599434,
+   "seconds": 8.787209272384644,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "i6i7",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress safely to run out the clock for a draw.",
+   "fault": false,
+   "cost": 0.07755139999999999,
+   "seconds": 14.640279531478882,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e5f6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal on its tier-3 tower and stack Fortress on Tactician so tier-1 attackers cannot capture either, playing for the draw.",
+   "fault": false,
+   "cost": 0.0616634,
+   "seconds": 9.017377376556396,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a5a4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress to run out the clock for a draw.",
+   "fault": false,
+   "cost": 0.0576714,
+   "seconds": 8.111510515213013,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a6a7",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress onto f2 to hold the position for a draw.",
+   "fault": false,
+   "cost": 0.0641034,
+   "seconds": 9.798462629318237,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "i1i2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal safe on its 3-tower and shuffle the Fortress to hold the draw by repetition or move limit.",
+   "fault": false,
+   "cost": 0.0516714,
+   "seconds": 5.995875358581543,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a4a5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep repeating the Fortress shuffle with the Marshal safe on tier 3, aiming for a draw by repetition or move limit.",
+   "fault": false,
+   "cost": 0.0461834,
+   "seconds": 4.936355352401733,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a5b4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal safe on its tier-3 tower and shuffle the Fortress to run out the move limit for a draw.",
+   "fault": false,
+   "cost": 0.0569514,
+   "seconds": 8.342868566513062,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "i7h8",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress onto f2 to hold out for a draw.",
+   "fault": false,
+   "cost": 0.0645834,
+   "seconds": 10.420096158981323,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g7g8",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress safely to run out the move limit for a draw.",
+   "fault": false,
+   "cost": 0.07787140000000001,
+   "seconds": 13.45241928100586,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g1g2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress onto f2 to hold for a draw.",
+   "fault": false,
+   "cost": 0.0600634,
+   "seconds": 8.87840986251831,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g2g1",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal on its tier-3 tower and repeat the Fortress shuffle to reach a draw by repetition.",
+   "fault": false,
+   "cost": 0.047927399999999995,
+   "seconds": 5.040863275527954,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e6d6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal on its tier-3 tower and stack F on T for a tier-1-proof 2-tower, holding out for the draw.",
+   "fault": false,
+   "cost": 0.0647434,
+   "seconds": 10.685157299041748,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d6e6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Repeat the safe Fortress shuffle to reach a fourth repetition and secure the draw while the Marshal stays on tier 3.",
+   "fault": false,
+   "cost": 0.0491674,
+   "seconds": 5.652828931808472,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f6f8",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress safely to reach the move-limit draw.",
+   "fault": false,
+   "cost": 0.0481434,
+   "seconds": 5.135189771652222,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f8g9",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress safely to run out the clock for a draw.",
+   "fault": false,
+   "cost": 0.0688314,
+   "seconds": 11.11532187461853,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e6f6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep shuffling the Fortress beside the tier-3 Marshal to hold the fortress and reach the move-limit draw.",
+   "fault": false,
+   "cost": 0.0758234,
+   "seconds": 13.810710668563843,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g1g2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress safely to reach the move-limit draw.",
+   "fault": false,
+   "cost": 0.0575914,
+   "seconds": 7.7589616775512695,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h8g7",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress onto f2 to run out the clock for a draw.",
+   "fault": false,
+   "cost": 0.06422340000000001,
+   "seconds": 10.565303087234497,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d5e6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep shuffling the Fortress beside the tier-3 Marshal to reach the move limit safely for a draw.",
+   "fault": false,
+   "cost": 0.06863140000000001,
+   "seconds": 11.332175731658936,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g2g3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal safe on its tier-3 tower and shuffle the Fortress to run out the clock for a draw.",
+   "fault": false,
+   "cost": 0.051063399999999995,
+   "seconds": 5.737126350402832,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g3g4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Marshal on its tier-3 tower and shuffle the Fortress safely to reach the move limit for a draw.",
+   "fault": false,
+   "cost": 0.0827514,
+   "seconds": 17.646475553512573,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f6f5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Keep the Marshal untouched on its tier-3 tower and repeat the safe Fortress shuffle to reach the move limit.",
+   "fault": false,
+   "cost": 0.0503034,
+   "seconds": 5.9771881103515625,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f5f6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Repeat the safe Fortress shuffle, keeping the Marshal on tier 3, to reach the move-limit draw.",
+   "fault": false,
+   "cost": 0.044967400000000005,
+   "seconds": 4.790546894073486,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b4a4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8=",
+   "plan": "Final move of the game: keep the Marshal safe on its tier-3 tower and repeat the Fortress shuffle to secure the draw.",
+   "fault": false,
+   "cost": 0.0387834,
+   "seconds": 2.7469968795776367,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  }
+ ],
+ "seconds": 2010.8,
+ "faults": 0,
+ "cost": 10.1461
+}

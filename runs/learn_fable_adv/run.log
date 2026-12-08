@@ -28,3 +28,13 @@ stopped: rerun the same command to resume
 gen 1 vs ab:2 #2: 1.0 (mate, 9 play moves, $0.83)
 gen 1 vs ab:4 #0: 1.0 (mate, 19 play moves, $1.53)
 gen 1 vs ab:3 #1: 1.0 (mate, 28 play moves, $2.26)
+gen 1 vs ab:2 #1: 1.0 (mate, 34 play moves, $3.46)
+gen 1 vs ab:3 #2: 1.0 (mate, 41 play moves, $3.79)
+gen 1 vs ab:2 #3: 1.0 (mate, 52 play moves, $4.17)
+gen 1 vs ab:2 #0: 1.0 (mate, 43 play moves, $4.49)
+gen 1 vs ab:4 #2: 1.0 (mate, 49 play moves, $5.72)
+gen 1 vs ab:4 #3: 0.5 (ply_limit, 200 play moves, $10.15)
+gen 1 vs ab:3 #0: 0.5 (ply_limit, 200 play moves, $10.93)
+gen 1 vs ab:3 #3: 0.0 (mate, 165 play moves, $11.89)
+gen 1 ab:4 #1 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your Fable limit · resets Dec 9, 10pm (UTC). Switch to another model to continue.
+stopped: rerun the same command to resume

@@ -389,6 +389,65 @@ games. Five games cannot separate the two (Fable +58 ± 175 Elo over Opus).
 Cost of this section: Opus–Fable $80.86 (Fable $51, Opus $30), ladder games $87.06 (Opus
 $58.31, Sonnet $25.42, Haiku $3.33).
 
+### Opus vs Fable: final
+
+All 10 games were completed after the Fable limit reset: **Opus 4 wins, Fable 3, 3 draws**
+(Opus 5.5 / 10, +32 ± 97 Elo). The five resumed games went Opus, Opus and three draws at the
+move limit, including game 6, where Fable had been 22 points of material ahead at the pause. The
+two models cannot be separated with this sample. Cost: $101.68 in total.
+
+## Learning from losses: playbooks written from games against the ladder
+
+The first playbook experiment (Haiku, Beginner, self-play) showed no gain. This one changes three
+things: the full Advanced rules, the strongest models, and learning material that punishes
+mistakes. Each generation the model (medium effort) plays 12 games against depths 2, 3 and 4
+(4 each, colours alternating). Those games both rate the current playbook and are given in full
+to the same model at high effort, which writes the next playbook (`gungi_lab.llm.ladderlearn`).
+Opus's generation 0 is its 18 earlier no-playbook games.
+
+![Learning curves](runs/report/learning_curves.png)
+
+| Run | Generation | Score | Elo | Wins within 5 moves | Elo without them |
+|---|---|---|---|---|---|
+| Opus | 0 (no playbook) | 8.5 / 18 | 862 ± 96 | 1 | 825 ± 99 |
+| Opus | 1 | 9 / 12 | 1073 ± 120 | 1 | 1070 ± 122 |
+| Opus | 2 | 8 / 12 | 1009 ± 117 | 4 | 878 ± 146 |
+| Fable | 0 (no playbook) | 4.5 / 12 | 788 ± 121 | 0 | 788 ± 121 |
+| Fable | 1 | 9 / 11 | 1110 ± 132 | 0 | 1110 ± 132 |
+
+- **One reflection step helped both models.** Opus gained about 210 Elo and Fable about 320
+  from their first playbook, from roughly ab:3 level to roughly ab:4 level. Each jump is
+  1.5–2 standard errors on its own; that both models moved the same way, by similar amounts and
+  for the same reason makes the effect more credible than either alone.
+- **Both found the same exploit independently.** A Marshal on a tower of 3 can only be captured
+  by a piece standing at tier 3. Both first playbooks say to climb the Marshal onto a 3-high tower
+  within the first few moves (Fable's scripts it as "move 1: e1f1=, move 2: f1e2="). With the
+  Opus generation-1 playbook the Marshal reached tier 3 in 8 of 12 games, at a median of move 5
+  (generation 0: 5 of 18 games, around move 85), and quick losses after the draft fell from 4
+  to 0.
+- **The second step mostly learned to exploit the engine.** Opus's generation-2 playbook added
+  draft tricks (place the General on the enemy Marshal's file, keep most pieces in hand) that
+  win within a few moves against the ladder agents' haphazard draft. Four of its eight points
+  came that way, and without them its rating falls back to about generation-0 level. The two
+  generation-3 games played before the pause were both wins of this kind. This is a real
+  weakness of the ladder agents, not of Gungi play in general, and it inflates later
+  generations. A fair continuation needs the agents to draft sensibly.
+- **Returns:** with this design most of the gain arrives in the first reflection, and the
+  second shows no further improvement in real play. Two generations are not enough to say
+  where returns end.
+
+Not finished: Opus generation 3 (10 games saved mid-draft) and Fable generation 1 (1 game
+saved). Both resume with the same command. Cost: Opus run $63.83, Fable run $145.80.
+
+## AlphaZero, continued
+
+Training on two cores continued to 7,680 self-play games. Ladder ratings (Beginner mode, 48
+games each): 215 ± 55 at 3,072 games, 190 ± 55 at 4,608, 182 ± 55 at 6,144, 150 ± 55 at 7,680.
+The network has stopped improving: self-play is almost entirely repetition and move-limit draws
+(decisive games about 1%), so the value target carries no signal. The fixes listed earlier
+(repetition penalty, shorter self-play games, resignation, a GPU) are needed before this arm can
+say anything about a crossover.
+
 ## Cost
 
 | Item | Calls | Cost |
@@ -403,7 +462,10 @@ $58.31, Sonnet $25.42, Haiku $3.33).
 | Opus vs Fable (5 games) | 1,309 | $80.86 |
 | Models vs alpha-beta (72 games) | 4,172 | $87.06 |
 | Opus high vs alpha-beta (18 games) | 1,000 | $71.28 |
-| **Total model spend** | | **$374.88** |
+| Opus vs Fable, last 5 games | | $20.82 |
+| Opus playbook learning (gens 1–3) | 1,225 | $63.83 |
+| Fable playbook learning (gens 0–1) | 1,512 | $145.80 |
+| **Total model spend** | | **$605.33** |
 
 Haiku costs about $0.0014 per move and 10 s; Sonnet at low effort about $0.016 per move. A Haiku
 self-play generation of 4 games takes about 40 minutes of wall time at 4 games in parallel.

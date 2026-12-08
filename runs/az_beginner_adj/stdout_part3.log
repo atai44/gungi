@@ -24,3 +24,11 @@ iter   25  games   6400  samples  210627  decisive 0.01  plies 94  loss 2.531 (p
 iter   26  games   6656  samples  218971  decisive 0.00  plies 130  loss 2.493 (p 2.442 v 0.051)  sp 571s tr 21s
 iter   27  games   6912  samples  227337  decisive 0.01  plies 130  loss 2.438 (p 2.389 v 0.049)  sp 564s tr 21s
 resumed from runs/az_beginner_adj/checkpoints/iter_00027.pt: iteration 27, 6912 games, 150000 samples in window
+iter   28  games   7168  samples  234144  decisive 0.01  plies 107  loss 2.398 (p 2.353 v 0.044)  sp 516s tr 19s
+iter   29  games   7424  samples  241150  decisive 0.00  plies 110  loss 2.383 (p 2.339 v 0.045)  sp 456s tr 14s
+iter   30  games   7680  samples  248176  decisive 0.01  plies 110  loss 2.365 (p 2.324 v 0.041)  sp 420s tr 14s
+    vs random       8.0/12  (95s)
+    vs ab:1         6.0/12  (103s)
+    vs ab:2:0.75    5.0/12  (103s)
+    vs ab:2:0.5     1.5/12  (88s)
+  eval @ iter 30 (7680 games): Elo 150 +- 55 (388s)
