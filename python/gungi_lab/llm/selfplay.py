@@ -302,7 +302,11 @@ def vs_ladder(args) -> None:
     os.makedirs(os.path.join(args.run, "games"), exist_ok=True)
     ledger = Ledger(os.path.join(args.run, "ledger.jsonl"))
     model, effort = args.player.split(":")
-    player = LLMPlayer(make_client(model, None if effort == "default" else effort), ledger, args.mode, "")
+    playbook = ""
+    if args.playbook:
+        with open(args.playbook) as f:
+            playbook = f.read()
+    player = LLMPlayer(make_client(model, None if effort == "default" else effort), ledger, args.mode, playbook)
     res_path = os.path.join(args.run, "games.jsonl")
     done = set()
     if os.path.exists(res_path):
@@ -352,6 +356,9 @@ def vs_ladder(args) -> None:
         return
     ladder = arena.load_ladder(args.mode, args.max_plies)
     results = [(r["opponent"], r["score"]) for r in rows if r["opponent"] in ladder]
+    if not results:
+        print(f"{len(rows)} games recorded; their opponents are not on the calibrated ladder yet, so no rating")
+        return
     rating, se = elo.rate_one(results, ladder)
     detail: dict[str, list] = {}
     for opp, sc in results:
@@ -475,6 +482,7 @@ def main() -> None:
     vl.add_argument("--player", required=True, help="model:effort")
     vl.add_argument("--rungs", required=True, help="comma-separated built-in agents")
     vl.add_argument("--games", type=int, default=6, help="games per rung")
+    vl.add_argument("--playbook", default="", help="a playbook file to show the player (default: none)")
     vl.add_argument("--mode", default="advanced")
     vl.add_argument("--max-plies", type=int, default=200)
     vl.add_argument("--concurrency", type=int, default=8)

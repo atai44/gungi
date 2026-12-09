@@ -1,0 +1,17 @@
+     abs:1 vs random      22.5/40  draws  35  plies 231  0.1s
+ abs:2:0.5 vs random      34.5/40  draws  11  plies 180  0.3s
+ abs:2:0.5 vs abs:1       27.5/40  draws  25  plies 201  0.4s
+     abs:2 vs abs:1       38.5/40  draws   1  plies 125  0.6s
+     abs:2 vs abs:2:0.5   26.0/40  draws   8  plies 152  1.5s
+ abs:3:0.3 vs abs:2:0.5   34.5/40  draws   5  plies 134  10.0s
+ abs:3:0.3 vs abs:2       36.0/40  draws   8  plies 125  12.5s
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              args.agents.split(",") if args.agents else None)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/gungi/python/gungi_lab/arena.py", line 82, in calibrate
+    out = write() if pairs else {}
+          ~~~~~^^
+  File "/home/user/gungi/python/gungi_lab/arena.py", line 75, in write
+    os.replace(path + ".tmp", path)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/gungi/data/ladder_advanced_200.json.tmp' -> '/home/user/gungi/data/ladder_advanced_200.json'

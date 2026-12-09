@@ -14,22 +14,24 @@ use crate::types::*;
 pub enum AgentSpec {
     Random,
     /// `eps`: probability of playing a uniformly random legal move instead of searching.
-    AlphaBeta { depth: u32, noise: f32, eps: f32 },
+    /// `solid`: draft a fixed, defended formation instead of placing pieces at random.
+    AlphaBeta { depth: u32, noise: f32, eps: f32, solid: bool },
 }
 
 impl AgentSpec {
     /// "random", "ab:2", "ab:3:0.25" (depth, optional epsilon: share of random moves).
+    /// "abs:..." is the same searcher with the solid draft.
     pub fn parse(text: &str) -> Result<AgentSpec, String> {
         let parts: Vec<&str> = text.split(':').collect();
         match parts[0] {
             "random" => Ok(AgentSpec::Random),
-            "ab" => {
+            "ab" | "abs" => {
                 let depth = parts.get(1).and_then(|d| d.parse().ok()).ok_or("ab needs a depth, e.g. ab:2")?;
                 let eps = match parts.get(2) {
                     Some(n) => n.parse().map_err(|_| "bad epsilon")?,
                     None => 0.0,
                 };
-                Ok(AgentSpec::AlphaBeta { depth, noise: 0.3, eps })
+                Ok(AgentSpec::AlphaBeta { depth, noise: 0.3, eps, solid: parts[0] == "abs" })
             }
             other => Err(format!("unknown agent {other}")),
         }
@@ -248,6 +250,67 @@ fn draft_move(game: &mut Game, rng: &mut Rng) -> Move {
     legal[rng.below(legal.len())]
 }
 
+/// The solid draft formation, as (file, relative rank, role) from the drafting side's point of
+/// view, grouped by priority: the Marshal, the squares next to it, the front screen, the wings.
+/// Every line into the Marshal is blocked next to it, and d1/f1 stay empty as flight squares
+/// (a boxed-in Marshal is mated by any check). 19 pieces; 6 stay in hand.
+const SOLID_TIERS: [&[(i32, i32, Role)]; 4] = [
+    &[(4, 0, Role::Marshal)],
+    &[(4, 1, Role::Major), (3, 1, Role::Fortress), (5, 1, Role::Fortress), (2, 0, Role::General), (6, 0, Role::Lieutenant)],
+    &[(4, 2, Role::Soldier), (3, 2, Role::Samurai), (5, 2, Role::Samurai), (2, 2, Role::Soldier), (6, 2, Role::Soldier)],
+    &[
+        (2, 1, Role::Lancer),
+        (6, 1, Role::Lancer),
+        (1, 1, Role::Archer),
+        (7, 1, Role::Archer),
+        (1, 0, Role::Spy),
+        (7, 0, Role::Spy),
+        (0, 2, Role::Rider),
+        (8, 2, Role::Rider),
+    ],
+];
+
+fn solid_square(file: i32, rank: i32, mirror: bool, me: Color) -> usize {
+    let f = if mirror { 8 - file } else { file };
+    let s = sq(f, rank);
+    match me {
+        Color::White => s,
+        Color::Black => 80 - s,
+    }
+}
+
+/// Places the next piece of the solid formation; says done once the formation is complete. The
+/// formation is used as is or mirrored left-right (chosen at random, then read back from the
+/// board), and pieces of equal priority come in random order.
+fn solid_draft_move(game: &mut Game, rng: &mut Rng) -> Move {
+    let pos = game.pos.clone();
+    let me = pos.turn;
+    let legal = game.legal_moves().to_vec();
+    let own = |s: usize, role: Role| pos.board[s].top() == Piece::new(role, me);
+    let count = |mirror: bool| {
+        SOLID_TIERS.iter().flat_map(|t| t.iter()).filter(|&&(f, r, role)| own(solid_square(f, r, mirror, me), role)).count()
+    };
+    let (plain, mirrored) = (count(false), count(true));
+    let mirror = if plain == mirrored { rng.f32() < 0.5 } else { mirrored > plain };
+    for tier in SOLID_TIERS.iter() {
+        let open: Vec<Move> = tier
+            .iter()
+            .filter_map(|&(f, r, role)| {
+                let s = solid_square(f, r, mirror, me);
+                let mv = Move::Drop { role, to: s as u8, betray: false };
+                (!own(s, role) && legal.contains(&mv)).then_some(mv)
+            })
+            .collect();
+        if !open.is_empty() {
+            return open[rng.below(open.len())];
+        }
+    }
+    if legal.contains(&Move::Done) {
+        return Move::Done;
+    }
+    legal[rng.below(legal.len())]
+}
+
 /// Exact alpha-beta score (material points, from the mover's point of view) of every legal move
 /// at the given search depth, optionally resolving captures at the leaves. Wins/losses are
 /// reported as about +-10000.
@@ -277,9 +340,9 @@ pub fn choose_move(game: &mut Game, spec: &AgentSpec, rng: &mut Rng) -> (Move, u
     assert!(!legal.is_empty(), "no legal moves");
     match *spec {
         AgentSpec::Random => (legal[rng.below(legal.len())], 0),
-        AgentSpec::AlphaBeta { depth, noise, eps } => {
+        AgentSpec::AlphaBeta { depth, noise, eps, solid } => {
             if game.pos.phase == Phase::Draft {
-                return (draft_move(game, rng), 0);
+                return (if solid { solid_draft_move(game, rng) } else { draft_move(game, rng) }, 0);
             }
             if eps > 0.0 && rng.f32() < eps {
                 return (legal[rng.below(legal.len())], 0);
