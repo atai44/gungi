@@ -1,0 +1,1298 @@
+{
+ "label": "opus:medium vs abs:4 #3",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9317,
+ "white": "abs:4",
+ "black": "opus:medium",
+ "winner": null,
+ "reason": "repetition",
+ "plies": 160,
+ "play_plies": 130,
+ "final_fen": "1G3A3/3r3SA/2(psm)1p4/3y2P2/5J3/R1P2(kyL)3/3FMF2R/9/9 w - advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "plan": "Place Marshal on e1 back rank, to later build climbing towers on d1/f1.",
+   "fault": false,
+   "cost": 0.0098732,
+   "seconds": 3.4718661308288574,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*g1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*f9",
+   "plan": "Place a cheap Fortress on d1 as the base of a tower my Marshal will climb onto.",
+   "fault": false,
+   "cost": 0.012498200000000001,
+   "seconds": 4.012217283248901,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*f2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*f9",
+   "plan": "Stack a Soldier on d1 to make a height-2 base so the Marshal can climb to tier 3 early.",
+   "fault": false,
+   "cost": 0.0227638,
+   "seconds": 3.9477455615997314,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*e2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*e7",
+   "plan": "Build a front screen on rank 3, starting with a Soldier on the Marshal's e-file.",
+   "fault": false,
+   "cost": 0.0252198,
+   "seconds": 4.989983081817627,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*c1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*c7",
+   "plan": "Block the enemy General's open g-file with a Soldier screen on g3, keeping rank 1 safe near my Marshal.",
+   "fault": false,
+   "cost": 0.028235800000000002,
+   "seconds": 6.4643394947052,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*d2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*c7",
+   "plan": "Make g3 a height-2 tower so the enemy General's open g-file runs into a piece it cannot capture or stack onto.",
+   "fault": false,
+   "cost": 0.025667799999999998,
+   "seconds": 5.049083709716797,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*f3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*f7",
+   "plan": "Extend the rank-3 screen with a Lancer on d3, covering the d-file in front of my Marshal's d1 climbing tower.",
+   "fault": false,
+   "cost": 0.0276998,
+   "seconds": 5.912252187728882,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*e3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*e8",
+   "plan": "Place my General on e2 behind the central screen, guarding my Marshal while keeping the d1 tower ready for a tier-3 climb.",
+   "fault": false,
+   "cost": 0.023923800000000002,
+   "seconds": 5.074804306030273,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*g3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*d8",
+   "plan": "Add a Major General on f2 to guard the Marshal's flank and support e3/f3, keeping key pieces in hand.",
+   "fault": false,
+   "cost": 0.0288518,
+   "seconds": 7.120468378067017,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*c3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*g8",
+   "plan": "Place the Lieutenant on c2 to guard the queenside and the d1 climbing tower before finishing the draft.",
+   "fault": false,
+   "cost": 0.0285958,
+   "seconds": 6.311540365219116,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*d3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*d7",
+   "plan": "Close the f3 gap in my front screen so enemy sliders and stack-walkers have no open path toward my Marshal.",
+   "fault": false,
+   "cost": 0.029711800000000003,
+   "seconds": 7.624998569488525,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "A*b2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*g7",
+   "plan": "Strengthen the left screen with a Lancer on c3 to shield the Lieutenant and c-file, keeping cheap pieces in hand for towers.",
+   "fault": false,
+   "cost": 0.0321958,
+   "seconds": 8.503762245178223,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*a3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*a7",
+   "plan": "Block the empty i-file with a sturdy Rider so enemy sliders cannot raid my back rank along it.",
+   "fault": false,
+   "cost": 0.0268198,
+   "seconds": 5.611654043197632,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "A*h2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*h7",
+   "plan": "Close the open b-file with a Lancer screen on b3; next I'll cover the h-file before saying done.",
+   "fault": false,
+   "cost": 0.028787800000000002,
+   "seconds": 6.384269952774048,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*i3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "End the draft now with a solid setup, ready to climb the Marshal onto the d1 tower for tier 3.",
+   "fault": false,
+   "cost": 0.0324358,
+   "seconds": 8.23505449295044,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "C*g3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e9d8=",
+   "plan": "Raise the Marshal to tier 2 on the Major General, then climb to tier 3 onto a height-2 neighbour next turn.",
+   "fault": false,
+   "cost": 0.041487800000000005,
+   "seconds": 10.8711519241333,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g3g7=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c7=",
+   "plan": "Raise my Marshal to tier 3 on g3 so no enemy piece can capture it, keeping b3/d3 defended against the Cannon.",
+   "fault": false,
+   "cost": 0.0588278,
+   "seconds": 20.343775510787964,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "J*g7",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "A*f9",
+   "plan": "Drop an Archer onto d1 to make a tier-3 shooter that threatens to capture the c3 intruder tower next move.",
+   "fault": false,
+   "cost": 0.059955800000000004,
+   "seconds": 20.827619552612305,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g7g8x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f9g7x",
+   "plan": "Remove the tier-2 enemy Cannon from c3 with my tier-3 Archer, freeing my Lancer, then mop up the c2 Major General.",
+   "fault": false,
+   "cost": 0.045371800000000004,
+   "seconds": 13.753226518630981,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "T*g6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h7g6x",
+   "plan": "Remove the enemy Tactician before it betrays my Knight, then take the c2 Major General next turn.",
+   "fault": false,
+   "cost": 0.0422758,
+   "seconds": 12.57346224784851,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g8h9",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8g8",
+   "plan": "Attack the intruding enemy Major General on b1 with my General from a safe square, covering most of its escape squares.",
+   "fault": false,
+   "cost": 0.06897980000000001,
+   "seconds": 27.162330865859985,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "Y*h9",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g8h8",
+   "plan": "Save the General from the Spy by moving to b2, preparing a drop onto b2 to capture the b1 tower.",
+   "fault": false,
+   "cost": 0.0776638,
+   "seconds": 29.78385877609253,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h9f7x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h8h9=",
+   "plan": "Stack the General onto the enemy Major General at b1, pinning it and making the General tier 2, safe from the Spy.",
+   "fault": false,
+   "cost": 0.0529158,
+   "seconds": 17.68626594543457,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f7g6x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "J*f7",
+   "plan": "Drop the Major General on d3 to attack the intruding Spy on c4; my d1 Soldier covers d3.",
+   "fault": false,
+   "cost": 0.06104779999999999,
+   "seconds": 20.7592613697052,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "N*g6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "F*g7",
+   "plan": "Make c3 an uncapturable height-3 tower whose tier-3 Fortress threatens the c4 tower and guards d3.",
+   "fault": false,
+   "cost": 0.0683678,
+   "seconds": 25.414113998413086,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g6f7x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g7g6x",
+   "plan": "Capture the intruding Spy with the tier-3 Fortress, then pick off the stranded Lancer on d3 next turn.",
+   "fault": false,
+   "cost": 0.052067800000000004,
+   "seconds": 16.34127950668335,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "K*g3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g6f7x",
+   "plan": "Capture the intruding Lancer with the Fortress, dodging the Musketeer's attack on c4 and keeping the General pinning b1.",
+   "fault": false,
+   "cost": 0.0397878,
+   "seconds": 10.434479475021362,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "N*g3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g7g5",
+   "plan": "Block the tier-3 Lancer's c-file attack on c3 and threaten d7, with my c3 Lancer ready to recapture on c5.",
+   "fault": false,
+   "cost": 0.07911979999999999,
+   "seconds": 30.583685636520386,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g3g5x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g7g5x",
+   "plan": "Capture the enemy Lancer on c5; if the Musketeer recaptures, answer with Y*e3 to win it back.",
+   "fault": false,
+   "cost": 0.04744380000000001,
+   "seconds": 14.827930450439453,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g3g5x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "C*g8",
+   "plan": "Drop a Cannon on c2 to threaten capturing the intruding Musketeer on c5 next move, while keeping the Marshal safe on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.058323799999999995,
+   "seconds": 21.580046892166138,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "N*g5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "A*f7",
+   "plan": "Drop the Archer onto d3 to make a tier-2 shooter that threatens to capture the enemy c5 Lancer tower next move.",
+   "fault": false,
+   "cost": 0.0679078,
+   "seconds": 25.555081129074097,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g5g8x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f7g5x",
+   "plan": "Capture the undefended enemy Musketeer on c5 with my Archer, keeping the General's pin on b1 intact.",
+   "fault": false,
+   "cost": 0.0427758,
+   "seconds": 13.88535213470459,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f3g4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f7g8x",
+   "plan": "Remove the intruding Lancer from my camp with the Fortress, so enemy drops can't reach deep into my position.",
+   "fault": false,
+   "cost": 0.0457518,
+   "seconds": 14.291104316711426,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g4g5x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "K*g7",
+   "plan": "Drop the Musketeer on c3 to threaten c3c5x against the advanced enemy Samurai, keeping the Marshal safe on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.0535158,
+   "seconds": 18.140475034713745,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "P*g5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g7f8",
+   "plan": "Move the threatened Musketeer out of the tier-2 Soldier's reach and keep c3 covered by the Fortress.",
+   "fault": false,
+   "cost": 0.0548958,
+   "seconds": 20.998180866241455,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g5g3=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*g7",
+   "plan": "Drop a soldier on c3, guarded by the c2 Fortress, to screen the enemy samurai's advance while my Marshal stays safe at tier 3.",
+   "fault": false,
+   "cost": 0.0464358,
+   "seconds": 16.66981863975525,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "Y*g3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d7d6",
+   "plan": "Block the Spy's diagonal check with the Samurai on f4, keeping my Marshal safe on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.0387558,
+   "seconds": 12.107855796813965,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g3d6x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "Y*e7",
+   "plan": "Make e3 a height-2 tower with a tier-2 Spy that threatens to capture the intruding spy on f4.",
+   "fault": false,
+   "cost": 0.0448718,
+   "seconds": 14.54007339477539,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h2i4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e7d6x",
+   "plan": "Capture the undefended enemy Spy on f4 with my Spy, winning material while my Marshal stays safe on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.0346398,
+   "seconds": 7.984127521514893,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a3a4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "Y*d6",
+   "plan": "Build a tier-2 Spy tower on f4 to threaten capturing the c7 pawn tower while staying safe from tier-1 attackers.",
+   "fault": false,
+   "cost": 0.050747799999999996,
+   "seconds": 16.756733417510986,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g3g5=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "R*d6",
+   "plan": "Drop the Rider onto my Spy tower at f4 to make a tier-3 Rider that stack-walks up the f-file toward their Marshal.",
+   "fault": false,
+   "cost": 0.08205180000000001,
+   "seconds": 32.92382788658142,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g5g7=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h9g8=",
+   "plan": "Raise the General to tier 3 on c2 so it is safe and threatens to capture the intruding Samurai tower on c3.",
+   "fault": false,
+   "cost": 0.049443799999999996,
+   "seconds": 15.901744842529297,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g7g8x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d6d3x",
+   "plan": "Capture the samurai on f7 with my tier-3 Rider tower, which no tier-1 enemy piece can touch, pressuring their Marshal's camp.",
+   "fault": false,
+   "cost": 0.0412798,
+   "seconds": 12.877190828323364,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d2d3x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g7g8x",
+   "plan": "Capture the intruding enemy Soldier on c2 with my c3 Soldier, removing the only enemy attacker inside my camp safely.",
+   "fault": false,
+   "cost": 0.0507198,
+   "seconds": 17.35163974761963,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g3g4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d6f4",
+   "plan": "Advance the untouchable tier-2 Spy to d6, threatening c5 and e7, then break toward the enemy Marshal's diagonals.",
+   "fault": false,
+   "cost": 0.0585038,
+   "seconds": 21.730446577072144,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e2e3=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f4d6=",
+   "plan": "Pull the attacked Spy back onto my f4 Spy, building a tier-2 Spy tower that tier-1 enemies cannot touch.",
+   "fault": false,
+   "cost": 0.0546238,
+   "seconds": 18.195263862609863,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "i4h6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g8g7",
+   "plan": "Move the Soldier out of the enemy Archer's capture range while my tier-3 Marshal stays safe.",
+   "fault": false,
+   "cost": 0.044151800000000005,
+   "seconds": 13.831669807434082,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g5h6=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f8f6",
+   "plan": "Move the Musketeer off the Samurai's diagonal to d4, where it also guards c3 against the tier-2 Samurai's capture.",
+   "fault": false,
+   "cost": 0.0836758,
+   "seconds": 36.21925210952759,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c1c3=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g7g8",
+   "plan": "Pull the Soldier out of the tier-2 samurai's reach and keep the Marshal safe on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.0619078,
+   "seconds": 23.778252124786377,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h6h8",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g8g7",
+   "plan": "Move the threatened Soldier off c2 to safe c3, keeping my tier-3 Marshal secure and the Tactician in hand.",
+   "fault": false,
+   "cost": 0.043095800000000004,
+   "seconds": 13.912132024765015,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h6i8",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8e8",
+   "plan": "Bring the Major General toward c2 to attack the intruding samurai on b2, while my Marshal stays safely at tier 3.",
+   "fault": false,
+   "cost": 0.0591358,
+   "seconds": 21.58469295501709,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e1e2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8f8",
+   "plan": "Walk the Major General via d2 to c2 so it can capture the intruding Samurai on b2 next.",
+   "fault": false,
+   "cost": 0.0558678,
+   "seconds": 20.668905019760132,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h9g9",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f8g8",
+   "plan": "Fork the intruding Major General on c1 and Samurai on b2 with my J from c2, winning material in my camp.",
+   "fault": false,
+   "cost": 0.051819800000000006,
+   "seconds": 18.483154296875,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g9g8x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g7g8x",
+   "plan": "Capture the intruding Major General on c2 with my Soldier, removing the threat to c3 and winning material safely.",
+   "fault": false,
+   "cost": 0.0316718,
+   "seconds": 7.41515040397644,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g1g2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e7e6",
+   "plan": "Make a safe pawn advance, keeping the Marshal on its tier-3 tower and the Tactician in hand for a later betrayal.",
+   "fault": false,
+   "cost": 0.0687878,
+   "seconds": 28.753588676452637,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c3b3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "T*e6",
+   "plan": "Drop the Tactician onto e4 to build a safe tier-2 central tower for later stack-walking toward the enemy Marshal.",
+   "fault": false,
+   "cost": 0.0697798,
+   "seconds": 29.938477754592896,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g4g5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g8g7",
+   "plan": "Make a safe quiet move without loosening my structure, keeping the Marshal secure on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.0791358,
+   "seconds": 32.42783260345459,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e3g5=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f6f4",
+   "plan": "Rescue the Musketeer from the tier-2 Major General's attack by jumping to safe d6, threatening the d8 Fortress.",
+   "fault": false,
+   "cost": 0.05961179999999999,
+   "seconds": 21.48845076560974,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f2f3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d6f4=",
+   "plan": "Stack the Spy onto the threatened Musketeer to make it uncapturable, and threaten the e7 Soldier and the c5 tower.",
+   "fault": false,
+   "cost": 0.0445238,
+   "seconds": 14.55141568183899,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g5g7x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a7b7",
+   "plan": "Shield the Marshal's h-file from the enemy General on h7 while keeping every piece protected and the Marshal on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.0578558,
+   "seconds": 22.414602279663086,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e3e4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d6c5",
+   "plan": "Reposition the tier-1 Spy to a safe active square while keeping the tier-3 Marshal and h3 bait intact.",
+   "fault": false,
+   "cost": 0.0653878,
+   "seconds": 25.786410570144653,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g5g6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c5d6",
+   "plan": "Make a safe consolidating move with the g5 Spy, keeping the Marshal on its tier-3 tower and avoiding loose pieces.",
+   "fault": false,
+   "cost": 0.0560198,
+   "seconds": 21.098912954330444,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g7g6=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e6f5",
+   "plan": "Save the Tactician from the j on c4 and start a stack-walk e6=, d7= toward the enemy Marshal on e8.",
+   "fault": false,
+   "cost": 0.08302779999999998,
+   "seconds": 37.63063883781433,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g6e6=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d6c5",
+   "plan": "Save the attacked Spy from the tier-2 Major General's sideways capture, keeping the Marshal safe on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.05274380000000001,
+   "seconds": 18.467204570770264,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c3c4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f5e4x",
+   "plan": "Win the e6 soldier with the Tactician, safe from recapture, and threaten the enemy Fortresses next to their Marshal.",
+   "fault": false,
+   "cost": 0.0450638,
+   "seconds": 15.345776557922363,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e6e4x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c5d6",
+   "plan": "Save the attacked Spy on g5 by moving it to f4, which no enemy piece reaches, while keeping the Marshal tier 3.",
+   "fault": false,
+   "cost": 0.04876380000000001,
+   "seconds": 16.346055030822754,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4f5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e6e7",
+   "plan": "Retreat the attacked Soldier to e3, where my tier-3 Marshal and the f4 Spy protect it, keeping the position solid.",
+   "fault": false,
+   "cost": 0.049623799999999996,
+   "seconds": 17.404839038848877,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g2f3=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b7b8",
+   "plan": "Move the Rider off the Lieutenant's diagonal; if it takes d6, I recapture with the Spy on f4. The Marshal stays on its tier-3 tower.",
+   "fault": false,
+   "cost": 0.0590798,
+   "seconds": 22.85329294204712,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f3f4=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e7e8",
+   "plan": "Keep the tier-3 Marshal fortress intact and avoid exposing pieces to the d5 Major General; make a safe waiting move.",
+   "fault": false,
+   "cost": 0.0441318,
+   "seconds": 15.326512098312378,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b2c4=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b8c8",
+   "plan": "Move the Rider off the open h-file away from the enemy General's slide, tucking it beside my tier-3 Marshal.",
+   "fault": false,
+   "cost": 0.037491800000000006,
+   "seconds": 12.343819856643677,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e2e3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8",
+   "plan": "Rider guards f4 so an Archer capture of the Spy is met by recapture, keeping the Marshal home on its tower.",
+   "fault": false,
+   "cost": 0.0440918,
+   "seconds": 14.747992753982544,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b3b9",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8e7",
+   "plan": "Quiet safe pawn push keeping the tier-3 Marshal tower intact and the e-file blocked, avoiding any loose pieces.",
+   "fault": false,
+   "cost": 0.0594318,
+   "seconds": 23.41607141494751,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c4d6=",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8d7",
+   "plan": "Move the Rider out of the tier-2 archer's range to f3, where it guards beside my tier-3 Marshal.",
+   "fault": false,
+   "cost": 0.058887800000000004,
+   "seconds": 22.714320182800293,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d6f9x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d7d8",
+   "plan": "Keep the tier-3 Marshal and the Spy blocking the Lieutenant's diagonal, making a safe waiting move toward a move-limit draw.",
+   "fault": false,
+   "cost": 0.05703180000000001,
+   "seconds": 22.26112723350525,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b9a8",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the Rider beside my tier-3 Marshal so any General raid along rank 2 loses the General to a recapture.",
+   "fault": false,
+   "cost": 0.0464838,
+   "seconds": 17.66486430168152,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a8b9",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8",
+   "plan": "Move the Rider off the General's diagonal to safety, keep the Spy blocking the Lieutenant's diagonal, and hold the tier-3 Marshal.",
+   "fault": false,
+   "cost": 0.0426678,
+   "seconds": 15.218235492706299,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b9a8",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Keep the tier-3 Marshal safe and repeat safe Rider moves to head toward a repetition draw while behind.",
+   "fault": false,
+   "cost": 0.028463799999999997,
+   "seconds": 7.031233787536621,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a8b9",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8",
+   "plan": "Shuffle the Rider back to f2 to repeat the position, keeping the tier-3 Marshal safe and heading for a draw.",
+   "fault": false,
+   "cost": 0.0244958,
+   "seconds": 5.3893842697143555,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b9a8",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8c8",
+   "plan": "Continue the repetition cycle to reach a fourfold-repetition draw while keeping my tier-3 Marshal safe.",
+   "fault": false,
+   "cost": 0.0278758,
+   "seconds": 6.750694513320923,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a8b9",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8d8",
+   "plan": "Keep the tier-3 Marshal safe and repeat the shuffle to force a draw by repetition while materially behind.",
+   "fault": false,
+   "cost": 0.0246598,
+   "seconds": 4.880033254623413,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  }
+ ],
+ "seconds": 1359.5,
+ "faults": 0,
+ "cost": 3.8203
+}

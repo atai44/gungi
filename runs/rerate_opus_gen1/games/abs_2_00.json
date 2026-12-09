@@ -1,0 +1,347 @@
+{
+ "label": "opus:medium vs abs:2 #0",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9000,
+ "white": "opus:medium",
+ "black": "abs:2",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 43,
+ "play_plies": 9,
+ "final_fen": "1yg1mnly1/1anf(jG)fna1/1jpspspcr/9/9/3L5/1R(PP)S1NS2/3(JM)5/3(PF)1F3 b J2NR2YPC2AKTpkt advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "plan": "Place the Marshal on e1 in the centre, ready to climb onto a cheap-piece tower on d1 or f1.",
+   "fault": false,
+   "cost": 0.04994,
+   "seconds": 4.38460373878479,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*e2",
+   "plan": "Place the General on the e-file aiming at the enemy Marshal, forcing them to spend a draft placement blocking it.",
+   "fault": false,
+   "cost": 0.0252838,
+   "seconds": 6.581340789794922,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*g9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*d1",
+   "plan": "Place a cheap Soldier on d1 to start a height-2 climbing tower for my Marshal.",
+   "fault": false,
+   "cost": 0.0236158,
+   "seconds": 5.261502742767334,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*f8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*d1",
+   "plan": "Stack a Fortress onto the d1 Soldier, making a height-2 climbing base so my Marshal reaches tier 3 immediately.",
+   "fault": false,
+   "cost": 0.0228118,
+   "seconds": 3.8572232723236084,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*c9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*c3",
+   "plan": "Screen the c-file against the enemy General while keeping the e-file open for my General to capture the Marshal on move 1.",
+   "fault": false,
+   "cost": 0.0291478,
+   "seconds": 8.899303674697876,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*e8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*c3",
+   "plan": "Make c3 a height-2 tower so the enemy General on c9 cannot stack onto my c-file screen near the Marshal.",
+   "fault": false,
+   "cost": 0.0277038,
+   "seconds": 6.185206890106201,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*d8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*d2",
+   "plan": "Place a Major General on d2 to guard the Marshal's flank and support the General on e2.",
+   "fault": false,
+   "cost": 0.0279558,
+   "seconds": 6.415150880813599,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*e7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*d3",
+   "plan": "Strengthen the rank-3 screen in front of the d1 climbing tower before the Marshal climbs to tier 3.",
+   "fault": false,
+   "cost": 0.0280198,
+   "seconds": 6.431819438934326,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*c7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*f2",
+   "plan": "Place Lieutenant on f2 behind the front to guard Marshal's flank and support future diagonal attacks.",
+   "fault": false,
+   "cost": 0.0288438,
+   "seconds": 7.164407014846802,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*f7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*f3",
+   "plan": "Extend the rank-3 screen to f3 with a Lancer, protecting the Lieutenant and Marshal's flank while keeping the e-file open.",
+   "fault": false,
+   "cost": 0.0279838,
+   "seconds": 5.947329044342041,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*d7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*f1",
+   "plan": "Add a Fortress on f1 as a second low base beside the Marshal and guard the right side of my back rank.",
+   "fault": false,
+   "cost": 0.029303799999999998,
+   "seconds": 6.932134389877319,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*g7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*g3",
+   "plan": "Strengthen the right-side screen on g3 while keeping the e-file open for my General and climbing tower d1 ready.",
+   "fault": false,
+   "cost": 0.029207800000000003,
+   "seconds": 7.423652172088623,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "Y*b9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*b3",
+   "plan": "Screen the empty b-file with a Rider so enemy sliders or drops cannot raid down the left edge toward my back rank.",
+   "fault": false,
+   "cost": 0.0288198,
+   "seconds": 7.084287881851196,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*i7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "done",
+   "plan": "Finish the draft with a solid 13-piece setup and keep flexible hand pieces for drops and building towers.",
+   "fault": false,
+   "cost": 0.0329038,
+   "seconds": 8.630322217941284,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*h8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*b8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "Y*h9",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*c8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*a7",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*g8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "f2a7x",
+   "plan": "Win the free enemy Rider on a7 with the Lieutenant, then raise my Marshal next turn.",
+   "fault": false,
+   "cost": 0.0500438,
+   "seconds": 17.083099603652954,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "J*b8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a7d4",
+   "plan": "Save the attacked Lieutenant by retreating it to safe central d4, keeping material lead; climb Marshal next.",
+   "fault": false,
+   "cost": 0.043711799999999995,
+   "seconds": 13.317381858825684,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b8b7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e1d2=",
+   "plan": "Raise the Marshal to tier 2 on d2 now, then step onto the d1 tower next move for a safe tier-3 Marshal.",
+   "fault": false,
+   "cost": 0.0702078,
+   "seconds": 26.15623164176941,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "C*h7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e2e7=",
+   "plan": "Stack the General onto e7, making an uncapturable tier-2 tower that threatens e8/d8/f8 next to the enemy Marshal.",
+   "fault": false,
+   "cost": 0.0512958,
+   "seconds": 16.896998167037964,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "N*f9",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e7e8=",
+   "plan": "Stack the General onto e8 so an uncapturable tier-2 tower checks the enemy Marshal with every escape square covered, which should be mate.",
+   "fault": false,
+   "cost": 0.0471038,
+   "seconds": 13.189774990081787,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  }
+ ],
+ "seconds": 178.0,
+ "faults": 0,
+ "cost": 0.6739
+}

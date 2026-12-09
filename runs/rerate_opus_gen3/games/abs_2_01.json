@@ -1,0 +1,466 @@
+{
+ "label": "opus:medium vs abs:2 #1",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9101,
+ "white": "abs:2",
+ "black": "opus:medium",
+ "winner": "black",
+ "reason": "mate",
+ "plies": 56,
+ "play_plies": 36,
+ "final_fen": "5(fpm)3/4(ja)(ps)3/3(yjt)(na)4/1N4KJY/2g1c4/9/2P1PSPNN/2F1(Jl)F3/1CG1M1L2 w PAT2n2ryfpk advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "plan": "Place Marshal on e1 per standard safe setup, then build d1 tower and blockers.",
+   "fault": false,
+   "cost": 0.047656000000000004,
+   "seconds": 3.8222227096557617,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*c1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*f9",
+   "plan": "Start building the d1 height-2 tower (F then P) so my Marshal can climb to tier 3 safely.",
+   "fault": false,
+   "cost": 0.0217544,
+   "seconds": 5.15534520149231,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*g1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*f9",
+   "plan": "Stack a Soldier on d1 to make the height-2 climbing tower beside my Marshal.",
+   "fault": false,
+   "cost": 0.0211224,
+   "seconds": 3.3398139476776123,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*f2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*e8",
+   "plan": "Place the General on e2, on the enemy Marshal's file, blocking the e-file in front of my Marshal.",
+   "fault": false,
+   "cost": 0.022078399999999998,
+   "seconds": 3.086021661758423,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*d2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*f8",
+   "plan": "Place a cheap Soldier on d2 to block the Marshal's diagonal and serve as a climbing step.",
+   "fault": false,
+   "cost": 0.0224144,
+   "seconds": 3.4880661964416504,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*e2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*d8",
+   "plan": "Block the f2 Marshal diagonal with a Major General so the enemy Lieutenant General cannot check along it.",
+   "fault": false,
+   "cost": 0.0212704,
+   "seconds": 2.944699287414551,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*d3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*c8",
+   "plan": "Place the Lieutenant General on g2 to block the enemy General's g-file and keep an open diagonal toward the centre.",
+   "fault": false,
+   "cost": 0.026442399999999998,
+   "seconds": 5.9158289432525635,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*c3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*f7",
+   "plan": "Add a defended cheap piece on rank 3 while keeping the e-file open for my General.",
+   "fault": false,
+   "cost": 0.025642400000000003,
+   "seconds": 5.82270622253418,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*f3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*d7",
+   "plan": "Add a cheap Soldier on f3, defended by the J on f2, to build a solid rank-3 shield.",
+   "fault": false,
+   "cost": 0.0262224,
+   "seconds": 5.380182981491089,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*g3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "End the draft now with a solid, climb-ready setup and keep a big hand for flexible drops.",
+   "fault": false,
+   "cost": 0.028686399999999997,
+   "seconds": 6.9904465675354,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*e3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e9f8=",
+   "plan": "Climb the Marshal onto d2 (tier 2), then next move onto d1 for tier-3 safety.",
+   "fault": false,
+   "cost": 0.0270944,
+   "seconds": 4.609058856964111,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "J*e3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f8f9=",
+   "plan": "Climb the Marshal to tier 3 on d1, making it immune to low-tier attackers before the middlegame starts.",
+   "fault": false,
+   "cost": 0.0273544,
+   "seconds": 5.0597522258758545,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "C*b1",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "S*f8",
+   "plan": "Build a height-2 guard tower on d2 beside my tier-3 Marshal, as a base for future tier-3 attackers.",
+   "fault": false,
+   "cost": 0.0337664,
+   "seconds": 8.011553287506104,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "N*h3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8d7=",
+   "plan": "Raise my General to tier 2 on f3, making it immune to tier-1 pieces and aimed up the f-file toward their Marshal.",
+   "fault": false,
+   "cost": 0.0370744,
+   "seconds": 9.98967456817627,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "N*i3",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "J*e8",
+   "plan": "Block the open e2 diagonal next to my Marshal with a Major General and keep my structure solid before attacking.",
+   "fault": false,
+   "cost": 0.0456104,
+   "seconds": 14.361638069152832,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d3c4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "N*e7",
+   "plan": "Develop a defended Lancer on e3 to control the center while keeping my tier-3 Marshal fortress intact.",
+   "fault": false,
+   "cost": 0.0682144,
+   "seconds": 27.611305713653564,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d2c2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "A*e7",
+   "plan": "Drop the Archer onto e3 to make a tier-2 attacker that threatens the Samurai on g6 and controls the centre.",
+   "fault": false,
+   "cost": 0.045154400000000004,
+   "seconds": 15.850531578063965,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c4c5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d7e7=",
+   "plan": "Stack the General onto e3 to reach tier 3, preparing a safe e-file stack-walk (e7=) toward their Marshal.",
+   "fault": false,
+   "cost": 0.0496784,
+   "seconds": 16.76911997795105,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "R*e5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f7f6",
+   "plan": "Advance the Samurai to d4, defended by the General, to threaten the advanced Rider and shrink the enemy's drop range.",
+   "fault": false,
+   "cost": 0.0568304,
+   "seconds": 21.260892629623413,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "A*g5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f6g5x",
+   "plan": "Win the enemy Archer for free with the Samurai, removing its d3/c3 jump threats near my Marshal.",
+   "fault": false,
+   "cost": 0.0629584,
+   "seconds": 23.95357918739319,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e3g5x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "A*e8",
+   "plan": "Build a tier-2 Archer on e2 that threatens the enemy pieces on c5 and g5 while staying protected.",
+   "fault": false,
+   "cost": 0.07693040000000001,
+   "seconds": 30.03137755393982,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g5h6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "C*e8",
+   "plan": "Drop the Cannon on e2 to make a tier-3 Cannon that safely threatens the Rider on e5 and the Soldier on e7.",
+   "fault": false,
+   "cost": 0.07105840000000001,
+   "seconds": 27.492217540740967,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "K*g6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8e5x",
+   "plan": "Win the enemy Rider for free with the Cannon, keeping the tier-3 General on e3 guarding e5.",
+   "fault": false,
+   "cost": 0.0595904,
+   "seconds": 20.984317779541016,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "R*a6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c8a6x",
+   "plan": "Win the enemy Rider for free with the Lieutenant General, keeping the tier-3 General ready to take the g5 Samurai next.",
+   "fault": false,
+   "cost": 0.0649824,
+   "seconds": 24.642394304275513,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "Y*c6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e7c5x",
+   "plan": "Take the loose Samurai on g5 with the General. Nothing can recapture there, and next the General can hit the Spy on g4 from behind.",
+   "fault": false,
+   "cost": 0.0655624,
+   "seconds": 26.09618353843689,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c6d7x",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d8d7=",
+   "plan": "Pin the enemy Spy under a tier-2 J, then drop a Tactician on e2 to betray it.",
+   "fault": false,
+   "cost": 0.058970400000000006,
+   "seconds": 20.74129557609558,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "N*b6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "T*d7^1",
+   "plan": "Betray the pinned enemy Spy on f3 with a Tactician drop, winning material and building a tier-3 tower.",
+   "fault": false,
+   "cost": 0.0509024,
+   "seconds": 15.782532453536987,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "Y*i6",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a6e2=",
+   "plan": "Stack the Lieutenant General onto e8 for an untouchable tier-2 check that covers every Marshal escape square \u2014 checkmate.",
+   "fault": false,
+   "cost": 0.0694184,
+   "seconds": 25.868147611618042,
+   "retries": 0,
+   "served": "claude-opus-5-5",
+   "phase": "play"
+  }
+ ],
+ "seconds": 385.6,
+ "faults": 0,
+ "cost": 1.2344
+}
