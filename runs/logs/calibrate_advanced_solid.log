@@ -5,8 +5,8 @@
      abs:2 vs abs:2:0.5   26.0/40  draws   8  plies 152  1.5s
  abs:3:0.3 vs abs:2:0.5   34.5/40  draws   5  plies 134  10.0s
  abs:3:0.3 vs abs:2       36.0/40  draws   8  plies 125  12.5s
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-              args.agents.split(",") if args.agents else None)
+     abs:3 vs abs:2       38.5/40  draws   1  plies 91  30.0s
+        args.agents.split(",") if args.agents else None)
               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/user/gungi/python/gungi_lab/arena.py", line 82, in calibrate
     out = write() if pairs else {}
