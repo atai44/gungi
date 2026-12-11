@@ -1,0 +1,383 @@
+<title>Gungi game viewer</title>
+<meta name="claude:search" content="A replay viewer for recorded games of Gungi, the stacking strategy game: pick a match and a game, then step through it move by move on a wooden 9x9 board with round stone pieces. Hovering a piece shows its name, owner, tier, tower and how it moves, and highlights where it can go. Each move lists the player's stated plan. Similar to a chess or shogi game-record (kifu) viewer.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@800&display=swap&text=%E5%B8%A5%E5%A4%A7%E4%B8%AD%E5%B0%8F%E4%BE%8D%E6%A7%8D%E9%A6%AC%E5%BF%8D%E7%A0%A6%E5%85%B5%E7%A0%B2%E5%BC%93%E7%AD%92%E8%AC%80">
+<style>
+/* VOICE everyday: a hobby analysis tool, calm and exact
+   IDEA a game-record viewer on a real wooden board with round lacquered stones
+   PICTURE the 9x9 board itself, pieces stacked as towers, the last move and a hovered piece's reach marked on it
+   COLOUR deep green-black felt ground, honey wood board, ivory and ebony stones, vermilion for the last move, teal for stacking
+   TYPE Shippori Mincho B1 for the kanji on stones + Zen Kaku Gothic New for everything else
+   LAYOUT laptop: picker across the top, board left with hands above and below, moves panel right; phone: picker, board, controls, moves */
+:root{color-scheme:dark;--bg:#141b17;--panel:#1d2621;--line:#2f3b34;--ink:#eef0e8;--muted:#a7b0a6;--wood:#d9a85e;--wood2:#c99248;--grid:#5b3a16;--ivory:#f6f0e1;--ebony:#211d19;--red:#e5482b;--teal:#2fb3a6;--gold:#f2c14e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding-block:20px 40px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+header{display:flex;flex-wrap:wrap;align-items:end;gap:12px 24px;margin-bottom:16px}
+h1{font-size:clamp(26px,3.4vw,36px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:700}
+.pick{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 420px;justify-content:flex-end}
+select{font:inherit;font-size:15px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 10px;max-width:100%}
+#group{flex:0 1 300px}#game{flex:1 1 360px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:24px;align-items:start}
+.boardcol{display:grid;gap:10px}
+.hand{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-height:40px}
+.hand .who{font-size:13px;color:var(--muted);margin-right:6px;white-space:nowrap}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:13px;color:var(--muted)}
+.chip .stone{width:30px;height:30px;font-size:16px;position:static}
+.boardbox{position:relative;width:100%;max-width:min(640px,72svh);justify-self:center;aspect-ratio:1;padding:4.2% 4.2% 6% 6%;background:linear-gradient(135deg,var(--wood),var(--wood2));border-radius:10px;box-shadow:inset 0 0 0 2px #00000030}
+.files,.ranks{position:absolute;display:flex;font-size:12px;color:#4a2e10;font-weight:700}
+.files{left:6%;right:4.2%;bottom:1%;justify-content:space-around}
+.ranks{top:4.2%;bottom:6%;left:1.2%;flex-direction:column;justify-content:space-around}
+#board{display:grid;grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(9,1fr);width:100%;height:100%;border:2px solid var(--grid)}
+.cell{position:relative;border:1px solid #5b3a1688;display:grid;place-items:center;cursor:default}
+.cell.last{background:#e5482b40}
+.cell.from{background:#e5482b22}
+.cell.reach-move::after{content:"";position:absolute;width:22%;height:22%;border-radius:50%;background:#1a120880}
+.cell.reach-capture::after,.cell.reach-stack::after,.cell.reach-both::after{content:"";position:absolute;inset:6%;border-radius:50%;border:3px solid var(--red)}
+.cell.reach-stack::after{border-color:var(--teal)}
+.cell.reach-both::after{border-color:var(--red);box-shadow:inset 0 0 0 3px var(--teal)}
+.cell.focus{outline:3px solid var(--gold);outline-offset:-3px}
+.tower{position:absolute;inset:0;display:grid;place-items:center}
+.stone{position:absolute;width:78%;height:78%;border-radius:50%;display:grid;place-items:center;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:clamp(13px,3.1vw,26px);line-height:1}
+.stone.w{background:radial-gradient(circle at 35% 30%,#fffdf6,var(--ivory) 55%,#d9cfb6);color:#1b1712;box-shadow:0 2px 0 #9c8f72,0 3px 5px #0006}
+.stone.b{background:radial-gradient(circle at 35% 30%,#4a433b,var(--ebony) 60%);color:#f3ead6;box-shadow:0 2px 0 #000,0 3px 5px #0008}
+.stone.under{width:78%;height:78%;filter:brightness(.8)}
+.tier{position:absolute;right:2%;bottom:2%;font:700 11px/1 "Zen Kaku Gothic New",sans-serif;background:var(--gold);color:#2b1d05;border-radius:9px;padding:2px 5px;z-index:3}
+.status{min-height:48px;font-size:15px}
+.status b{font-weight:700}
+.status .plan{color:var(--muted);display:block;margin-top:2px}
+.side{display:grid;gap:12px;position:sticky;top:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+.players{display:grid;gap:6px}
+.pl{display:flex;align-items:center;gap:8px}
+.dot{width:14px;height:14px;border-radius:50%;flex:none}
+.dot.w{background:var(--ivory)}.dot.b{background:var(--ebony);border:1px solid #6b6156}
+.result{margin-top:8px;color:var(--gold);font-weight:700}
+.meta{color:var(--muted);font-size:13px}
+.controls{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+button{font:inherit;font-size:15px;color:var(--ink);background:#26322b;border:1px solid var(--line);border-radius:8px;min-width:44px;min-height:40px;padding:0 10px;cursor:pointer}
+button:hover{background:#2f3d35}button:active{background:#38483f}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+button[aria-pressed=true]{background:var(--teal);color:#062320}
+input[type=range]{width:100%;accent-color:var(--red)}
+.ply{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px;white-space:nowrap}
+#moves{max-height:min(56svh,520px);overflow-y:auto;padding:0;margin:0;list-style:none}
+#moves li{display:grid;grid-template-columns:3.2em 14px minmax(0,1fr);gap:6px;padding:6px 8px;border-radius:6px;cursor:pointer;align-items:baseline}
+#moves li:hover{background:#26322b}
+#moves li.cur{background:#3a2a1c;box-shadow:inset 3px 0 0 var(--red)}
+#moves li .n{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}
+#moves li .mv{font-weight:700}
+#moves li .pl2{display:block;color:var(--muted);font-size:13px;font-weight:400}
+#moves .sect{display:block;padding:8px 8px 2px;color:var(--gold);font-size:13px;font-weight:700;cursor:default}
+#moves .sect:hover{background:none}
+#tip{position:fixed;z-index:20;max-width:320px;background:#0e1310f2;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px;pointer-events:none;box-shadow:0 8px 24px #000a}
+#tip h3{margin:0 0 4px;font-size:16px}
+#tip .k{font-family:"Shippori Mincho B1",serif;font-weight:800;margin-left:4px}
+#tip p{margin:6px 0 0}
+#tip .tw{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+#tip .tw span{border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:13px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+#loading{padding:40px 0;color:var(--muted)}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.side{position:static}.boardbox{max-width:100%}}
+@media(max-width:600px){header{align-items:start}.pick{justify-content:stretch}#group,#game{flex:1 1 100%}#moves{max-height:50svh}}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Gungi game viewer</h1>
+    <div class="pick">
+      <select id="group" aria-label="Match"></select>
+      <select id="game" aria-label="Game"></select>
+    </div>
+  </header>
+  <div id="loading">Loading games…</div>
+  <div class="main" id="app" hidden>
+    <div class="boardcol">
+      <div class="hand" id="handTop"></div>
+      <div class="boardbox">
+        <div id="board" role="grid" aria-label="Board"></div>
+        <div class="files" id="files"></div>
+        <div class="ranks" id="ranks"></div>
+      </div>
+      <div class="hand" id="handBot"></div>
+      <div class="status" id="status" aria-live="polite"></div>
+    </div>
+    <div class="side">
+      <div class="card">
+        <div class="players" id="players"></div>
+        <div class="result" id="result"></div>
+        <div class="meta" id="meta"></div>
+      </div>
+      <div class="card" style="display:grid;gap:10px">
+        <div class="controls">
+          <button id="first" title="Start (Home)" aria-label="Start">⏮</button>
+          <button id="prev" title="Back (←)" aria-label="Back">◀</button>
+          <button id="play" title="Play / pause (space)" aria-pressed="false">Play</button>
+          <button id="next" title="Forward (→)" aria-label="Forward">▶</button>
+          <button id="last" title="End (End)" aria-label="End">⏭</button>
+          <button id="flip" title="Flip the board" aria-pressed="false">Flip</button>
+          <span class="ply" id="plyText"></span>
+        </div>
+        <input type="range" id="slider" min="0" max="0" value="0" aria-label="Move">
+        <div class="legend"><span><i style="background:#1a120880"></i>move</span><span><i style="border:3px solid var(--red)"></i>capture</span><span><i style="border:3px solid var(--teal)"></i>stack</span><span><i style="background:#e5482b66"></i>last move</span></div>
+      </div>
+      <div class="card" style="padding:6px"><ol id="moves"></ol></div>
+    </div>
+  </div>
+</div>
+<div id="tip" hidden></div>
+
+<script src="core.js"></script>
+<script>
+{
+  const G = window.GungiCore;
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const COLOR = { w: 'White', b: 'Black' };
+  const REASON = { mate: 'mate (no safe move)', capture: 'Marshal captured', repetition: 'fourfold repetition', ply_limit: 'move limit', insufficient: 'bare Marshals' };
+  let games = [], game = null, states = [], infos = [], ply = 0, flipped = false, timer = null, pinned = null;
+
+  function buildStates(g) {
+    states = [G.parseFen(g.init)]; infos = [null];
+    for (const [, mv] of g.moves) { const r = G.apply(states[states.length - 1], mv); states.push(r.pos); infos.push(r.info); }
+  }
+
+  function owner(c) { return c === 'w' ? game.white : game.black; }
+
+  function stoneHTML(p, cls = '') { return `<div class="stone ${p.color} ${cls}">${G.ROLE[p.role].k}</div>`; }
+
+  function towerHTML(t) {
+    const n = t.length; let h = '';
+    t.forEach((p, i) => {
+      const lift = (i - (n - 1)) * -7 - (n - 1) * 3.5;  // lower stones peek out below the top one
+      h += `<div class="stone ${p.color}${i < n - 1 ? ' under' : ''}" style="transform:translateY(${lift}%);z-index:${i + 1}">${i === n - 1 ? G.ROLE[p.role].k : ''}</div>`;
+    });
+    if (n > 1) h += `<span class="tier">${n}</span>`;
+    return `<div class="tower">${h}</div>`;
+  }
+
+  function cellIndex(s) { return flipped ? 80 - s : s; }
+  function squareAt(i) {  // grid position i (row-major from top-left) -> square
+    const row = Math.floor(i / 9), col = i % 9;
+    const s = (8 - row) * 9 + col;
+    return flipped ? 80 - s : s;
+  }
+
+  function drawBoard() {
+    const p = states[ply], info = infos[ply];
+    const last = new Set(), from = new Set();
+    if (info && info.mv.kind !== 'done') { last.add(info.mv.to); if (info.mv.kind === 'move') from.add(info.mv.from); }
+    let h = '';
+    for (let i = 0; i < 81; i++) {
+      const s = squareAt(i), t = p.board[s];
+      const cls = ['cell', last.has(s) ? 'last' : '', from.has(s) ? 'from' : ''].join(' ');
+      h += `<div class="${cls}" data-sq="${s}" role="gridcell" aria-label="${G.name(s)}${t.length ? ': ' + t.map((x) => COLOR[x.color] + ' ' + G.ROLE[x.role].name).join(', ') : ''}">${t.length ? towerHTML(t) : ''}</div>`;
+    }
+    $('board').innerHTML = h;
+    $('files').innerHTML = [...'abcdefghi'].map((c) => `<span>${c}</span>`)[flipped ? 'reverse' : 'slice']().join('');
+    $('ranks').innerHTML = [9, 8, 7, 6, 5, 4, 3, 2, 1].map((n) => `<span>${n}</span>`)[flipped ? 'reverse' : 'slice']().join('');
+    const handRow = (c) => {
+      const items = G.ROLES.filter((r) => p.hands[c][r.l] > 0)
+        .map((r) => `<span class="chip" data-hand="${c}${r.l}">${stoneHTML({ role: r.l, color: c })}×${p.hands[c][r.l]}</span>`).join('');
+      return `<span class="who"><span class="dot ${c}" style="display:inline-block;vertical-align:-2px;margin-right:5px"></span>${esc(owner(c))} · in hand</span>${items || '<span class="chip">none</span>'}`;
+    };
+    $('handTop').innerHTML = handRow(flipped ? 'w' : 'b');
+    $('handBot').innerHTML = handRow(flipped ? 'b' : 'w');
+    if (pinned !== null) showReach(pinned);
+  }
+
+  function describeMove(k) {
+    const [c, mv, plan] = game.moves[k - 1], info = infos[k], m = info.mv;
+    const who = `${COLOR[c === 'w' ? 'w' : 'b']} · ${esc(owner(c === 'w' ? 'w' : 'b'))}`;
+    let what;
+    if (m.kind === 'done') what = 'declares the draft done';
+    else {
+      const role = G.ROLE[info.role].name;
+      if (m.kind === 'drop') what = `places ${role} on ${G.name(m.to)}`;
+      else what = `${role} ${G.name(m.from)} → ${G.name(m.to)}`;
+      if (info.captured.length) what += `, capturing ${info.captured.map((r) => G.ROLE[r].name).join(' and ')}`;
+      else if (m.action === 'stack' || (m.kind === 'drop' && states[k].board[m.to].length > 1)) what += `, stacking to tier ${states[k].board[m.to].length}`;
+      if (info.betrayed.length) what += `, betraying ${info.betrayed.map((r) => G.ROLE[r].name).join(' and ')}`;
+    }
+    return `<b>${who}</b>: ${what} <span class="meta">(${esc(mv)})</span>${plan ? `<span class="plan">Plan: ${esc(plan)}</span>` : ''}`;
+  }
+
+  function render() {
+    drawBoard();
+    const n = game.moves.length;
+    $('slider').max = n; $('slider').value = ply;
+    const draftEnd = states.findIndex((s) => s.phase === 'play');
+    const playNo = draftEnd >= 0 && ply > draftEnd ? ply - draftEnd : 0;
+    $('plyText').textContent = ply === 0 ? `Start · ${n} moves` : `Move ${ply} / ${n}${playNo ? ` · play ${playNo}` : ' · draft'}`;
+    $('status').innerHTML = ply === 0 ? (states[0].phase === 'draft' ? 'Empty board: the game begins with the draft, where each side places pieces in its own first three ranks.' : 'Starting position.') : describeMove(ply);
+    if (ply === n) $('status').innerHTML += `<span class="plan" style="color:var(--gold)">${esc(resultText())}</span>`;
+    document.querySelectorAll('#moves li[data-k]').forEach((li) => li.classList.toggle('cur', Number(li.dataset.k) === ply));
+    const cur = document.querySelector('#moves li.cur'), box = $('moves');
+    if (cur) {
+      const top = cur.offsetTop - box.offsetTop, bottom = top + cur.offsetHeight;
+      if (top < box.scrollTop) box.scrollTop = top - 8;
+      else if (bottom > box.scrollTop + box.clientHeight) box.scrollTop = bottom - box.clientHeight + 8;
+    }
+  }
+
+  function resultText() {
+    if (!game.winner) return `Draw by ${REASON[game.reason] || game.reason}.`;
+    const c = game.winner[0];
+    return `${COLOR[c]} (${owner(c)}) wins by ${REASON[game.reason] || game.reason}.`;
+  }
+
+  function loadGame(id, keepPly) {
+    game = games.find((g) => g.id === id) || games[0];
+    $('group').value = game.group; fillGames(); $('game').value = game.id;
+    buildStates(game);
+    ply = keepPly ? Math.min(ply, game.moves.length) : 0; pinned = null; hideTip();
+    $('players').innerHTML = ['w', 'b'].map((c) => `<div class="pl"><span class="dot ${c}"></span><span>${COLOR[c]}: <b>${esc(owner(c))}</b></span></div>`).join('');
+    $('result').textContent = resultText();
+    const draftEnd = states.findIndex((s) => s.phase === 'play');
+    $('meta').textContent = `${game.mode[0].toUpperCase() + game.mode.slice(1)} rules · ${draftEnd > 0 ? draftEnd + ' draft moves, ' : ''}${game.moves.length - Math.max(draftEnd, 0)} play moves · ${game.file}`;
+    let h = '', sect = '';
+    game.moves.forEach(([c, mv, plan], i) => {
+      const s = states[i].phase === 'draft' ? 'Draft' : 'Play';
+      if (s !== sect) { h += `<li class="sect">${s}</li>`; sect = s; }
+      h += `<li data-k="${i + 1}"><span class="n">${i + 1}</span><span class="dot ${c}"></span><span><span class="mv">${esc(mv)}</span>${plan ? `<span class="pl2">${esc(plan)}</span>` : ''}</span></li>`;
+    });
+    $('moves').innerHTML = h; $('moves').scrollTop = 0;
+    try { history.replaceState(null, '', '#' + game.id); } catch (e) { /* ignore */ }
+    render();
+  }
+
+  function fillGroups() {
+    const groups = [...new Set(games.map((g) => g.group))];
+    $('group').innerHTML = groups.map((g) => `<option>${esc(g)}</option>`).join('');
+  }
+  function fillGames() {
+    const list = games.filter((g) => g.group === $('group').value);
+    $('game').innerHTML = list.map((g) => {
+      const res = g.winner ? `${g.winner === 'white' ? 'White' : 'Black'} won` : 'draw';
+      return `<option value="${g.id}">#${g.n} · ${esc(g.white)} vs ${esc(g.black)} · ${res}, ${g.moves.length} moves</option>`;
+    }).join('');
+  }
+
+  function go(k) { ply = Math.max(0, Math.min(game.moves.length, k)); render(); }
+  function stop() { clearInterval(timer); timer = null; $('play').textContent = 'Play'; $('play').setAttribute('aria-pressed', 'false'); }
+  function toggle() {
+    if (timer) return stop();
+    if (ply >= game.moves.length) ply = 0;
+    $('play').textContent = 'Pause'; $('play').setAttribute('aria-pressed', 'true');
+    timer = setInterval(() => { if (ply >= game.moves.length) stop(); else go(ply + 1); }, 700);
+  }
+
+  // Hover / tap information on a piece.
+  function showReach(s) {
+    document.querySelectorAll('#board .cell').forEach((el) => el.classList.remove('reach-move', 'reach-capture', 'reach-stack', 'reach-both', 'focus'));
+    const cell = document.querySelector(`#board .cell[data-sq="${s}"]`);
+    if (!cell || !states[ply].board[s].length) return [];
+    cell.classList.add('focus');
+    const r = G.reach(states[ply], s);
+    for (const x of r) {
+      const el = document.querySelector(`#board .cell[data-sq="${x.sq}"]`);
+      el.classList.add(x.act === 'move' ? 'reach-move' : x.act === 'stack' ? 'reach-stack' : x.act === 'capture' ? 'reach-capture' : 'reach-both');
+    }
+    return r;
+  }
+  function clearReach() { document.querySelectorAll('#board .cell').forEach((el) => el.classList.remove('reach-move', 'reach-capture', 'reach-stack', 'reach-both', 'focus')); }
+
+  function tipForSquare(s) {
+    const t = states[ply].board[s]; const p = G.top(t); const tier = t.length;
+    const r = showReach(s);
+    const count = (a) => r.filter((x) => x.act.split('/').includes(a)).length;
+    const parts = [count('move') && `${count('move')} to move`, count('capture') && `${count('capture')} to capture`, count('stack') && `${count('stack')} to stack on`].filter(Boolean);
+    return `<h3>${G.ROLE[p.role].name}<span class="k">${G.ROLE[p.role].k}</span></h3>
+      <div class="meta">${COLOR[p.color]} · ${esc(owner(p.color))} · on ${G.name(s)}, tier ${tier}${tier > 1 ? ' (top of a ' + tier + '-high tower)' : ''}</div>
+      ${tier > 1 ? `<div class="tw">${t.map((x, i) => `<span>${i + 1}. ${COLOR[x.color]} ${G.ROLE[x.role].name}</span>`).join('')}</div><p class="meta">Only the top piece can move. A tower of ${tier} can only be captured or stacked on by a piece at tier ${tier} or higher.</p>` : ''}
+      <p>${esc(G.describe(p.role, tier))}</p>
+      <p class="meta">${parts.length ? 'Can go to ' + parts.join(', ') + ' squares (marked). Moves that would leave its own Marshal capturable are not filtered out.' : 'No squares to go to right now.'}</p>`;
+  }
+  function tipForHand(c, role) {
+    return `<h3>${G.ROLE[role].name}<span class="k">${G.ROLE[role].k}</span></h3>
+      <div class="meta">${COLOR[c]} · ${esc(owner(c))} · ${states[ply].hands[c][role]} in hand</div>
+      <p>${esc(G.describe(role, 1))}</p>
+      <p class="meta">Pieces in hand can be dropped instead of moving: onto an empty square or one of the owner's own towers, no further forward than the owner's most advanced piece.</p>`;
+  }
+  function placeTip(html, x, y) {
+    const tip = $('tip'); tip.innerHTML = html; tip.hidden = false;
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    let left = x + 16, top = y + 16;
+    if (left + w > innerWidth - 8) left = Math.max(8, x - w - 16);
+    if (top + h > innerHeight - 8) top = Math.max(8, y - h - 16);
+    tip.style.left = left + 'px'; tip.style.top = top + 'px';
+  }
+  function hideTip() { $('tip').hidden = true; clearReach(); }
+
+  $('board').addEventListener('pointermove', (e) => {
+    if (e.pointerType === 'touch' || pinned !== null) return;
+    const cell = e.target.closest('.cell'); if (!cell) return hideTip();
+    const s = Number(cell.dataset.sq);
+    if (!states[ply].board[s].length) return hideTip();
+    placeTip(tipForSquare(s), e.clientX, e.clientY);
+  });
+  $('board').addEventListener('pointerleave', () => { if (pinned === null) hideTip(); });
+  $('board').addEventListener('click', (e) => {
+    const cell = e.target.closest('.cell'); if (!cell) return;
+    const s = Number(cell.dataset.sq);
+    if (!states[ply].board[s].length || pinned === s) { pinned = null; hideTip(); return; }
+    pinned = s; const rect = cell.getBoundingClientRect();
+    placeTip(tipForSquare(s), rect.right, rect.top);
+  });
+  document.addEventListener('click', (e) => { if (pinned !== null && !e.target.closest('#board')) { pinned = null; hideTip(); } });
+  for (const id of ['handTop', 'handBot']) {
+    $(id).addEventListener('pointermove', (e) => {
+      const chip = e.target.closest('[data-hand]'); if (!chip) { $('tip').hidden = true; return; }
+      placeTip(tipForHand(chip.dataset.hand[0], chip.dataset.hand[1]), e.clientX, e.clientY);
+    });
+    $(id).addEventListener('pointerleave', () => { $('tip').hidden = true; });
+  }
+
+  $('first').onclick = () => { stop(); go(0); };
+  $('prev').onclick = () => { stop(); go(ply - 1); };
+  $('next').onclick = () => { stop(); go(ply + 1); };
+  $('last').onclick = () => { stop(); go(game.moves.length); };
+  $('play').onclick = toggle;
+  $('flip').onclick = () => { flipped = !flipped; $('flip').setAttribute('aria-pressed', String(flipped)); render(); };
+  $('slider').oninput = (e) => { stop(); go(Number(e.target.value)); };
+  $('moves').addEventListener('click', (e) => { const li = e.target.closest('li[data-k]'); if (li) { stop(); go(Number(li.dataset.k)); } });
+  $('group').onchange = () => { fillGames(); stop(); loadGame($('game').value); };
+  $('game').onchange = () => { stop(); loadGame($('game').value); };
+  document.addEventListener('keydown', (e) => {
+    if (!game || e.target.closest('select,input')) return;
+    if (e.key === 'ArrowRight') { stop(); go(ply + 1); e.preventDefault(); }
+    else if (e.key === 'ArrowLeft') { stop(); go(ply - 1); e.preventDefault(); }
+    else if (e.key === 'Home') { stop(); go(0); e.preventDefault(); }
+    else if (e.key === 'End') { stop(); go(game.moves.length); e.preventDefault(); }
+    else if (e.key === ' ') { toggle(); e.preventDefault(); }
+    else if (e.key === 'Escape') { pinned = null; hideTip(); }
+  });
+  addEventListener('hashchange', () => { const id = location.hash.slice(1); if (game && id && id !== game.id) loadGame(id); });
+
+  async function boot() {
+    try {
+      const res = await fetch('games.json');
+      const reader = res.body.getReader(); const chunks = []; let got = 0;
+      for (;;) {
+        const { done, value } = await reader.read(); if (done) break;
+        chunks.push(value); got += value.length;
+        $('loading').textContent = `Loading games… ${(got / 1e6).toFixed(1)} MB`;
+      }
+      const text = new TextDecoder().decode(await new Blob(chunks).arrayBuffer());
+      games = JSON.parse(text);
+    } catch (err) {
+      $('loading').textContent = 'Could not load the game records (games.json).';
+      return;
+    }
+    $('loading').hidden = true; $('app').hidden = false;
+    fillGroups();
+    const wanted = location.hash.slice(1);
+    const start = games.find((g) => g.id === wanted) || games.find((g) => g.group === 'Opus vs Fable') || games[0];
+    loadGame(start.id);
+  }
+  boot();
+}
+</script>

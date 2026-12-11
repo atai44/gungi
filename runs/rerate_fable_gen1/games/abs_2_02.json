@@ -1,0 +1,346 @@
+{
+ "label": "fable:medium vs abs:2 #2",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9202,
+ "white": "fable:medium",
+ "black": "abs:2",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 44,
+ "play_plies": 13,
+ "final_fen": "1y1(nLY)2gy1/1(al)nf(jGm)fna1/1cpspspjr/9/9/9/9/3N(PP)N3/3(PJ)MP3 b J2SN2RY2FC2AKTpkt advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "plan": "Start the playbook draft by placing the Marshal on e1, to be surrounded by 2-towers.",
+   "fault": false,
+   "cost": 0.017659,
+   "seconds": 2.1397013664245605,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*e2",
+   "plan": "Start the playbook draft by building the e2 tower in front of the Marshal.",
+   "fault": false,
+   "cost": 0.0177062,
+   "seconds": 3.5324347019195557,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*g9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*e2",
+   "plan": "Continue the fixed draft by stacking a second Soldier on e2 to build the Marshal's future tier-3 tower.",
+   "fault": false,
+   "cost": 0.0386314,
+   "seconds": 1.9555566310882568,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*f8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*d2",
+   "plan": "Continue the fixed draft by placing the Lancer on d2 as the base for the General's tower.",
+   "fault": false,
+   "cost": 0.0385034,
+   "seconds": 1.8781492710113525,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*d8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*d2",
+   "plan": "Continue the planned draft by stacking the General on the d2 Lancer to form an armoured 2-tower.",
+   "fault": false,
+   "cost": 0.0387274,
+   "seconds": 1.762047529220581,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*e8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*f2",
+   "plan": "Continue the playbook draft by placing a Lancer on f2 as the base for the Lieutenant General tower.",
+   "fault": false,
+   "cost": 0.0392874,
+   "seconds": 1.9856493473052979,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*c9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*f2",
+   "plan": "Continue the playbook draft by stacking the Lieutenant General on f2 so no height-1 piece sits beside the Marshal.",
+   "fault": false,
+   "cost": 0.0396634,
+   "seconds": 2.140673875808716,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*c7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*d1",
+   "plan": "Continue the playbook draft by placing a Soldier on d1 as the base of a 2-tower beside the Marshal.",
+   "fault": false,
+   "cost": 0.0393034,
+   "seconds": 2.045233964920044,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*e7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*d1",
+   "plan": "Continue the playbook draft by stacking the Major General on d1 to make it a 2-tower.",
+   "fault": false,
+   "cost": 0.0391914,
+   "seconds": 1.8109760284423828,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*g7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*f1",
+   "plan": "Place the last draft piece, a Soldier on f1, as the Marshal's stepping stone toward the tier-3 tower on e2.",
+   "fault": false,
+   "cost": 0.039751400000000006,
+   "seconds": 2.112177848815918,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*d7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "done",
+   "plan": "Draft set is complete per playbook; finish drafting and keep the remaining pieces in hand for later drops.",
+   "fault": false,
+   "cost": 0.0407994,
+   "seconds": 2.7560129165649414,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*f7",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*b8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*h8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "Y*h9",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*a7",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*c8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*g8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "Y*b9",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*i7",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "f2a7x",
+   "plan": "Take the undefended Rider on a7 with the Lieutenant for free, then climb the Marshal to tier 3 over the next moves.",
+   "fault": false,
+   "cost": 0.0673514,
+   "seconds": 8.97870683670044,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "C*b7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a7b8=",
+   "plan": "Save the attacked Lieutenant General by stacking on the b8 archer at tier 2, pinning it and threatening the enemy Lieutenant General on c9.",
+   "fault": false,
+   "cost": 0.11292740000000001,
+   "seconds": 22.521554708480835,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "J*h7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "b8c9=",
+   "plan": "Stack L on the enemy L at c9 with check, pinning it, then top the tower up to tier 3 with a drop.",
+   "fault": false,
+   "cost": 0.1327274,
+   "seconds": 27.316620111465454,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "N*d9",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "c9d9=",
+   "plan": "Check the Marshal from an armoured 2-tower on d9, forcing it to f8, then build the smother with drops on rank 9.",
+   "fault": false,
+   "cost": 0.1108074,
+   "seconds": 21.212797164916992,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e9f8=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d2d7=",
+   "plan": "Dive the General onto d7 as an armoured tier-2 tower guarding e8 and f9, preparing the Lieutenant General's supported check on e8.",
+   "fault": false,
+   "cost": 0.2091514,
+   "seconds": 49.07690477371216,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c9b8=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d7e8=",
+   "plan": "Stack General on e8 with check, guarded by the Lieutenant General, forcing the enemy Marshal off its fortress toward g9 or g7.",
+   "fault": false,
+   "cost": 0.24412739999999997,
+   "seconds": 61.647701025009155,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f8e8=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "Y*d9",
+   "plan": "Drop Spy on d9 for tier-3 check on the pinned Marshal; it cannot move or capture without uncovering my General.",
+   "fault": false,
+   "cost": 0.12361540000000001,
+   "seconds": 24.218812227249146,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  }
+ ],
+ "seconds": 239.2,
+ "faults": 0,
+ "cost": 1.3899
+}

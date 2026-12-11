@@ -1,0 +1,586 @@
+{
+ "label": "fable:medium vs abs:4 #0",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9014,
+ "white": "fable:medium",
+ "black": "abs:4",
+ "winner": "white",
+ "reason": "mate",
+ "plies": 74,
+ "play_plies": 43,
+ "final_fen": "1yl3gyc/k1n(fjG)fpna1/1jps(AAY)1pnr/2a1s4/1R(FSR)3(SK)2/1m7/9/N2N(PPM)(NLC)3/3(PJ)1(PJ)3 b YFT advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "plan": "Start the playbook draft by placing the Marshal on e1, to be surrounded by 2-towers.",
+   "fault": false,
+   "cost": 0.092432,
+   "seconds": 2.999805450439453,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*e2",
+   "plan": "Follow the playbook draft by starting the e2 soldier tower in front of the Marshal.",
+   "fault": false,
+   "cost": 0.0376794,
+   "seconds": 2.320443868637085,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*d8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*e2",
+   "plan": "Continue the playbook draft by stacking a second Soldier on e2, building the Marshal's future tier-3 tower.",
+   "fault": false,
+   "cost": 0.0391114,
+   "seconds": 2.2210865020751953,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*e8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*d2",
+   "plan": "Continue the fixed draft by placing the Lancer on d2 as the base of the General's tower.",
+   "fault": false,
+   "cost": 0.0393434,
+   "seconds": 2.5242056846618652,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*g9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*d2",
+   "plan": "Continue the playbook draft by stacking the General on the d2 Lancer to form an armoured 2-tower.",
+   "fault": false,
+   "cost": 0.0389354,
+   "seconds": 2.3450074195861816,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*c9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*f2",
+   "plan": "Continue the fixed draft by placing the Lancer on f2, the base of the second 2-tower beside the Marshal.",
+   "fault": false,
+   "cost": 0.0400794,
+   "seconds": 2.275737762451172,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*f8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*f2",
+   "plan": "Continue the playbook draft by stacking the Lieutenant General on f2 to make an armoured 2-tower.",
+   "fault": false,
+   "cost": 0.039423400000000004,
+   "seconds": 2.0805916786193848,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*c7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*d1",
+   "plan": "Continue the playbook draft by placing a Soldier on d1 as the base of a 2-tower beside the Marshal.",
+   "fault": false,
+   "cost": 0.042183399999999996,
+   "seconds": 2.6853766441345215,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*f7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*d1",
+   "plan": "Continue the playbook draft by stacking the Major General on d1 to make it a 2-tower.",
+   "fault": false,
+   "cost": 0.0389114,
+   "seconds": 2.208573818206787,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*g7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*f1",
+   "plan": "Finish the planned draft by placing the Soldier on f1 as the Marshal's step, then say done next turn.",
+   "fault": false,
+   "cost": 0.039791400000000005,
+   "seconds": 2.1378695964813232,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*d7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "done",
+   "plan": "Draft is complete per playbook; end it and keep the remaining pieces in hand for drops.",
+   "fault": false,
+   "cost": 0.039631400000000004,
+   "seconds": 2.3907313346862793,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*e7",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "Y*h9",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*h8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*a7",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*b8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*g8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*c8",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*i7",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "Y*b9",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "f2a7x",
+   "plan": "Take the undefended Rider on a7 with the Lieutenant General for free, then return to stacking the Marshal to tier 3.",
+   "fault": false,
+   "cost": 0.0611514,
+   "seconds": 7.4159650802612305,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "J*b8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "a7f2=",
+   "plan": "Retreat the threatened Lieutenant General onto the f2 Lancer, restoring the home 2-tower before lifting the Marshal to tier 3.",
+   "fault": false,
+   "cost": 0.0803354,
+   "seconds": 12.571254968643188,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b8b7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e1f1=",
+   "plan": "Raise the Marshal onto the f1 tower, heading for tier 3 on e2 as the playbook prescribes.",
+   "fault": false,
+   "cost": 0.049351400000000004,
+   "seconds": 3.8178834915161133,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "C*i9",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f1e2=",
+   "plan": "Stack the Marshal on e2 to reach tier 3, where only a tier-3 piece can capture it.",
+   "fault": false,
+   "cost": 0.0476314,
+   "seconds": 2.862091302871704,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "K*a8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "J*f1",
+   "plan": "Re-top the f1 step so every home tower is height 2, then begin the G dive up the d-file.",
+   "fault": false,
+   "cost": 0.0699754,
+   "seconds": 9.58197021484375,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "N*h7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d2d7=",
+   "plan": "Dive the General up the d-file and stack on the d7 samurai as an armoured tier-2 outpost extending my drop zone.",
+   "fault": false,
+   "cost": 0.0751594,
+   "seconds": 10.613270044326782,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e9f9",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d7e7=",
+   "plan": "Stack General on e7 to threaten f8 smother mate against the tier-1 Marshal next move.",
+   "fault": false,
+   "cost": 0.13307940000000001,
+   "seconds": 27.559196949005127,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e8d8=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e7d8=",
+   "plan": "Stack the General onto d8 as an uncapturable tier-3 tower, pinning j and f and covering e8/e9 for later mating drops.",
+   "fault": false,
+   "cost": 0.1124074,
+   "seconds": 21.444475173950195,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "b8c6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "A*e5",
+   "plan": "Drop Archer on a safe square to threaten Axe7 with check, keeping the tier-3 General anchored on d8.",
+   "fault": false,
+   "cost": 0.2323594,
+   "seconds": 58.0523567199707,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f8f7=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "A*e5",
+   "plan": "Stack a second Archer on e5 to make a tier-2 archer threatening the f7 fortress tower, the key defender of their Marshal.",
+   "fault": false,
+   "cost": 0.19890339999999998,
+   "seconds": 47.72655987739563,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f7e8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e5e8=",
+   "plan": "Stack archer on e8 to build an armoured tower so the General can stack there next at tier 3 with check.",
+   "fault": false,
+   "cost": 0.22639939999999997,
+   "seconds": 55.4108772277832,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f9g8=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e5e7x",
+   "plan": "Win the e7 soldier safely with the Archer, covering f9 next to the enemy Marshal while the tier-3 General stays armoured on d8.",
+   "fault": false,
+   "cost": 0.1477514,
+   "seconds": 31.279449224472046,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "T*f8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "S*g5",
+   "plan": "Start a tower on g5 so a Musketeer or Cannon dropped on top next can jump onto the enemy Marshal at g8.",
+   "fault": false,
+   "cost": 0.19274339999999998,
+   "seconds": 44.70322132110596,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f8e7=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e8e7x",
+   "plan": "Capture the intruding Tactician with the Archer, freeing my pinned Archer and keeping both advanced towers safe from tier-1 pieces.",
+   "fault": false,
+   "cost": 0.13491940000000002,
+   "seconds": 26.83551836013794,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g8g7=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "Y*e7",
+   "plan": "Drop Spy on e7 at tier 3 to threaten the General on g9 and guard g5 for a Musketeer check on the Marshal.",
+   "fault": false,
+   "cost": 0.16494340000000002,
+   "seconds": 37.015790939331055,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "P*f8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "K*g5",
+   "plan": "Drop Musketeer on g5 for an unblockable tier-2 check, guarded by the Spy, forcing the enemy Marshal off its tower.",
+   "fault": false,
+   "cost": 0.23927139999999997,
+   "seconds": 58.319416761398315,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g7f7=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "C*f2",
+   "plan": "Drop the Cannon on f2 for a tier-3 check on f7, forcing the Marshal down to tier 1 in the open for a drop hunt.",
+   "fault": false,
+   "cost": 0.23689539999999998,
+   "seconds": 61.07126212120056,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f7d5",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "F*c5",
+   "plan": "Fortress check on c5 forces the Marshal to e6, then N*e4 delivers mate with every flight covered.",
+   "fault": false,
+   "cost": 0.30089540000000004,
+   "seconds": 77.10001945495605,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d5c6=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "S*c5",
+   "plan": "Drop Samurai on c5 to check the tier-2 Marshal from a Spy-guarded tower and drive it from the centre.",
+   "fault": false,
+   "cost": 0.1397034,
+   "seconds": 30.10736608505249,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "c6a4",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "R*c5",
+   "plan": "Drop Rider on the c5 tower (tier 3) to cover a5 and b5, boxing the enemy Marshal in for follow-up drop checks.",
+   "fault": false,
+   "cost": 0.1386154,
+   "seconds": 29.702821969985962,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f7e6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "N*a2",
+   "plan": "Check with the Lancer to force the Marshal to b4, then drop the Spy on c3 for mate.",
+   "fault": false,
+   "cost": 0.2271114,
+   "seconds": 53.75073528289795,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "a4b4",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "R*b5",
+   "plan": "Drop the Rider on b5 for checkmate: guarded by the c5 Rider, with all flight squares covered by the a2 Lancer and both Riders.",
+   "fault": false,
+   "cost": 0.0919114,
+   "seconds": 14.196155309677124,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  }
+ ],
+ "seconds": 797.9,
+ "faults": 0,
+ "cost": 3.789
+}

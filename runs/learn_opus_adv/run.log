@@ -47,3 +47,14 @@ gen 4 abs:3 #3 interrupted: RuntimeError: claude call failed after 8 attempts: R
 gen 4 abs:4 #1 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 1am (UTC)
 gen 4 abs:3 #1 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 1am (UTC)
 stopped: rerun the same command to resume
+gen 4 vs abs:2 #0: 1.0 (mate, 87 play moves, $3.73)
+gen 4 vs abs:2 #1: 1.0 (mate, 82 play moves, $3.94)
+gen 4 vs abs:3 #0: 1.0 (mate, 107 play moves, $4.61)
+gen 4 vs abs:3 #2: 0.5 (ply_limit, 200 play moves, $5.96)
+gen 4 vs abs:4 #1: 0.5 (repetition, 173 play moves, $6.31)
+gen 4 vs abs:4 #2: 0.5 (ply_limit, 200 play moves, $6.55)
+gen 4 vs abs:4 #3: 0.5 (ply_limit, 200 play moves, $6.63)
+gen 4 abs:4 #0 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 6am (UTC)
+gen 4 abs:3 #3 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 6am (UTC)
+gen 4 abs:3 #1 interrupted: RuntimeError: claude call failed after 8 attempts: RuntimeError: You've hit your 5-hour limit · resets 6am (UTC)
+stopped: rerun the same command to resume

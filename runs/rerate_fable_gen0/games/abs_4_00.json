@@ -1,0 +1,546 @@
+{
+ "label": "fable:medium vs abs:4 #0",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9014,
+ "white": "fable:medium",
+ "black": "abs:4",
+ "winner": "black",
+ "reason": "mate",
+ "plies": 66,
+ "play_plies": 26,
+ "final_fen": "1yl1m1gy1/tanfjfnan/r1pspspk1/9/4P4/3J3(KS)1/PN(NL)FNPP1R/1AR1(Fj)S3/3JMGY2 w YTp advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "plan": "Place the Marshal centrally on the back rank so defenders can be drafted in front and beside it.",
+   "fault": false,
+   "cost": 0.037729399999999996,
+   "seconds": 3.8308613300323486,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*e2",
+   "plan": "Place a Fortress in front of the Marshal to start a protective shell on the e-file.",
+   "fault": false,
+   "cost": 0.0377454,
+   "seconds": 2.239398956298828,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*d8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*d1",
+   "plan": "Build a defensive shell around the Marshal by placing a Major General next to it.",
+   "fault": false,
+   "cost": 0.037897400000000005,
+   "seconds": 2.2408287525177,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*e8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*f1",
+   "plan": "Place the General beside the Marshal to guard its open flank and develop a strong piece.",
+   "fault": false,
+   "cost": 0.0386094,
+   "seconds": 2.562201976776123,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*g9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*d2",
+   "plan": "Place the Lieutenant General near the Marshal to add diagonal coverage and strengthen the central defensive cluster.",
+   "fault": false,
+   "cost": 0.0407294,
+   "seconds": 2.797703981399536,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*c9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*f2",
+   "plan": "Close the open f2 diagonal next to my Marshal with a Samurai to finish the defensive shell.",
+   "fault": false,
+   "cost": 0.042177400000000004,
+   "seconds": 3.653109073638916,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "F*f8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*e3",
+   "plan": "Add a Soldier in front of the Fortress to screen the Marshal's file and begin a front line.",
+   "fault": false,
+   "cost": 0.0396414,
+   "seconds": 2.913238525390625,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*c7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*d3",
+   "plan": "Strengthen the shield around the Marshal by placing a second Fortress on the d-file front line next to the Soldier.",
+   "fault": false,
+   "cost": 0.0390894,
+   "seconds": 2.6482203006744385,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*f7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*f3",
+   "plan": "Complete the pawn shield in front of my Marshal by adding a soldier on f3.",
+   "fault": false,
+   "cost": 0.0399374,
+   "seconds": 2.5883383750915527,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*g7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*c3",
+   "plan": "Extend the front line with a Lancer on c3 to cover the left flank and support later advances.",
+   "fault": false,
+   "cost": 0.0433054,
+   "seconds": 3.8816683292388916,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "S*d7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*g3",
+   "plan": "Extend the soldier wall on the right to cover the General's flank before bringing out ranged pieces.",
+   "fault": false,
+   "cost": 0.045425400000000005,
+   "seconds": 4.785607576370239,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*e7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "A*h3",
+   "plan": "Place an Archer on the right flank to add ranged pressure and support the soldier line.",
+   "fault": false,
+   "cost": 0.0465534,
+   "seconds": 4.920383453369141,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "Y*h9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "C*g2",
+   "plan": "Add a Cannon on g2 to strengthen the right side and support future pressure up the g-file.",
+   "fault": false,
+   "cost": 0.0396974,
+   "seconds": 2.374082088470459,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*h8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*c2",
+   "plan": "Place a Rider on c2 to support the left flank and back up the Lancer on c3.",
+   "fault": false,
+   "cost": 0.0438254,
+   "seconds": 4.072205066680908,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*a7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "K*h2",
+   "plan": "Develop the Musketeer behind the Archer on the right flank to support a later advance while keeping the Marshal's cover intact.",
+   "fault": false,
+   "cost": 0.0470734,
+   "seconds": 4.867531061172485,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "A*b8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "Y*g1",
+   "plan": "Add a Spy at g1 to strengthen the Marshal's defence on the kingside diagonals, keeping other pieces in hand for later drops.",
+   "fault": false,
+   "cost": 0.0457134,
+   "seconds": 4.215296268463135,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*g8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "N*b3",
+   "plan": "Develop the left flank with a Lancer on b3 to widen the front line while keeping flexible pieces in hand.",
+   "fault": false,
+   "cost": 0.0460894,
+   "seconds": 4.665107488632202,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*c8",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*a3",
+   "plan": "Place a Soldier on a3 to shore up the left flank against the enemy Rider while keeping stronger pieces in hand.",
+   "fault": false,
+   "cost": 0.0478974,
+   "seconds": 4.7642505168914795,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "R*i7",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "R*i3",
+   "plan": "Place the Rider on i3 to guard the open right flank against the enemy Rider on the i-file.",
+   "fault": false,
+   "cost": 0.0440974,
+   "seconds": 3.8507087230682373,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "Y*b9",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "A*b2",
+   "plan": "Add an Archer behind the left-side Lancers to support that flank while keeping the Marshal's cover intact.",
+   "fault": false,
+   "cost": 0.0437694,
+   "seconds": 3.7320616245269775,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "h3h5",
+   "plan": "Advance the archer to h5 to threaten the enemy rider on i7 and soldier on g7 from a safe square.",
+   "fault": false,
+   "cost": 0.0651694,
+   "seconds": 6.807822227478027,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "N*h8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h5i7x",
+   "plan": "Trade the threatened archer for the enemy rider on i7 before the tier-2 lancer captures it for free.",
+   "fault": false,
+   "cost": 0.06730539999999999,
+   "seconds": 6.901133060455322,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h8i7x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g2g5",
+   "plan": "Jump the cannon to g5, where nothing attacks it, to threaten the lancer on g8 over the g7 soldier.",
+   "fault": false,
+   "cost": 0.0672494,
+   "seconds": 8.32488203048706,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "J*g7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "g5h5",
+   "plan": "Move the cannon out of the Major General's reach to h5, where it threatens to capture the archer on h8.",
+   "fault": false,
+   "cost": 0.0723934,
+   "seconds": 9.027371644973755,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "C*h8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "S*h4",
+   "plan": "Defend the attacked cannon on h5 by dropping a Samurai behind it so any capture is recaptured.",
+   "fault": false,
+   "cost": 0.0909294,
+   "seconds": 14.240672826766968,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "h8h5x",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h4h5x",
+   "plan": "Capture the enemy cannon on h5 with the Samurai to win material safely.",
+   "fault": false,
+   "cost": 0.0579374,
+   "seconds": 4.456033945083618,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "g7f7=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h2h4",
+   "plan": "Bring the Musketeer to h4 to cover h6, so the Samurai can advance there next turn with support.",
+   "fault": false,
+   "cost": 0.0821054,
+   "seconds": 11.52168607711792,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "K*h7",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "h5h4=",
+   "plan": "Retreat the attacked Samurai onto my Musketeer at h4, forming a safe tier-2 tower that controls h5 and h6.",
+   "fault": false,
+   "cost": 0.1014814,
+   "seconds": 18.22000551223755,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f7e6",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e3e4",
+   "plan": "Advance the e-pawn to control e5 and stop the enemy Major General from advancing down the centre.",
+   "fault": false,
+   "cost": 0.0777694,
+   "seconds": 11.14047360420227,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "i7i8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "J*d4",
+   "plan": "Drop the Major General on d4 to cover e5/d5 and support a later pawn push against the enemy general on e6.",
+   "fault": false,
+   "cost": 0.0801534,
+   "seconds": 11.837832689285278,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "T*a8",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4e5",
+   "plan": "Push the soldier to attack the enemy Major General on e6, backed by my J on d4, aiming to trade a soldier for it.",
+   "fault": false,
+   "cost": 0.07241739999999999,
+   "seconds": 9.968734741210938,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e6e5=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "N*e3",
+   "plan": "Reinforce the centre against the tier-2 enemy Major General on e5, covering d4 and e4 while keeping material safe.",
+   "fault": false,
+   "cost": 0.12897740000000002,
+   "seconds": 27.452470779418945,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e5e3=",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "d2c3=",
+   "plan": "Move the Lieutenant General out of the enemy Major General's reach so it can only take a lesser piece, which I then recapture.",
+   "fault": false,
+   "cost": 0.1150494,
+   "seconds": 22.37845468521118,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e3e2=",
+   "phase": "play"
+  }
+ ],
+ "seconds": 266.3,
+ "faults": 0,
+ "cost": 1.9259
+}

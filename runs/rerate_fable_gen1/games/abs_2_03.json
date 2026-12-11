@@ -1,0 +1,290 @@
+{
+ "label": "fable:medium vs abs:2 #3",
+ "mode": "advanced",
+ "max_plies": 200,
+ "seed": 9303,
+ "white": "abs:2",
+ "black": "fable:medium",
+ "winner": "black",
+ "reason": "mate",
+ "plies": 34,
+ "play_plies": 12,
+ "final_fen": "3(pj)1(pj)3/3(nl)(ppm)n3/9/9/3S5/9/2PSP1P2/2CF(Jg)RFJ1/2G1M1L2 w 3NR2YP2AKT2sn2r2y2fc2akt advanced p w",
+ "moves": [
+  {
+   "color": "white",
+   "move": "M*e1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "M*e9",
+   "plan": "Start the playbook draft by placing the Marshal on e1, ready to build 2-towers around it.",
+   "fault": false,
+   "cost": 0.0181768,
+   "seconds": 2.0248377323150635,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "J*e2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*e8",
+   "plan": "Follow the draft playbook: start building the e2 two-tower in front of the Marshal with the first Soldier.",
+   "fault": false,
+   "cost": 0.0382634,
+   "seconds": 2.178438425064087,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "L*g1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*e8",
+   "plan": "Continue the fixed draft by stacking a second Soldier on e2 to build the Marshal's future tier-3 tower.",
+   "fault": false,
+   "cost": 0.0383594,
+   "seconds": 1.9781954288482666,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*f2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*f8",
+   "plan": "Continue the fixed draft by placing a Lancer on d2 as the base of the General's tower.",
+   "fault": false,
+   "cost": 0.0381914,
+   "seconds": 1.8683021068572998,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "G*c1",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "G*f8",
+   "plan": "Continue the playbook draft by stacking the General on the d2 Lancer to form an armoured 2-tower.",
+   "fault": false,
+   "cost": 0.038583400000000004,
+   "seconds": 2.4932284355163574,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "F*d2",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "N*d8",
+   "plan": "Continue the playbook draft by placing a Lancer on f2 as the base for the Lieutenant General tower.",
+   "fault": false,
+   "cost": 0.039215400000000004,
+   "seconds": 2.3851683139801025,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*e3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "L*d8",
+   "plan": "Continue the playbook draft by stacking the Lieutenant General on f2, making it a tier-2 tower immune to tier-1 pieces.",
+   "fault": false,
+   "cost": 0.039239399999999994,
+   "seconds": 2.166436195373535,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*d3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*f9",
+   "plan": "Continue the planned draft by placing a Soldier on d1, to be topped with a Major General next.",
+   "fault": false,
+   "cost": 0.037959400000000004,
+   "seconds": 2.07028865814209,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*g3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "J*f9",
+   "plan": "Continue the playbook draft by stacking the Major General on d1 to make it a 2-tower.",
+   "fault": false,
+   "cost": 0.0386074,
+   "seconds": 2.0783557891845703,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "P*c3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "P*d9",
+   "plan": "Finish the planned draft by placing the Soldier on f1 as the Marshal's step, then say done next turn.",
+   "fault": false,
+   "cost": 0.039247399999999995,
+   "seconds": 2.2064177989959717,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "S*f3",
+   "phase": "draft"
+  },
+  {
+   "color": "black",
+   "move": "done",
+   "plan": "End the draft with the playbook setup complete, keeping 15 pieces in hand for drops, then stack the Marshal up.",
+   "fault": false,
+   "cost": 0.039207399999999996,
+   "seconds": 2.1768572330474854,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "draft"
+  },
+  {
+   "color": "white",
+   "move": "C*c2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e9d9=",
+   "plan": "Begin lifting the Marshal to tier 3 by stacking onto the f1 soldier, per the opening plan.",
+   "fault": false,
+   "cost": 0.046103399999999996,
+   "seconds": 3.0690934658050537,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "J*h2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "d9e8=",
+   "plan": "Move the Marshal onto the e2 tower to reach tier 3, then re-top the f1 soldier next move.",
+   "fault": false,
+   "cost": 0.0499514,
+   "seconds": 3.84281849861145,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f3e4",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "J*d9",
+   "plan": "Re-top the f1 step so every home tower is height 2, then prepare the General dive up the d-file.",
+   "fault": false,
+   "cost": 0.10076740000000001,
+   "seconds": 18.818227767944336,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "f2g2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f8f4",
+   "plan": "Dive the General to d6, safe from all enemy pieces, to stack on the e6 samurai next and build the smother.",
+   "fault": false,
+   "cost": 0.09732740000000001,
+   "seconds": 18.591474771499634,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "e4d5",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "f4e3=",
+   "plan": "Stack the General on e7 as an armoured tier-2 piece, threatening the e8 smother mate and the Lieutenant General on c9.",
+   "fault": false,
+   "cost": 0.10815940000000002,
+   "seconds": 19.270065784454346,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  },
+  {
+   "color": "white",
+   "move": "R*f2",
+   "phase": "play"
+  },
+  {
+   "color": "black",
+   "move": "e3e2=",
+   "plan": "Stack the General on e8 for a tier-2 smother: it attacks the Marshal and all flight squares, and no enemy piece can capture it.",
+   "fault": false,
+   "cost": 0.07992740000000001,
+   "seconds": 10.787048578262329,
+   "retries": 0,
+   "served": "claude-fable-5-2",
+   "phase": "play"
+  }
+ ],
+ "seconds": 98.1,
+ "faults": 0,
+ "cost": 0.8873
+}

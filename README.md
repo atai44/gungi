@@ -116,3 +116,16 @@ Model calls go through the `claude` CLI and are logged with their cost in `<run>
 ## Results
 
 See [RESULTS.md](RESULTS.md).
+
+## Game viewer
+
+`viewer/` is a browser replay of every finished game: pick a match and a game, step move by move
+(buttons, slider, arrow keys), read each player's stated plan, and hover a piece (tap on a phone)
+for its name, owner, tier, tower and movement, with the squares it can reach marked on the board.
+
+```bash
+python -m gungi_lab.viewer_export --out viewer/games.json   # refresh the game records
+node viewer/test_core.js viewer/games.json                  # replay check against the engine
+```
+
+Then serve the folder with any static web server and open `index.html`.
