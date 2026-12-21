@@ -381,10 +381,15 @@ def h2h(args) -> None:
     os.makedirs(os.path.join(args.run, "games"), exist_ok=True)
     ledger = Ledger(os.path.join(args.run, "ledger.jsonl"))
     players = {}
-    for spec in (args.a, args.b):
+    for spec, book in ((args.a, args.playbook_a), (args.b, args.playbook_b)):
         model, effort = spec.split(":")
         client = make_client(model, None if effort == "default" else effort)
         players[spec] = LLMPlayer(client, ledger, args.mode, "")
+        if book:
+            with open(book) as f:
+                players[spec].system = prompts.system_prompt(
+                    args.mode, f.read(), "YOUR PLAYBOOK (the strategy you worked out from the rules before the match; "
+                    "use it):")
     res_path = os.path.join(args.run, "h2h.jsonl")
     done = set()
     if os.path.exists(res_path):
@@ -473,6 +478,8 @@ def main() -> None:
     hh.add_argument("--a", required=True, help="model:effort")
     hh.add_argument("--b", required=True, help="model:effort")
     hh.add_argument("--games", type=int, default=12)
+    hh.add_argument("--playbook-a", default="", help="playbook file for player a")
+    hh.add_argument("--playbook-b", default="", help="playbook file for player b")
     hh.add_argument("--mode", default="beginner")
     hh.add_argument("--max-plies", type=int, default=200)
     hh.add_argument("--concurrency", type=int, default=6)

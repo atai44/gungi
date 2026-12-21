@@ -240,13 +240,14 @@ def state_text(game, history_view: list[tuple[str, str]], max_history: int = 12,
     return "\n".join(lines)
 
 
-def system_prompt(mode: str, playbook: str) -> str:
+def system_prompt(mode: str, playbook: str,
+                  heading: str = "YOUR PLAYBOOK (notes you wrote after earlier games; use them):") -> str:
     book = playbook.strip() or "(empty - no notes yet)"
     return (
         "You are playing the board game Gungi. Play to win.\n\n"
         + RULES
         + f"\nThis game's variant ({mode}): {MODE_NOTES[mode]}\n\n"
-        + "YOUR PLAYBOOK (notes you wrote after earlier games; use them):\n"
+        + heading + "\n"
         + book
         + "\n\n"
         + OUTPUT_RULES

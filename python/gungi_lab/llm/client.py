@@ -97,6 +97,8 @@ class ClaudeCLI:
                 # (the CLI can fall back when a model is busy or out of quota).
                 if self.model in ("haiku", "sonnet", "opus", "fable") and any(self.model not in m for m in served):
                     raise RuntimeError(f"asked for {self.model} but was served {served}")
+                if self.model.startswith("claude-") and served != [self.model]:
+                    raise RuntimeError(f"asked for {self.model} but was served {served}")
                 return Reply(
                     text=data.get("result", ""),
                     cost_usd=float(data.get("total_cost_usd", 0.0)),
